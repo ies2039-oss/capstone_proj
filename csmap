@@ -1,0 +1,335 @@
+#!/usr/bin/env python3
+"""Configure this project's AI clients and verify the archive MCP connection."""
+import argparse
+from collections import deque
+import datetime
+import getpass
+import json
+import os
+from pathlib import Path
+import queue
+import shutil
+import subprocess
+import sys
+import threading
+import tempfile
+import time
+
+ROOT = Path(__file__).resolve().parent
+NAME = "csmap-social-archive"
+URL = "https://csmap-mcp-g-csmap-reddit.apps.cloud.rt.nyu.edu/sse"
+CLIENTS = ("claude", "codex", "cursor")
+
+
+def read_text(path):
+    return path.read_text(encoding="utf-8") if path.exists() else ""
+
+
+def runtime():
+    node = shutil.which("node")
+    if not node:
+        raise ValueError("Install Node.js 22.12+ (including npm), then rerun setup.")
+    version = subprocess.check_output([node, "--version"], text=True).strip()
+    parts = tuple(int(p) for p in version.lstrip("v").split(".")[:3])
+    if parts < (22, 12, 0):
+        raise ValueError(f"Node.js {version} is too old; install 22.12+.")
+    return str(Path(node).resolve())
+
+
+def archive_settings(root=ROOT):
+    from urllib.parse import urlsplit
+    path = root / "archive.json"
+    settings = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {"url": URL, "transport": "sse-only"}
+    if not isinstance(settings, dict) or not isinstance(settings.get("url"), str):
+        raise ValueError("archive.json must contain a URL string and transport strategy.")
+    address = urlsplit(settings["url"])
+    if address.scheme != "https" or not address.hostname or address.username or address.password:
+        raise ValueError("archive.json must specify an HTTPS URL without embedded credentials.")
+    if settings.get("transport") not in ("sse-only", "http-only", "sse-first", "http-first"):
+        raise ValueError("archive.json has an unsupported transport strategy.")
+    return settings
+
+
+def connection(node, root=ROOT):
+    settings = archive_settings(root)
+    return {
+        "command": node,
+        "args": [str(root / "bridge.mjs"),
+                 settings["url"], "--transport", settings["transport"]],
+    }
+
+
+def login(root=ROOT):
+    print("Create your key at https://csmap-social-archive.apps.cloud.rt.nyu.edu/api-access")
+    if not sys.stdin.isatty():
+        raise ValueError("Run python3 csmap login in your own terminal to enter the key privately.")
+    key = getpass.getpass("CSMaP API key (hidden): ").strip()
+    if not key or "\n" in key or "\r" in key:
+        raise ValueError("The API key must be a nonempty single line.")
+    descriptor, temporary = tempfile.mkstemp(prefix=".csmap-key-", dir=root)
+    try:
+        with os.fdopen(descriptor, "w", encoding="utf-8") as stream:
+            stream.write(key + "\n")
+        os.replace(temporary, root / ".csmap-key")
+    finally:
+        if Path(temporary).exists():
+            Path(temporary).unlink()
+    print("Key saved locally in .csmap-key (excluded from Git). Run python3 csmap doctor to verify.")
+
+
+def require_key(root=ROOT):
+    if os.environ.get("CSMAP_API_KEY", "").strip():
+        return
+    path = root / ".csmap-key"
+    if path.exists() and path.read_text(encoding="utf-8").strip():
+        return
+    raise ValueError("The archive requires an API key. Run python3 csmap login first, "
+                     "or set CSMAP_API_KEY in your environment.")
+
+
+def plan_configs(clients, node, root=ROOT):
+    """Validate every config before writing any; preserve unrelated settings."""
+    import tomllib
+    changes = []
+    entry = connection(node, root)
+    for client in clients:
+        if client == "codex":
+            path = root / ".codex/config.toml"
+            before = read_text(path)
+            parsed = tomllib.loads(before)
+            servers = parsed.get("mcp_servers", {})
+            if not isinstance(servers, dict):
+                raise ValueError(f"{path}: mcp_servers must be a table.")
+            existing = servers.get(NAME)
+            if existing is not None:
+                if existing == {**entry, "startup_timeout_sec": 60}:
+                    continue
+                raise ValueError(f"{path} already has a different {NAME} entry. "
+                                 "Review it manually before rerunning setup.")
+            block = (f'\n[mcp_servers."{NAME}"]\n'
+                     f'command = {json.dumps(entry["command"])}\n'
+                     f'args = {json.dumps(entry["args"])}\n'
+                     'startup_timeout_sec = 60\n')
+            after = before.rstrip() + "\n" + block
+            tomllib.loads(after)  # Refuse conflicting TOML layouts before writing.
+        else:
+            path = root / (".mcp.json" if client == "claude" else ".cursor/mcp.json")
+            before = read_text(path)
+            parsed = json.loads(before) if before.strip() else {}
+            if not isinstance(parsed, dict):
+                raise ValueError(f"{path} must contain a JSON object.")
+            servers = parsed.setdefault("mcpServers", {})
+            if not isinstance(servers, dict):
+                raise ValueError(f"{path}: mcpServers must be an object.")
+            wanted = {"type": "stdio", **entry}
+            existing = servers.get(NAME)
+            if existing is not None:
+                if existing == wanted:
+                    continue
+                raise ValueError(f"{path} already has a different {NAME} entry. "
+                                 "Review it manually before rerunning setup.")
+            servers[NAME] = wanted
+            after = json.dumps(parsed, indent=2) + "\n"
+        changes.append((path, before, after))
+    return changes
+
+
+def write_configs(changes):
+    for path, before, after in changes:
+        # Do not overwrite edits made since validation.
+        if read_text(path) != before:
+            raise ValueError(f"{path} changed during setup. Rerun setup.")
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if path.exists():
+            stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M%S-%f")
+            backup = path.with_name(path.name + ".csmap-backup-" + stamp)
+            shutil.copy2(path, backup)
+        temporary = path.with_name(path.name + ".csmap-tmp")
+        temporary.write_text(after, encoding="utf-8")
+        os.replace(temporary, path)
+        print(f"Configured {path.relative_to(ROOT) if path.is_relative_to(ROOT) else path}")
+
+
+def probe(command, args, timeout=45):
+    """Initialize MCP and list tools through the actual stdio bridge; no tool calls."""
+    proc = subprocess.Popen([command, *args], stdin=subprocess.PIPE,
+                            stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                            text=True, encoding="utf-8", bufsize=1)
+    messages = queue.Queue()
+    errors = deque(maxlen=30)
+    # Drain stderr to prevent deadlocks; do not print potentially sensitive logs.
+    def consume(stream, output):
+        try:
+            for line in stream:
+                if output:
+                    messages.put(line)
+                else:
+                    errors.append(line)
+        finally:
+            if output:
+                messages.put(None)
+    readers = []
+    for stream, output in ((proc.stdout, True), (proc.stderr, False)):
+        reader = threading.Thread(target=consume, args=(stream, output), daemon=True)
+        reader.start()
+        readers.append(reader)
+    deadline = time.monotonic() + timeout
+
+    def send(message):
+        proc.stdin.write(json.dumps({"jsonrpc": "2.0", **message}) + "\n")
+        proc.stdin.flush()
+
+    def response(request_id):
+        while True:
+            remaining = deadline - time.monotonic()
+            if remaining <= 0:
+                raise ValueError(f"MCP connection check timed out after {timeout}s.")
+            try:
+                line = messages.get(timeout=remaining)
+            except queue.Empty:
+                raise ValueError(f"MCP connection check timed out after {timeout}s.") from None
+            if line is None:
+                readers[1].join(timeout=0.5)
+                diagnostic = "".join(errors)
+                if "API key required" in diagnostic:
+                    raise ValueError("The archive requires an API key. Run python3 csmap login.")
+                if "OAuth" in diagnostic and "404" in diagnostic:
+                    raise ValueError("The server triggered OAuth handling, but registration returned HTTP 404. "
+                                     "Confirm the endpoint and authentication requirements with CSMaP.")
+                if "ENOTFOUND" in diagnostic or "EAI_AGAIN" in diagnostic:
+                    raise ValueError("Cannot resolve the archive hostname. Check network/DNS access.")
+                if "EPERM" in diagnostic:
+                    raise ValueError("The bridge was blocked by local permissions/sandbox restrictions.")
+                raise ValueError("The MCP bridge exited before completing the check.")
+            try:
+                message = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            if message.get("id") == request_id and "method" not in message:
+                if "error" in message:
+                    raise ValueError(f"MCP request failed: {message['error'].get('message', 'unknown error')}")
+                return message["result"]
+            if "method" in message and "id" in message:
+                # Probe supports no optional client-side operations.
+                send({"id": message["id"], "error": {
+                    "code": -32601, "message": "Unsupported by connection check"}})
+    try:
+        send({"id": 1, "method": "initialize", "params": {
+            "protocolVersion": "2024-11-05", "capabilities": {},
+            "clientInfo": {"name": "csmap-team-doctor", "version": "0.1.0"}}})
+        info = response(1)
+        if "tools" not in info.get("capabilities", {}):
+            raise ValueError("Server connected but does not advertise MCP tools.")
+        send({"method": "notifications/initialized"})
+        tools, cursor, request_id, seen = [], None, 2, set()
+        while True:
+            params = {"cursor": cursor} if cursor else {}
+            send({"id": request_id, "method": "tools/list", "params": params})
+            result = response(request_id)
+            tools.extend(result.get("tools", []))
+            cursor = result.get("nextCursor")
+            if not cursor:
+                break
+            if cursor in seen:
+                raise ValueError("Server repeated a tool-list pagination cursor.")
+            seen.add(cursor)
+            request_id += 1
+        return info.get("serverInfo", {}), tools
+    finally:
+        if proc.poll() is None:
+            proc.terminate()
+            try:
+                proc.wait(timeout=3)
+            except subprocess.TimeoutExpired:
+                proc.kill()
+                proc.wait()
+        for reader in readers:
+            reader.join(timeout=1)
+        for stream in (proc.stdin, proc.stdout, proc.stderr):
+            stream.close()
+
+
+def doctor(node, timeout):
+    require_key()
+    entry = connection(node)
+    if not (ROOT / "node_modules/mcp-remote/dist/proxy.js").exists():
+        raise ValueError("Bridge dependency is missing. Run: python3 csmap setup")
+    info, tools = probe(entry["command"], entry["args"], timeout)
+    if not tools:
+        raise ValueError("Connected, but the archive returned no tools.")
+    print(f"Connection verified: {info.get('name', 'archive')} ({len(tools)} tools)")
+    for tool in tools:
+        print(f"  - {tool['name']}")
+    print("This checks the bridge and archive, not login or tool availability inside each AI app.")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    sub = parser.add_subparsers(dest="action", required=True)
+    sub.add_parser("login", help="save your archive API key locally using a hidden prompt")
+    setup = sub.add_parser("setup", help="install bridge and configure project clients")
+    setup.add_argument("--client", choices=["all", *CLIENTS], default="all")
+    setup.add_argument("--dry-run", action="store_true", help="preview without installation or writes")
+    setup.add_argument("--skip-check", action="store_true", help="configure offline; no verified connection")
+    setup.add_argument("--timeout", type=int, default=45)
+    check = sub.add_parser("doctor", help="initialize MCP and list available tools")
+    check.add_argument("--timeout", type=int, default=45)
+    options = parser.parse_args()
+    if sys.version_info < (3, 11):
+        parser.error("Python 3.11+ is required.")
+    if options.action == "login":
+        login()
+        return
+    if options.timeout < 1 or options.timeout > 300:
+        parser.error("--timeout must be between 1 and 300 seconds.")
+    node = runtime()
+    if options.action == "doctor":
+        doctor(node, options.timeout)
+        return
+    clients = CLIENTS if options.client == "all" else [options.client]
+    changes = plan_configs(clients, node)
+    if options.dry_run:
+        print("Would install locked MCP bridge dependencies using npm ci.")
+        for path, _, after in changes:
+            print(f"\nWould write {path}:\n{after}")
+        if not changes:
+            print("Selected clients are already configured.")
+        return
+    npm = shutil.which("npm")
+    if not npm:
+        raise ValueError("npm is missing. Install Node.js with npm and rerun.")
+    if not options.skip_check:
+        try:
+            require_key()
+        except ValueError:
+            login()
+    print("Installing locked bridge dependencies...", flush=True)
+    subprocess.run([npm, "ci", "--ignore-scripts", "--no-audit", "--no-fund"],
+                   cwd=ROOT, check=True)
+    write_configs(changes)
+    if not options.skip_check:
+        try:
+            doctor(node, options.timeout)
+        except (ValueError, OSError) as error:
+            print(f"Configuration saved, but connection NOT verified: {error}", file=sys.stderr)
+            print("Check network access/server availability and rerun: python3 csmap doctor", file=sys.stderr)
+            raise SystemExit(1)
+    else:
+        print("Connection NOT checked. Run: python3 csmap doctor")
+    print("\nOpen this repo in your selected AI app and start a new session.")
+    print("Use your own account; accept the app's project/server trust prompt if shown.")
+    if "claude" in clients:
+        print("Claude Code: run claude from this folder; inspect /mcp.")
+    if "codex" in clients:
+        print("Codex: open this trusted project; inspect /mcp in the CLI or MCP settings in the app.")
+    if "cursor" in clients:
+        print("Cursor: open this folder; check MCP settings and use Agent chat.")
+    print('Try: "Use csmap-social-archive to inspect available data and date coverage."')
+
+
+if __name__ == "__main__":
+    try:
+        main()
+    except (ValueError, OSError, subprocess.SubprocessError) as error:
+        print(f"Setup failed: {error}", file=sys.stderr)
+        sys.exit(1)

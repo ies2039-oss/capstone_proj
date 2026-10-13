@@ -1,0 +1,14 @@
+node_modules/
+__pycache__/
+.env
+.env.*
+!.env.example
+# Generated configuration contains paths specific to each teammate's computer.
+.mcp.json
+.cursor/mcp.json
+.codex/config.toml
+*.csmap-backup-*
+.csmap-state.json
+.csmap-key
+.csmap-key-*
+data/
