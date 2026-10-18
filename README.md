@@ -145,16 +145,16 @@ Do not disable TLS verification. Managed AI clients may restrict MCP servers.
 
 ## Research dataset (October 17, 2026)
 
-The repository includes gzip-compressed CSV exports:
+The `dataset/` directory includes gzip-compressed CSV exports:
 
-- `international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz`: 109,833 posts.
-- `international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz`: 1,550,118 comments (Git LFS).
-- `international_labor_usa_keywords_2026-10-17.csv.gz`: all searched keywords and their roles.
+- [international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz](dataset/international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz): 109,833 posts.
+- [international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz](dataset/international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz): 1,550,118 comments (Git LFS).
+- [international_labor_usa_keywords_2026-10-17.csv.gz](dataset/international_labor_usa_keywords_2026-10-17.csv.gz): all searched keywords and their roles.
 
 Requested dates: January 1, 2000 through October 17, 2026. Actual matching records
 span October 25, 2005 through August 31, 2026 UTC. These are US-context keyword
 matches, not verified author locations or complete Reddit threads. See
-`international_labor_usa_search_notes_2026-10-17.md` for the exact query and
+[international_labor_usa_search_notes_2026-10-17.md](dataset/international_labor_usa_search_notes_2026-10-17.md) for the exact query and
 limitations, and the extraction and compressed-file JSON manifests for counts,
 checksums, and validation details.
 
@@ -173,7 +173,7 @@ python3 - <<'PYTHON'
 from pathlib import Path
 import gzip
 import shutil
-for archive in Path('.').glob('international_labor_usa_*.csv.gz'):
+for archive in Path('dataset').glob('international_labor_usa_*.csv.gz'):
     csv_path = archive.with_suffix('')
     if csv_path.exists():
         print(f'Already exists: {csv_path}')
