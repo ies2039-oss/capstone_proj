@@ -1,6 +1,6 @@
 # CSMaP team setup
 
-Run one setup command in this repo, then talk to the archive through your own
+Run one setup command in this repo’s `dataset/` directory, then talk to the archive through your own
 Claude Code, Codex, or Cursor account. The script connects those apps to NYU's
 existing hosted archive MCP server; it does not provide a model or subscription.
 
@@ -8,9 +8,10 @@ existing hosted archive MCP server; it does not provide a model or subscription.
 
 Install **Python 3.11+**, **Node.js 22.12+ with npm**, and the AI app you want to use.
 Sign into that app with your own account. Clone this repo, open a terminal in the
-repo folder, and run:
+repo root, and run:
 
 ```bash
+cd dataset
 python3 csmap setup
 ```
 
@@ -45,6 +46,9 @@ On macOS/Linux, the executable shortcut is `./csmap setup`. On Windows use
 `python csmap setup` if your Python installation uses `python` instead of `python3`.
 
 ## Chat after setup
+
+Open `capstone_proj/dataset/` as the project folder in your AI app. All remaining
+commands below assume your terminal is in that directory.
 
 Start a **new session** in this repo after setup; existing sessions may not reload
 tools. Each app may ask you to trust the project/server or approve a tool call.
@@ -145,20 +149,20 @@ Do not disable TLS verification. Managed AI clients may restrict MCP servers.
 
 ## Research dataset (October 17, 2026)
 
-The `dataset/` directory includes gzip-compressed CSV exports:
+This directory contains both the MCP setup and gzip-compressed CSV exports:
 
-- [international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz](dataset/international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz): 109,833 posts.
-- [international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz](dataset/international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz): 1,550,118 comments (Git LFS).
-- [international_labor_usa_keywords_2026-10-17.csv.gz](dataset/international_labor_usa_keywords_2026-10-17.csv.gz): all searched keywords and their roles.
+- [international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz](international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz): 109,833 posts.
+- [international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz](international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz): 1,550,118 comments (Git LFS).
+- [international_labor_usa_keywords_2026-10-17.csv.gz](international_labor_usa_keywords_2026-10-17.csv.gz): all searched keywords and their roles.
 
 Requested dates: January 1, 2000 through October 17, 2026. Actual matching records
 span October 25, 2005 through August 31, 2026 UTC. These are US-context keyword
 matches, not verified author locations or complete Reddit threads. See
-[international_labor_usa_search_notes_2026-10-17.md](dataset/international_labor_usa_search_notes_2026-10-17.md) for the exact query and
+[international_labor_usa_search_notes_2026-10-17.md](international_labor_usa_search_notes_2026-10-17.md) for the exact query and
 limitations, and the extraction and compressed-file JSON manifests for counts,
 checksums, and validation details.
 
-Install Git LFS once from <https://git-lfs.com/>, then run from the repo:
+Install Git LFS once from <https://git-lfs.com/>, then run from this `dataset/` directory:
 
 ```bash
 git lfs install
@@ -173,7 +177,7 @@ python3 - <<'PYTHON'
 from pathlib import Path
 import gzip
 import shutil
-for archive in Path('dataset').glob('international_labor_usa_*.csv.gz'):
+for archive in Path('.').glob('international_labor_usa_*.csv.gz'):
     csv_path = archive.with_suffix('')
     if csv_path.exists():
         print(f'Already exists: {csv_path}')
