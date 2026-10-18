@@ -142,3 +142,47 @@ Do not disable TLS verification. Managed AI clients may restrict MCP servers.
 - [Codex project configuration and trust](https://learn.chatgpt.com/docs/config-file/config-basic)
 - [Cursor MCP project configuration](https://cursor.com/docs/mcp)
 - [mcp-remote bridge and transport options](https://github.com/punkpeye/mcp-remote)
+
+## Research dataset (October 17, 2026)
+
+The repository includes gzip-compressed CSV exports:
+
+- `international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz`: 109,833 posts.
+- `international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz`: 1,550,118 comments (Git LFS).
+- `international_labor_usa_keywords_2026-10-17.csv.gz`: all searched keywords and their roles.
+
+Requested dates: January 1, 2000 through October 17, 2026. Actual matching records
+span October 25, 2005 through August 31, 2026 UTC. These are US-context keyword
+matches, not verified author locations or complete Reddit threads. See
+`international_labor_usa_search_notes_2026-10-17.md` for the exact query and
+limitations, and the extraction and compressed-file JSON manifests for counts,
+checksums, and validation details.
+
+Install Git LFS once from <https://git-lfs.com/>, then run from the repo:
+
+```bash
+git lfs install
+git pull
+git lfs pull
+```
+
+To unpack the downloaded CSVs while keeping the compressed copies:
+
+```bash
+python3 - <<'PYTHON'
+from pathlib import Path
+import gzip
+import shutil
+for archive in Path('.').glob('international_labor_usa_*.csv.gz'):
+    csv_path = archive.with_suffix('')
+    if csv_path.exists():
+        print(f'Already exists: {csv_path}')
+        continue
+    with gzip.open(archive, 'rb') as source, csv_path.open('xb') as target:
+        shutil.copyfileobj(source, target)
+    print(f'Extracted {csv_path}')
+PYTHON
+```
+
+Raw CSVs and API keys stay local and are excluded from Git. You can also read
+`.csv.gz` files directly in tools that support gzip compression.

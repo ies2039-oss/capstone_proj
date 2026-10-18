@@ -1,0 +1,26 @@
+{
+  "compression": "gzip level 6; mtime=0; original CSVs retained locally",
+  "files": [
+    {
+      "path": "international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz",
+      "bytes": 896305293,
+      "original_bytes": 2497795568,
+      "original_sha256": "2bbdd0a7370e0aedfa35b3902e76753a11f56199013076c1abf91ac5fe72650d",
+      "gzip_roundtrip_verified": true
+    },
+    {
+      "path": "international_labor_usa_keywords_2026-10-17.csv.gz",
+      "bytes": 569,
+      "original_bytes": 4326,
+      "original_sha256": "2c94236572f94bae5de49a0ec9b114c0fac43829795b204a1d7d43f0f6021b28",
+      "gzip_roundtrip_verified": true
+    },
+    {
+      "path": "international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz",
+      "bytes": 22249294,
+      "original_bytes": 83066945,
+      "original_sha256": "22708f7feb291e8ed8fa6a70ad2c432ac51b5a3530e4d3742611abc0ee14f17c",
+      "gzip_roundtrip_verified": true
+    }
+  ]
+}
