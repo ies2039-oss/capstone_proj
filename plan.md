@@ -1,144 +1,225 @@
-Start with a **small pilot that produces a reliable relevance filter**. Once it works on held-out examples, apply it to the full dataset.
+# Relevance filtering plan
 
-The output should be your original records **plus relevance labels and confidence scores**, so every filtering decision remains traceable.
+Develop a relevance filter on a **human-labeled pilot**, evaluate it on **untouched
+examples**, then apply it to the full candidate corpus. This document plans future
+work; it does not indicate that sampling, exclusions, or labeling are complete.
 
-### 1. Write your inclusion rules
+## 1. Define the stage-one candidate corpus
 
-Use two separate criteria:
+Use the October 17 posts, comments, keyword inventory, extraction notes, and
+manifests in `dataset/`. The Boolean keyword query is the initial filter;
+no NLP relevance model is documented in that extraction.
 
-| Criterion | Include | Exclude |
-|---|---|---|
-| **Topic relevance** | Foreign workers, labor migration, work visas, employer sponsorship, student employment, or immigration enforcement linked to employment | Immigration discussion without a labor/employment connection; unrelated keyword matches |
-| **US relevance** | US policies, institutions, workers, or labor-market consequences; comparisons involving the US | Discussions exclusively about other countries |
+- **Preserve raw exports unchanged.**
+- **Exclude `r/halo` and `r/UKPersonalFinance` before pilot sampling** in a derived
+  dataset. Record excluded post/comment counts and the reasons: H2A/Halo 2
+  Anniversary and H2B/Help to Buy keyword ambiguities, respectively.
+- Other exclusions, including AskReddit, remain undecided.
+  Document community exclusions separately from content-labeling rules.
+- Retain news/worldnews and visa-help communities as candidates subject to the
+  same substantive relevance criteria.
 
-Use **uncertain** when the available text is insufficient.
+Posts and comments were searched independently; these are not complete threads.
+Requested dates are January 1, 2000–October 17, 2026 UTC, but matching records end
+August 31, 2026. This does not establish complete archive coverage. Stage-two
+evaluation cannot measure relevant records missed by the query or exclusions.
 
-Decide explicitly whether **offshore outsourcing** belongs in scope. Also keep practical visa questions: they can be relevant even when they express no political stance.
+**Output:** Candidate-corpus definition and an exclusion manifest.
 
-**Output:** A short labeling guide with examples and rules for ambiguous cases.
+## 2. Finalize inclusion rules
 
-### 2. Inspect and prepare the CSVs
+Use the **[relevance labeling guide](small_pilot/inclusion_rule.md)** as the
+source of truth for content-labeling rules. This plan defines the workflow;
+the guide defines how humans and models judge records.
 
-Process the large CSV in chunks rather than loading everything into memory.
+- **Topic and geography labels:** See [sections 1–2](small_pilot/inclusion_rule.md#1-topic-relevance).
+- **Keep/exclude/uncertain logic:** See [section 3](small_pilot/inclusion_rule.md#3-combine-the-labels).
+- **Context, enforcement, missing text, and language:** See [section 4](small_pilot/inclusion_rule.md#4-ambiguous-cases-and-context).
+- **Worked examples:** See [section 5](small_pilot/inclusion_rule.md#5-worked-examples).
 
-- Identify the ID, text, date, subreddit, and post-ID columns.
-- Check missing/deleted text and text-length distributions.
-- Keep original text; create a separate text field for model input.
-- For comments, attach the title/body of the parent post **when it exists in your downloaded posts**.
-- Record whether post context was available.
+Before labeling, clarify these discussion points in a new guide version:
 
-Avoid removing punctuation, negations, or stopwords: these help convey meaning.
+- Explicitly cover entry into US employment and subsequent employment experiences.
+- Add H2A/Halo and H2B/Help to Buy ambiguity examples; acronyms alone are insufficient.
+- State that student admissions, tuition, and student life alone do not qualify.
+- Emphasize substantive employment connections for enforcement, rather than
+  incidental jobs mentions.
 
-**Output:** A prepared dataset with stable IDs, original text, model-input text, and context-availability flags.
+Existing guide rules already cover practical visa questions, offshoring,
+substantive US comparisons, and uncertainty; maintain those definitions there
+rather than duplicating them here.
 
-### 3. Create a labeling sample
+**Output:** A versioned guide with positive, negative, and ambiguous examples.
 
-Start with approximately **600 comments**:
+## 3. Prepare text and post context
 
-- **300 development examples:** Spread across years, subreddits, and short/long comments.
-- **300 held-out test examples:** Randomly sampled from the target comment corpus.
+- Read the original **`.csv.gz` files directly in chunks**.
+- Check schemas, counts, IDs, dates, missing/deleted text, and lengths against
+  the manifests.
+- Preserve source fields and create **separate model-input fields**.
+- Keep punctuation, negation, and stopwords.
+- Document language handling and any long-input truncation/chunking policy
+  before labeling.
 
-Keep the test examples separate from model development. If you also want to filter posts, evaluate them separately; performance on comments does not establish performance on posts.
+Prepare inputs according to the guide's
+[labeling units](small_pilot/inclusion_rule.md#purpose-and-unit-of-labeling):
 
-**Output:** A labeling spreadsheet:
+1. **Posts:** Use title and body.
+2. **Comments:** Use their own text plus available matching post title/body.
 
-| record_id | text/context | topic_label | us_label | reason |
-|---|---|---|---|---|
-| … | … | relevant / irrelevant / uncertain | US / other / mixed / unclear | Short explanation |
+Left-join comment `post_id` to post `id`, normalizing ID prefixes consistently.
+Retain every comment, including missing IDs and unmatched posts. Record whether
+the post was found and whether usable text was available. Clearly separate target
+text from supplied context in both human and model inputs.
 
-Treat **mixed** as geographically eligible when US discussion is substantive.
+Do not supply predicted post labels as a substitute for post text. Apply the
+guide's [context rules](small_pilot/inclusion_rule.md#4-ambiguous-cases-and-context)
+when labeling comments.
 
-### 4. Label the sample
+Current exports lack parent-comment IDs/text. Attached context is the original
+post, not the immediate parent reply. Missing context must not be invented.
+Quantify context coverage and preserve original post/comment fields separately.
 
-Have your team label the examples using the guide. Independently label a shared subset—say **100 records**—then discuss disagreements.
+**Output:** Prepared records with stable namespaced IDs, model-input text, post
+context, and context-availability/status fields.
 
-If you repeatedly disagree about a category, revise the inclusion rule before training.
+## 4. Select development and held-out samples
 
-Do not force a definite label when the text lacks context. Keep those cases marked uncertain.
+Start with **stratified random sampling, without embeddings**. Cover posts/comments,
+years, community groups, keyword/topic groups, text lengths, and comments with
+and without context. Define reproducible strata and handling of overlapping
+keyword groups. Sample sizes remain to be decided, with enough records to
+evaluate posts and comments separately.
 
-**Output:** An agreed labeled dataset and a revised labeling guide.
+- **Development:** Include extra ambiguous ICE, OPT/CPT, H2A/H2B, and news examples.
+- **Held-out test:** Use a separate probability-based sample reflecting the candidate
+  corpus. Record inclusion probabilities and apply weights if sampling strata
+  disproportionately. An enriched challenge set alone cannot estimate overall
+  performance.
 
-### 5. Generate embeddings for the pilot
+- **Keep a post and its associated comments in the same split**, including when
+  the post appears only as context. Group comments sharing a post ID together.
+- Document handling of missing IDs, the sampling seed, frame, and allocations.
+- **Reserve test membership before development**; do not use test examples to
+  choose prompts or models.
 
-Use a pretrained sentence embedding model to convert each model-input text into a vector:
+**Output:** Reproducible development/test manifests and labeling records.
 
-\[
-\text{comment text} \longrightarrow \text{embedding vector}
-\]
+## 5. Human-label the pilot
 
-You are **not training the embedding model from scratch**.
+- Follow the guide's [labeling and disagreement procedure](small_pilot/inclusion_rule.md#6-labeling-record-and-disagreement-handling),
+  **without seeing model predictions**.
+- Humans and models receive **the same target text and context**.
+- **Double-label a shared subset** and assess agreement by criterion.
+- Preserve independent and adjudicated labels, annotator IDs, guide versions,
+  and context availability.
 
-Before choosing the model, check the corpus’s languages and text lengths. An English-only model is appropriate only if you restrict the study to English; otherwise use a multilingual model and evaluate across languages. Long inputs also need an explicit truncation or chunking policy.
+Refine the guide using development disagreements. Finalize it before final test
+annotation/evaluation and apply consistent rules across sets. Keep unresolved
+cases uncertain. Held-out labels must not guide prompt development.
 
-**Output:** An embedding matrix, matching record IDs, and saved model/preprocessing settings.
+**Output:** Human-annotated reference sets and documented adjudication.
 
-### 6. Train two small classifiers
+## 6. Develop one or two LLM classifier candidates
 
-Using the development examples, train:
+Begin with **prompted LLM-assisted annotation**. Training a classifier or generating
+embeddings is not initially required. Compare one or two models based on accuracy,
+cost, hardware, and runtime. Local/open models and inexpensive APIs are options;
+no particular model has been selected.
 
-1. **Topic classifier:** Relevant versus irrelevant.
-2. **US-context classifier:** US/mixed versus other-country context.
+- **LLM outputs:** `topic_label`, `us_label`, and a brief evidence-based `reason`.
+- **Optional LLM output:** `context_needed`, indicating whether its judgment
+  depends on supplied context.
+- **Preparation code:** Supplies actual context availability; the LLM must not
+  invent metadata.
+- **Decision code:** Derives the final decision using the inclusion guide.
 
-Logistic regression is a reasonable starting point. Use cross-validation within the development set to select settings and decision thresholds.
+- Refine prompts and compare candidates using **development examples only**.
+- Inspect false positives, false negatives, and uncertainty.
+- Save exact model versions, prompts, example selections, generation settings,
+  and input-handling policies.
+- Treat classified text as data, not instructions.
+- Track refusals, malformed responses, and processing errors **separately from
+  semantic uncertainty**.
 
-Keep ambiguous examples for investigating uncertainty rather than silently treating them as negative examples.
+**Self-reported confidence is not a calibrated probability.** Confidence scores
+are not required deliverables.
 
-**Output:** Two saved classifiers and their selected thresholds.
+**Output:** Selected classifier configuration and development comparison report.
 
-### 7. Evaluate on the untouched test set
+## 7. Evaluate on the untouched human-labeled test set
 
-Measure the **combined keep decision**, as well as each classifier separately.
+Evaluate topic, geography, and the combined decision. **Report posts and comments
+separately**, with a sampling-weighted combined estimate where appropriate.
 
-| Measure | What it tells you |
-|---|---|
-| Precision | How much irrelevant material remains among retained records |
-| Recall | How much relevant material the filter misses |
-| Uncertain rate | How much the pipeline cannot confidently decide |
-| Error breakdown | Whether particular years, subreddits, or text lengths cause problems |
+| Measure | Purpose |
+| --- | --- |
+| Keep precision | Fraction of retained records humans judge eligible |
+| Relevant-record recall | Fraction of human-eligible records retained |
+| Uncertain rate | Fraction requiring unresolved semantic review |
+| Error breakdown | Differences across topics, communities, years, lengths, languages, and context availability |
+| Operational performance | Cost, throughput, invalid responses, and failures |
 
-Manually inspect false positives and false negatives. With only 300 test records, detailed subgroup estimates will be noisy; expand testing where errors or coverage gaps appear.
+- Report confusion tables, denominators, and uncertainty intervals.
+- State how human-uncertain records and model abstentions are handled; **do not
+  silently drop them** to inflate performance.
+- Recall should expose eligible records deferred as uncertain as well as
+  wrongly excluded ones.
+- Small subgroups may need more data.
 
-**Output:** A short evaluation report with metrics, example errors, and limitations.
+Set acceptable precision/recall and review-capacity targets before inspecting
+final test results. Development comparisons improve the model; held-out
+comparisons assess generalization. If test errors drive revisions, reserve a
+fresh untouched sample for final evaluation.
 
-**Do not process the full corpus until this pilot demonstrates useful performance.** If you revise the model after studying test errors, use a fresh test sample for the next evaluation.
+**Output:** Evaluation report and a decision on full-corpus readiness.
 
-### 8. Apply the filter to the full corpus
+## 8. Classify the full candidate corpus
 
-Generate embeddings in batches on HPC, save progress, and run both classifiers. You do not need a generative LLM for this stage.
+Proceed **only after acceptable held-out performance** and a measured cost/runtime
+estimate. Label posts from title/body, then comments from their text and available
+post context. Do not propagate post predictions to comment decisions.
 
-Use three final outcomes:
+- Use **resumable batches**, stable IDs, output validation, and documented retries.
+- Preserve every candidate record with labels and provenance; keep raw exports
+  unchanged.
+- Account separately for community exclusions, processing failures, and semantic
+  uncertainty.
+- Establish a **human-review path for uncertain cases**.
 
-| Decision | Rule |
-|---|---|
-| **Keep** | Both criteria pass their confidence thresholds |
-| **Exclude** | At least one criterion confidently fails |
-| **Uncertain** | Neither keep nor exclude can be assigned confidently |
+**Output:** Labeled corpus, run manifest, and completion/error accounting.
 
-Classifier probabilities are model scores, not guaranteed correctness probabilities. Choose thresholds from validation results rather than assuming that, for example, 0.9 means 90% accuracy.
+## 9. Audit and optional extensions
 
-**Output:** A scored dataset containing every original record.
+Human-review fresh samples of kept, excluded, and uncertain records. Compare
+retention and uncertainty over time, across communities, and by context
+availability. Investigate changes before interpreting substantive trends.
+The audit describes the selected corpus, not all Reddit discussion.
 
-### 9. Audit the resulting dataset
+- **If performance is weak:** Investigate rules, context, sampling gaps, and model
+  errors first. Consider pretrained embeddings for clustering and diverse
+  development sampling if needed. This uses an existing self-supervised model;
+  it does not require training one.
+- **If LLM inference is too costly:** Benchmark embeddings plus a small supervised
+  classifier, or validated LLM-label distillation, against human reference labels.
+  Retain an untouched human-labeled final test set.
 
-Compare retained, excluded, and uncertain proportions over time and across subreddits. Review fresh samples from each group.
+Optional later discussion-type labels are multilabel: practical help,
+policy/labor-market discussion, and personal experience, with other/unclear
+available. Keep these separate from relevance filtering. Stance, sentiment,
+hostility, and polarization analysis are later tasks.
 
-A sudden change in retention might reflect **changing vocabulary or filter performance**, so investigate before interpreting it as a substantive trend.
+## Planned deliverables
 
-**Output:** An audit showing corpus coverage and possible filtering bias.
+| Field/artifact | Meaning |
+| --- | --- |
+| Original records and `record_id` | Traceable source data with distinct post/comment IDs |
+| `topic_label`, `us_label`, `reason` | Model judgments and brief supporting explanation |
+| `filter_decision` | Deterministically derived keep/exclude/uncertain |
+| Context fields | Supplied post title/body, join ID, availability/status; optional context dependence |
+| Provenance | Guide, prompt, model, and run versions; operational status |
+| Human labels and sample manifests | Sampling design, splits, independent and adjudicated labels |
+| Reports | Development comparison, held-out evaluation, exclusions, and post-run audit |
 
-### What your final deliverables should look like
-
-The main file should contain:
-
-| Column | Meaning |
-|---|---|
-| `record_id` | Original post/comment ID |
-| `topic_score` | Model score for topic relevance |
-| `us_score` | Model score for US context |
-| `filter_decision` | Keep / exclude / uncertain |
-| `context_available` | Whether parent-post context was included |
-| `filter_version` | Model and labeling-rule version |
-
-Retain the original fields alongside these columns, or join them through `record_id`.
-
-You should finish with **a labeled sample, reproducible filtering code, saved models, an evaluation report, and the scored corpus**. Your polarization analysis then uses the retained records; relevance filtering itself does not assign stance or hostility scores.
+Implementation and model execution are future work. Updating this plan does not
+run sampling, labeling, filtering, or inference.
