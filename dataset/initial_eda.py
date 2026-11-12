@@ -8,7 +8,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-MANIFEST = json.loads((ROOT / 'international_labor_usa_manifest_2026-10-17.json').read_text())
+MANIFEST = json.loads((ROOT / 'raw' / 'international_labor_usa_manifest_2026-10-17.json').read_text())
 csv.field_size_limit(100_000_000)
 OUT = ROOT / 'initial_eda'
 OUT.mkdir(exist_ok=True)
@@ -21,7 +21,7 @@ def digest(path, compressed=False):
             h.update(block)
     return h.hexdigest()
 
-keyword_path = ROOT / 'international_labor_usa_keywords_2026-10-17.csv.gz'
+keyword_path = ROOT / 'raw' / 'international_labor_usa_keywords_2026-10-17.csv.gz'
 with gzip.open(keyword_path, 'rt', newline='', encoding='utf-8-sig') as source:
     keywords = list(csv.DictReader(source))
 expected = {(g, k) for g, terms in MANIFEST['keyword_groups'].items() for k in terms}
@@ -32,7 +32,7 @@ report = {'keywords': {'rows': len(keywords), 'unique_group_keyword_pairs': len(
           'datasets': {}}
 
 for kind, info in MANIFEST['files'].items():
-    path = ROOT / (info['path'] + '.gz')
+    path = ROOT / 'raw' / (info['path'] + '.gz')
     with path.open('rb') as source:
         pointer = source.read(80).startswith(b'version https://git-lfs.github.com/spec/v1')
     if pointer:

@@ -159,7 +159,7 @@ checksum mismatch or a failed completed parse.
 
 ## Recommended next analysis
 
-Keep raw files immutable. Use the existing `small_pilot/inclusion_rule.md` to
+Keep raw files immutable. Use the existing `labeling/inclusion_rule.md` to
 label topic and geography separately on a stratified random sample, including
 H2A/H2B, enforcement, student employment, year, and record type. Report relevance
 rates by stratum; apply sampling weights for an overall estimate if strata are

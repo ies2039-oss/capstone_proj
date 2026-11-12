@@ -1,0 +1,16 @@
+# Credentials and local client configuration
+/.csmap-key
+/.csmap-key-*
+/.codex/
+/.cursor/
+/.mcp.json
+.env
+.env.*
+!.env.example
+
+# Installed dependencies and generated files
+.venv/
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

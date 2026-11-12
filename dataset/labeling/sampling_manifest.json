@@ -1,0 +1,34 @@
+{
+  "seed": 20261107,
+  "prepared_manifest": "dataset/prepared/preparation_manifest.json",
+  "prepared_manifest_sha256": "2ad0f28a41059eb69f20180b253e6ae43b1f638bb512284dc224606edd531362",
+  "guide_sha256": "96c6d93afdb09d5216f5ec0116d9add267b70178b24d1f66f84c80999ea49ac7",
+  "frame_rows": {
+    "posts": 87751,
+    "comments": 1270287
+  },
+  "development": {
+    "posts": 50,
+    "comments": 50,
+    "selection": {
+      "posts": {
+        "enriched": 25,
+        "random_remainder": 25
+      },
+      "comments": {
+        "enriched": 25,
+        "random_remainder": 25
+      }
+    }
+  },
+  "validation": {
+    "posts": 200,
+    "comments": 200,
+    "design": "Uniform random records within type; reserve their post groups before development"
+  },
+  "missing_post_id_policy": "Use record_id as an independent group",
+  "shared_development": 20,
+  "per_annotator": 140,
+  "input_text": "Unmodified original_text and original post context, identical for humans and LLM",
+  "status": "complete"
+}

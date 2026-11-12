@@ -1,0 +1,9 @@
+{
+  "attempted": 100,
+  "succeeded": 100,
+  "failed": 0,
+  "successful_total": 100,
+  "input_total": 100,
+  "seconds_excluding_model_load": 288.723,
+  "gpu": "NVIDIA L40S"
+}
