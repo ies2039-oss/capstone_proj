@@ -62,7 +62,7 @@ tools. Each app may ask you to trust the project/server or approve a tool call.
 Example first prompt:
 
 > Use csmap-social-archive to inspect the available tools and archive date coverage.
-> Then help me explore posts mentioning international labor in January 2024.
+> Then help me explore posts mentioning immigrant labor in January 2024.
 > Explain the filters and returned fields before downloading data.
 
 The setup does not call archive data tools or download research records. The

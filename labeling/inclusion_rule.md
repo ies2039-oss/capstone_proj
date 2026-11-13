@@ -4,7 +4,7 @@ Version: 1.1 — 2026-10-20
 
 ## Purpose and unit of labeling
 
-This guide filters posts and comments about **international labor in a US context**. Immigration alone is insufficient; a meaningful foreign/immigrant labor connection is required.
+This guide filters posts and comments about **immigrant labor in a US context**. Immigration alone is insufficient; a meaningful immigrant labor connection is required.
 
 - Label only **topic relevance** and **US relevance**, not stance, sentiment, or hostility. Any viewpoint can qualify.
 - **Posts:** Judge the title and available body.

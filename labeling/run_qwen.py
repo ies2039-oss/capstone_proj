@@ -97,7 +97,7 @@ def main():
                 tokens = generated[0, length:]
                 raw = tokenizer.decode(tokens, skip_special_tokens=True).strip()
                 result = json.loads(raw)
-                required = {'record_id', 'topic_label', 'us_label', 'reason'}
+                required = {'record_id', 'topic_label', 'us_label', 'political_label', 'reason'}
                 if not isinstance(result, dict) or set(result) != required:
                     raise ValueError('Unexpected response fields')
                 if result['record_id'] != record['record_id']:
@@ -107,6 +107,8 @@ def main():
                     raise ValueError('Invalid topic label')
                 if geography not in {'US', 'mixed', 'other', 'unclear'}:
                     raise ValueError('Invalid US label')
+                if result['political_label'] not in {'political', 'non-political'}:
+                    raise ValueError('Invalid political label')
                 if not isinstance(result['reason'], str) or not result['reason'].strip():
                     raise ValueError('Missing reason')
                 decision = ('exclude' if topic == 'irrelevant' or geography == 'other' else
@@ -116,7 +118,7 @@ def main():
                     output_tokens=len(tokens), seconds=round(time.monotonic()-tick, 3))
                 output.write(json.dumps(result, ensure_ascii=False) + '\n')
                 succeeded += 1
-                print(f'{record["record_id"]}: {decision}', flush=True)
+                print(f'{record["record_id"]}: {decision}, {result["political_label"]}', flush=True)
             except Exception as exc:
                 failed += 1
                 errors.write(json.dumps({'record_id': record['record_id'],

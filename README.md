@@ -1,6 +1,6 @@
-# US international labor research
+# US immigrant labor research
 
-Explore Reddit discussion of foreign/immigrant labor in a US context.
+Explore Reddit discussion of immigrant labor in a US context.
 **Start with the [research plan](plan.md).**
 
 ## Project navigation

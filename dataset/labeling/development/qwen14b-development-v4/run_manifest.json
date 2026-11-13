@@ -1,0 +1,26 @@
+{
+  "model": "/scratch/mr5970/capstone/models/Qwen3-14B",
+  "input_sha256": "c94e18ae50b5acfa599563cdf551cc8f4fe1cb77ee25ce3209f935a665171fe3",
+  "guide_sha256": "96c6d93afdb09d5216f5ec0116d9add267b70178b24d1f66f84c80999ea49ac7",
+  "prompt_sha256": "c1580b49715ca86d5dec596782822548c20f2a67bdb391158c60b4651daf2810",
+  "runner_sha256": "48e5dc63f3723fe19a03050690c0ebbbb0c852bd7f6711a0d698093fd5a1f545",
+  "settings": {
+    "enable_thinking": false,
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 256,
+    "seed": 20261107
+  },
+  "model_metadata_sha256": {
+    "config.json": "e73c3664ca09b10a673fef0c22e8a6b456201d49bd4713c9691f775720e8857a",
+    "model.safetensors.index.json": "62d7ad35757bae5e7baa452cb1483178b7daa50e869e923226b8da10871f7ebc",
+    "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101"
+  },
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "accelerate": "1.15.0"
+  }
+}
