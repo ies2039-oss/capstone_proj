@@ -1,0 +1,868 @@
+﻿record_id,original_text,eval_v4,political_label_v4,political_label_v5,change_status,reason_v4,reason_v5,topic_label_v5,us_label_v5,relevance_decision_v5,filter_decision_v5
+t3_1fbphmc,"(USA) Does working 2 jobs at the same time on F1-OPT visa affect the H1B and/or Green Card approval chances in the future?
+
+I am currently on F1-OPT and have applied for the STEM OPT extension (STEM OPT has not been approved yet). I have been working with employer A for 1 month now and have received another job offer from company B. I plan to work for both the employers once my STEM OPT is approved.
+
+Employer A is willing to sponsor H1B (5 months from now) and also the Green card in the future (9 months from now). But, employer B is not willing to sponsor either H1B or Green Card. Because of this, I do not plan to leave employer A and also plan to work for employer B at the same time.
+
+So, I would like to know if this employment overlap  (due to working 2 jobs at the same time) during the OPT or STEM OPT will have any impact(possible RFEs or denials) on the H1B or Green Card processes in the future?
+What is the right way to navigate this situation?",x,non-political,non-political,flagged_unchanged,"Discussion of F1-OPT visa, H1B sponsorship, and Green Card processes in the US context without political content.","Discussion of F1-OPT visa employment and its impact on future H1B and Green Card processes, with US context and no political content.",relevant,US,keep,exclude
+t3_f9gyla,"DHS chief says no decision yet on raising H-2B visa cap, wants to tackle fraud and abuse
+
+",,political,political,unflagged_unchanged,Discussion of H-2B visa cap and fraud relates to employment-based immigration policy in the US.,Discussion of H-2B visa cap decisions and fraud by DHS chief relates to employment-based immigration policy in the US.,relevant,US,keep,keep
+t3_152nv9m,"47% off > $106.99 > #HiBREW H2B 19Bar 5in1 Hot/Cold Capsule Coffee Machine Banggood Coupon Code [Czech Warehouse]
+
+",,non-political,non-political,unflagged_unchanged,"The text mentions H2B but in the context of a product coupon code, not employment or immigration policy, and the geography is unclear with no substantive US context.","The text mentions H2B but in the context of a product coupon code, not employment or immigration policy, and the geography is unclear with no substantive US context.",irrelevant,other,exclude,exclude
+t3_etlc3w,"Thinking about picking this up. Its an ek hatch with an h2b. The h22 bottom end has 70k miles and is stock and the head has 500 miles and came built form the machine shop. My brother is a Honda tech and fully built his own h22 so he could take a look at it. I want a fun daily, what are your thought?
+
+[deleted]",,non-political,non-political,unflagged_unchanged,"The text discusses a Honda engine and personal vehicle modifications without mentioning immigrant labor, employment-based immigration, work visas, or related topics.","The text discusses a Honda engine and technical details about building an H22, which is unrelated to immigrant labor, employment-based immigration, or work visas.",irrelevant,unclear,exclude,exclude
+t3_135deky,"Can my company get my husband an H-2B visa while his I-130 is processing? Or could that create issues?
+
+My husband (Canadian citizen) and me (American citizen) got married last August and submitted his I-130 last September. Still waiting on approval.
+
+A very rare position came up in my company that is my husbands job. It would be an amazing opportunity for us to finally live together and continue our current careers. My company also hires people on H2B visas often. They would love to hire him but know we’re waiting on the green card process. We basically have 2-3 months to get this figured out.
+
+They’re worried about petitioning for an H2B and messing up our CR1 process.",x,non-political,non-political,flagged_unchanged,"Discussion of H-2B visa sponsorship by a US company and its potential impact on the I-130 green card process, which involves employment-based immigration and work visa sponsorship in the US context without political content.",Discussion of H-2B visa and I-130 processing in a US employment context without political content.,relevant,US,keep,exclude
+t3_12cox10,"H1B not picked
+
+Hello guys,
+
+My last attempt for H1B is done and it did not get picked. My Opt is valid till Feb 2024. I am looking for Mechanical Engineering courses which allow Day cpt or can i work for my employer while doing PHD ?? are there any universities in my mechanical engineering field will allow you to do that ? please let me know. Thank you",x,non-political,non-political,flagged_unchanged,Discussion of H1B visa and OPT employment options in the US context without political content.,Discussion about H1B visa and OPT employment options in the US context without political content.,relevant,US,keep,exclude
+t3_1m493eq,"Schools that offer COS I20 with Day 1 CPT (H1B Laid off > B2 > F1)
+
+Lost my job on H1B > Moved to B2 > Hoping to move to F1 (Day 1 CPT). 
+
+Been in US for 15+ years on H1B and recently lost my job. Moved to B2 (pending status) as I was getting close to utilizing 60 day grace period. Now, I am hoping to move to F1 to use Day 1 CPT option (without leaving US).
+
+Spoke with University of Cumberlands but they said they don't offer COS I20 and that I must leave the US to get visa stamped and re-enter. I am not a big fan of this. 
+
+Are there any good schools (in and around tristate) that offer Day 1 CPT AND COS I20 (to avoid leaving US)? Any suggestions? Has anyone gone through something similar?",x,non-political,non-political,flagged_unchanged,"Discussion of H1B status, B2 visa, F1 visa, and Day 1 CPT in the US context without political content.",Discussion about changing visa status (H1B to F1) and employment options (Day 1 CPT) in the US context without political content.,relevant,US,keep,exclude
+t3_5xj1lt,"Bipartisan H-1B, L1 visa reform bill introduced in US Congress
+
+[deleted]",,political,political,unflagged_unchanged,"The mention of a bipartisan H-1B and L1 visa reform bill in US Congress discusses immigration/labor policy, making it political.","The target discusses a bipartisan bill related to H-1B and L1 visas in the US Congress, which is a substantive discussion of immigration/labor policy decisions.",relevant,US,keep,keep
+t3_5b22o7,"Seven things you should know about the H1B visa
+
+",x,non-political,political,flagged_changed,"The H1B visa is a US employment-based immigration program, establishing relevance and US context. The title alone mentions the visa without political discussion.","The H1B visa is a US employment-based immigration program, and the title suggests a discussion of its policies or procedures, which are political in nature.",relevant,US,keep,keep
+t3_1n6mtm8,"H1B to Day1 CPT - how to explain to my employeR?
+
+I am probably overthinking this but i want to make sure I get it right. Looking to do phD on Day 1 CPT program and need to ask my employer if they will let me switch from h1b to day 1 cpt. How do i approach this conversation? I am paranoid because they were so clueless about the H1B, PERM process etc, i had to guide them and I don't want them to say no based on lack of understanding.",x,non-political,non-political,flagged_unchanged,"Discussion about switching from H1B to Day1 CPT employment status in the US, focusing on employer interaction and procedural steps.","Discussion about switching from H1B to Day 1 CPT employment status in the US, focusing on individual procedures and employer interaction without political content.",relevant,US,keep,exclude
+t3_781ybt,"[Politics] - ICE to target employers who hire illegal immigrants | Washington Examiner
+
+",,political,political,unflagged_unchanged,"The target mentions ICE targeting employers who hire illegal immigrants, which relates to immigrant labor in the US context and involves immigration enforcement affecting employment, making it political.",ICE targeting employers who hire illegal immigrants relates to employment-based immigration enforcement in the US context and discusses immigration/labor policy decisions.,relevant,US,keep,keep
+t3_zmhuyh,"US to issue 64,716 additional H-2B visas for fiscal year 2023
+
+",,political,political,unflagged_unchanged,"The text mentions H-2B visas in the US context and discusses a policy decision regarding visa issuance, which constitutes political content.","The text mentions the US issuing additional H-2B visas, which relates to employment-based immigration and is a policy decision.",relevant,US,keep,keep
+t3_1fho76g,"What are the risk of breaking f1 visa (day 1 cpt ) and switching to h1b after first sem ? 
+
+Hi I was laid off on h1b and thinking of joining a day1cpt univ. Is there any risk associated with discontinuing course after 1st semester and switching back to h1b visa once I land a job? Rfe? Does it affect my green card processing in future citing intend to immigrate ? ",x,non-political,non-political,flagged_unchanged,"Discussion of H1B and F1 visas in the US context, focusing on personal application procedures and eligibility without broader policy discussion.","Discussion about H1B and F1 visas, including switching between them, relates to employment-based immigration in the US context without political content.",relevant,US,keep,exclude
+t3_1lh94s7,"Can an H2B employee change employers
+
+Hello all,
+
+A friend of mine has come to the US on an H2B visa in April, and was falsely terminated from her job a few days ago. We have found another employer who would be willing to sponsor her, but upon some research, I have found that open enrollment starts back up in September.
+
+Is it possible to do a transfer of employers instead of waiting till September and having her lose her status?
+
+Thank you",x,non-political,non-political,flagged_unchanged,"Discussion of H2B visa employment transfer within the US context, focusing on procedural questions without political content.",Discussion about H2B visa employment transfer within the US context without political content.,relevant,US,keep,exclude
+t3_wp18xk,"What does H1b cap mean and what jobs are exempt from H1b cap?
+
+I see that university jobs and non-profit jobs are exempt, why is this?
+
+Edit: I am currently on OPT (not STEM) and looking for ways to stay here and get H1B…",x,non-political,non-political,flagged_unchanged,Discussion of H1B cap and exemptions relates to employment-based immigration in the US without political content.,Discussion about H1B visa cap exemptions and employment status on OPT relates to employment-based immigration in the US without political content.,relevant,US,keep,exclude
+t3_3yqx99,"Apex Visas Thane witnessed 400 per cent increase in quota of H-2B visa
+
+",x,non-political,political,flagged_changed,Mention of H-2B visa quota increase relates to immigrant labor in the US context without political content.,Discussion of H-2B visa quota increase relates to employment-based immigration in the US and involves policy changes affecting visa availability.,relevant,US,keep,keep
+t3_awnyvf,"How about reporting undocumented Polish workers to ICE
+
+Not really a bit just would be funny",,political,non-political,unflagged_changed,Discussion of reporting undocumented workers to ICE relates to immigrant labor and US immigration enforcement.,"Discussion of undocumented workers in the US context, but no substantive political content about policies or institutional practices.",relevant,US,keep,exclude
+t3_1kut1ip,"ICE Detains US-Born Worker, Calls His Real ID Fake, During Workplace Immigration Raid
+
+",,political,political,unflagged_unchanged,"Discussion of ICE immigration enforcement affecting employment in the US context, involving a US-born worker, which touches on immigration policy and its impact on workers.","The text discusses ICE detaining a US-born worker during a workplace immigration raid, which involves immigration enforcement affecting employment in the US context and touches on institutional practices.",relevant,US,keep,keep
+t3_6w01ns,"[Politics] - Judge denies request for records on H-2B visa rejections | Washington Times
+
+",,political,political,unflagged_unchanged,Discussion of H-2B visa rejections and a judge's denial of record requests relates to employment-based immigration and involves substantive policy discussion.,The mention of H-2B visa rejections and a judge denying a request for records relates to employment-based immigration policy and institutional practices in the US.,relevant,US,keep,keep
+t3_cbjrr0,"Gobierno de EU anuncia 30,000 visas mas para trabajadores temporales H-2B
+
+",x,non-political,political,flagged_changed,"The post mentions H-2B visas, which are a US employment-based visa program for temporary workers, establishing relevance to immigrant labor in the US context. The content does not discuss policy, effects, or broader issues, making it non-political.","The text mentions the H-2B visa program, which is a US employment-based visa for temporary workers, and discusses an announcement by the US government, indicating political content related to immigration policy.",relevant,US,keep,keep
+t3_adg08y,"H2A ODST pinups with Futanari Alts and bonus lesbian foreplay [Halo] (Bravo44 aka Rookie425)
+
+",,non-political,non-political,unflagged_unchanged,"The text references 'H2A' in the context of 'Halo' gaming content, not employment or immigration programs; no substantive employment or immigration discussion is present.","The text references 'H2A' in the context of 'Halo' gaming content, not employment-based immigration programs. The topic is unrelated to immigrant labor, and there is no substantive US context.",irrelevant,other,exclude,exclude
+t3_99cbr5,"FACT and Ubp10 collaborate to modulate H2B deubiquitination and nucleosome dynamics
+
+",,non-political,non-political,unflagged_unchanged,"The text discusses a biological process involving H2B deubiquitination and nucleosome dynamics, which is unrelated to immigrant labor, employment-based immigration, or work visas.","The text discusses a biological process involving H2B deubiquitination, which is unrelated to immigrant labor, employment-based immigration, or work visas. The context is entirely outside the scope of the topic.",irrelevant,other,exclude,exclude
+t3_1kfosfa,"I have an H-1B approved under consular processing but never activated. I am currently on a STEM OPT EAD. Can another employer file an H1B petition for me with COS with the existing approval?
+
+",x,non-political,non-political,flagged_unchanged,Discussion of H-1B and STEM OPT EAD employment-based immigration programs in the US context without political content.,Discussion of H-1B and STEM OPT EAD employment programs in the US context without political content.,relevant,US,keep,exclude
+t3_1jmdi0u,"H1B or no H1B
+
+I’m an international student currently on F1 OPT. This is my first chance at the H1B lottery. 
+
+I sent my H1B lottery application through a consultancy, but I do not have a project with them yet. I got to know today that my H1B got picked through this employer (the consultancy). 
+I need to get a project with a client by June for them to file my H1B (send the packet to USCIS for final approval). However, this would be a contract job which has its own cons.
+
+I’m also currently in the process of interviewing with another Big FinTech company that I would really love to work at. This would be a full time position.
+
+However, if I get an offer from this Fintech company, I would have 2 options:
+1. Prioritise my H1B, get a project by June, work a contract job for the time being and try for a full time job later in the future.
+Best case scenario, if I get an offer from this Fintech company, I could ignore it for the time being and ask them to take me in later in the future once I have my H1B approved. 
+If not, I can still always switch to any other employer with my H1B being transferred. 
+
+2. Let go of this H1B selection, and try my luck the next two years. 
+
+
+I spoke to a couple of people, and they said as an international student, H1B is more important, so go with the 1st option. 
+
+But I’m kind of stuck and confused, since I’ve worked really hard and really want to take that Big Fintech offer if I clear all the rounds.
+
+
+What do I do? Please help. ",x,non-political,non-political,flagged_unchanged,"Discussion of H1B visa application, OPT, and employment options for an international student in the US.","Discussion of H1B visa application process, OPT status, and employment options for an international student in the US.",relevant,US,keep,exclude
+t3_vw0fk6,"H2A Blur Cutscenes models?
+
+Hi all, I wondered if some of the models used in H2A pre-rendered cutscenes were available somewhere.
+
+To be more precise, I'm looking for Gravemind and Flood Regret models
+
+Thanks for any help you can provide :)",,non-political,non-political,unflagged_unchanged,"The text discusses H2A in the context of video game models, not employment or immigration programs, making it irrelevant to immigrant labor.","The text discusses video game models related to H2A, which refers to a Halo game, not the H-2A visa program. The context is unrelated to immigrant labor, employment-based immigration, or US employment policies.",irrelevant,other,exclude,exclude
+t3_zpl9qg,"The whole (6500 migrant workers' death) is a westerm media sham, and it's getting more sickening to hear it from USA and Europe national, oblivious to the fact that THEIR corporations are the major sponsors of slave labor and workers' death!
+
+[Fact check: How many people died for the Qatar World Cup?](https://www.dw.com/en/fact-check-how-many-people-have-died-for-the-qatar-world-cup/a-63763713)",,political,political,unflagged_unchanged,"Discussion of migrant workers' deaths and corporate sponsorship of labor in Qatar, which involves employment-based labor issues but is centered outside the US.","Discussion of migrant workers' deaths and corporate sponsorship of labor in Qatar, which involves employment-based labor issues but is centered outside the US.",relevant,other,exclude,exclude
+t3_13jic1k,"Would this scenario be considered as H1B Fraud by USCIS?
+
+[deleted]",x,non-political,non-political,flagged_unchanged,The mention of H1B and USCIS establishes US employment-based immigration context; the content is a practical question about visa rules without political discussion.,"The target references H1B visas and USCIS, establishing relevance to immigrant labor in the US context. The question about H1B fraud does not involve substantive discussion of policy, enforcement, or institutional practices, making it non-political.",relevant,US,keep,exclude
+t3_1degexl,"Applying for Canada tourist visa from usa on expired h1b stamp and valid i797
+
+I have a valid h1b extension approval and my last h1b stamping has expired. I live in the usa.
+
+I need to travel to Canada later this year and am aware about the AVR rule that allows travel for 30 days to Canada without h1b stamp and a valid i797. 
+
+I am applying for the Canada visitor visa and it has a question ""Do you currently hold a valid US immigration visa""
+
+If I respond yes, it is asking me for an expiration date and a visa number. As far as I understand, visa number is given once the visa is stamped on the passport. Unfortunately I don't have a unexpired visa number because my current h1b is not stamped. 
+
+How should I answer this question? If I answer no to the question, would that be an issue with my application since I am applying from USA. How will they know that i have a valid i797 and I can travel under AVR.
+
+Any help would be really appreciated.",x,non-political,non-political,flagged_unchanged,"Discussion of H1B visa status and travel to Canada under AVR rule, involving US immigration documents and employment-based visa context.","Discussion about H1B visa status and travel to Canada under AVR rule, focusing on procedural questions about visa applications.",relevant,US,keep,exclude
+t3_5hiqmh,"Won’t allow H1B visa holders to replace US workers: Trump
+
+",,political,political,unflagged_unchanged,"Discussion of H1B visa policy and its impact on employment, relevant to US context and involving immigration/labor policy.","Discussion of H1B visa policy affecting employment in the US context, involving a policy decision.",relevant,US,keep,keep
+t3_1ona8ut,"H1B Renewal Possible Outside US ?
+
+Hi,
+
+My H1B was approved in 2024 and is valid until Oct 2027. My visa is valid till Feb 2026, but I couldn’t travel because of different reasons. If I apply for visa stamping again after expiry in 206, with employer approval and an updated offer letter, can I use the same petition, or would I need to go through the lottery again?
+
+Thanks.
+",x,non-political,non-political,flagged_unchanged,"Discussion about H1B visa renewal process, employment-based immigration, and visa stamping in the US context without political content.",Discussion about H1B visa renewal and visa stamping in the US context without political content.,relevant,US,keep,exclude
+t3_1opokvj,"H1B Visa Fraud Explained By Those Who Know...
+
+",,political,political,unflagged_unchanged,"The mention of H1B Visa Fraud relates to employment-based immigration in the US and involves discussion of immigration policy and potential exploitation, which is political content.",The mention of H1B Visa Fraud relates to employment-based immigration in the US and involves substantive discussion of institutional practices and potential exploitation.,relevant,US,keep,keep
+t3_1k0t4jp,"Going on a cruise while H1B is pending
+
+[removed]",x,non-political,non-political,flagged_unchanged,"The target mentions H1B, which relates to US employment-based immigration, but the removed body prevents confirmation of employment context or geography beyond the H1B reference.","The mention of H1B indicates employment-based immigration in the US context, and the content appears to be a practical question about personal travel while awaiting visa status, which is non-political.",relevant,US,keep,exclude
+t3_18mzrpz,"H1B wrong expiry
+
+Hi, I was approved for an H1B a little while ago and recently activated it at a border (was previously on a different visa). After when checking my I-94 number online, I noticed they put the wrong expiry date (Sept 2024 when the USCIS approval notice says Sept 2025). Is this something I need to go back to a border to fix? Thank you!",x,non-political,non-political,flagged_unchanged,Discussion of H1B visa approval and I-94 expiry date relates to immigrant labor in the US context and involves individual application procedures.,Discussion about H1B visa expiry dates and I-94 information relates to employment-based immigration in the US and involves individual procedural concerns without political content.,relevant,US,keep,exclude
+t3_mh6oz9,"Chances of revised H1B wage levels being passed and how it would help reduce the backlog
+
+I read that the Biden Administration has decided to delay the H1B wage hikes till next year. I wanted to know if that rule has any chance of being passed, and if it does, how much would it help reduce the backlogs for Indian and Chinese immigrants working in companies like Google/Facebook that offer very high salaries which are usually on par with what is offered to citizens.",,political,political,unflagged_unchanged,"Discussion of H1B wage levels and their impact on backlogs for immigrant workers in US companies like Google/Facebook, involving US immigration policy and labor-market effects.","Discussion of H1B wage levels and their impact on backlogs for immigrant workers in US companies like Google/Facebook, involving US immigration policy and employment.",relevant,US,keep,keep
+t3_8fiw5p,"[World] - Indian-origin man sentenced to prison for H1B visa fraud in US
+
+",x,non-political,non-political,flagged_unchanged,"Mentions H1B visa fraud in the US, which relates to employment-based immigration.","Mentions H1B visa fraud in the US, which relates to employment-based immigration programs.",relevant,US,keep,exclude
+t3_1jox390,"H1B lottery Results
+
+Hi Guys,  
+Are all results for H1B lottery out or are they released in phases.",x,non-political,non-political,flagged_unchanged,"Discussion about H1B lottery results, which relates to employment-based immigration in the US, with no political content observed.","Discussion about H1B lottery results, which relates to employment-based immigration in the US, with no political content.",relevant,US,keep,exclude
+t3_1em18ch,"Have you left the US and applied for an H1B job from abroad?
+
+I am a 26-year-old female, India-born and got my H1B last year after 8 years in the US. In February of last year, my boyfriend suddenly passed away. Around a mouth after the funeral, I found out I wasn't selected in the first lottery. When a second lottery was conducted and I was approved, it felt almsot godsent. He was American born and raised so never had to deal with these issues, but I cried to him about it so many times and feared it would distance us one day. Little did I know we would be distanced in this awful way.
+
+The ability to continue working here has been bittersweet. Working here on H1B meant I could be close to his family, who I don't know how I would've survived the first year of grief without. Being able to easily visit them and having them for major milestones such as his birthday, death anniversary, and holidays, means a lot. Even though we can now never get married, they forever treat me as their daughter. That being said, the actual working part has been hard. If it were up to me, I would've taken an extended career break and just time to heal. I didn't qualify for bereavement leave so used up a lot of PTO and had to file paperwork for a medical case. My parents also live in India and my company doesn't allow remote work there, and after such a major loss, I feel a desire to spend more time with them because I know time is never guaranteed. While I make decent money and am living a life I dreamed of in so many ways, without the one I love - a lot feels meaningless. Everything I love I feel a fast-paced lifestyle is getting extremely difficult to keep up with. The grief is very difficult and I don't have the energy I have before. I have been getting physically sick a lot, feel very burnt out, and think a more nourishing environment may be beneficial. It's not easy because I worked really hard to build a life here, but the limitations of not having a green card (no break, no extended travel, etc.) prove additional challenges during this already tumultuous time. I don't want to fully scrap my dreams here, but with my overall health I often think leaving the country for a while to sort myself out and figure out what I want could be beneficial.
+
+**So the situation is:**
+
+I completed two years with my employer. One of them being on H1B. They said they plan to file for PERM/i140 after two years on H1B, which would be next year.
+
+If I continue to stay here, eventually I do want to look for other jobs. Ideally closer to where his family is so I can be around support and live in a more slow-paced city. But I also understand if I stay with my current role, I can more quickly get a priority date to retain.
+
+**My questions are:**
+
+1. If you leave the country with remaining time on H1B, how does the H1B job transfer process work? How is it different with employers than if you were to go through the H1B transfer while still being in the US?
+2. If I leave, giving I am retaining my H1B visa, would it be impossible to just visit the US during this time? Would the only way to come back be with a valid job offer?
+
+**Would appreciate any input and experience from those who are educated on this or who have left the country and come back with an H1B job transfer from a new employer.**",x,non-political,non-political,flagged_unchanged,"Discussion of H1B visa employment, job transfer processes, and work limitations under H1B in the US context without substantive political content.","Discussion of H1B visa employment, job transfer processes, and work restrictions in the US context without substantive political evaluation of policies or institutional practices.",relevant,US,keep,exclude
+t3_dmc1xu,"Can you switch careers on H1B?
+
+Hi all,
+
+I currently have a BS and MS in civil engineering and have worked as a structural engineer for 4 years. I'm currently on  H1B visa and have 5 more years of it remaining. I'm thinking about going back to school full-time for another master's degree in computer science and switch to software engineering field. This means I have to change status from H1B to F1. Question is after I graduate, can I find another job using my current H1B petition and use the remainder period of time? Or will I need to start and apply a new H1B petition and go through the lottery again?
+
+​
+
+Thanks,",x,non-political,non-political,flagged_unchanged,Discussion about changing H1B visa status to F1 for education and re-entering the workforce relates to employment-based immigration and visa procedures in the US context without political content.,Discussion about changing H1B visa status to F1 for education and re-entering the workforce relates to employment-based immigration programs in the US without political content.,relevant,US,keep,exclude
+t3_6lf647,"can any H1b transfer candidates brought on to the BIG 4 as experienced hires tell me about the process
+
+",x,non-political,non-political,flagged_unchanged,Discussion of H1B transfer process within the context of employment at the BIG 4 firms in the US.,Discussion about H1B visa transfer process in the context of employment with the BIG 4 firms in the US.,relevant,US,keep,exclude
+t3_otocfg,"H1B Stamping needed; Travel to and back from India
+
+[deleted]",x,non-political,non-political,flagged_unchanged,"H1B Stamping refers to a US employment-based visa program, establishing relevance and US context; no political content is observable.",The mention of H1B stamping and travel to India relates to US employment-based immigration procedures.,relevant,US,keep,exclude
+t3_1j3ttp8,"Proof to enter United States on H1b as Canadian Citizen
+
+Hi,
+
+I am applying NEXUS for the first time for my wife who is on H4 residing in United States. Generally for Canadian citizens as most of you know there is no visa, its only i94 or entry stamp. I chose proof to be as Canadian Passport for that particular question. Because the other option is Visa where it asks for Visa number so I chose Passport as the option. Is that the right option that I've selected?",x,non-political,non-political,flagged_unchanged,"Discussion about H1B and H4 visas in the US context, focusing on application procedures without political content.","Discussion about H1B visa and entry into the US as a Canadian citizen relates to employment-based immigration and visa procedures, establishing US context and non-political content.",relevant,US,keep,exclude
+t3_1jtotwe,"Time taking to process H1B after interview
+
+Hey 
+
+I am planning to travel to India, next month, I just got my interview dates and it’s little messy, I got VAC at May 15th and have my interview at 27th, (long gap between them but that’s the dates I got). And how much time it takes for the processing after the interview till getting the passport ?? 
+
+I am curious about the H1B processing and interview, anyone who went to India for H1B interview, can you share your experience and also provide when you got the passport after the interview ? 
+
+Thanks 
+",x,non-political,non-political,flagged_unchanged,Discussion about H1B visa processing timeline and interview experience relates to immigrant labor in the US context and focuses on individual application procedures.,"Discussion about H1B visa processing times and interview experiences relates to employment-based immigration in the US context, but does not discuss political matters such as policy decisions, institutional practices, or workers' rights.",relevant,US,keep,exclude
+t3_1lwh68q,"Do H1B immigrant need to work more than the working hours
+
+My friend went to Washington, D.C from India and is living in Bellevue. He works in an IT firm, and his colleagues, who are U.S. natives, work 8 hours a day. However, my friend, who is on an H1B visa, is working more than 9 hours a day with a high workload. Are there any rules or anything that can help him? Please help.",x,non-political,political,flagged_changed,"Discussion of H1B visa holders working more hours than U.S. natives in a U.S. context, focusing on employment conditions without political discussion.",Discussion of H1B visa holders working longer hours compared to U.S. natives raises questions about employment conditions and potential policy implications.,relevant,US,keep,keep
+t3_1o57nrj,"Everyone’s angry about the new $100K H-1B fee — this indie book captures what the headlines don’t 🇺🇸
+
+With all the chaos around the new $100,000 H-1B fee and layoffs hitting visa workers again, it feels like no one’s really listening to the human side of the story.
+
+I recently came across a short indie book inspired by the everyday lives of immigrants who built their dreams in America — and what happens when the system turns against them.
+
+It’s raw, honest, and painfully relevant right now.  
+If this topic hits close to home, please consider checking it out and leaving an honest review — it helps indie authors get noticed and keeps our stories alive.
+
+👉 [https://www.amazon.com/dp/B0FVV1S79D](https://www.amazon.com/dp/B0FVV1S79D)  
+👉 [https://books2read.com/b/49yBZM](https://books2read.com/b/49yBZM)
+
+No politics, no corporate spin — just the real H-1B struggle in words.",,political,political,unflagged_unchanged,"Discussion of H-1B fees and their impact on immigrant workers in the US, touching on policy and systemic issues affecting employment.",Discussion of the H-1B visa fee and its impact on workers connects to employment-based immigration policy and institutional practices affecting workers.,relevant,US,keep,keep
+t3_1ihote4,"Concerned About H1B Stamping – Need Recent Experiences
+
+Hello everyone! 👋🏼
+
+With everything going on in the news, I’m feeling pretty anxious about traveling back home for my H1B stamping. This will be my first time getting stamped - I transitioned to H1B with COS approval in October 2023, but my last visa stamp (from my previous F- 1 status) expired in December 2024.
+
+I have a Dropbox appointment scheduled for the last week of March at Chennai Vac, and I’m worried about potential delays or issues given the current environment. Has anyone recently gone for stamping? Are 221g cases increasing? I just want to avoid getting stuck back home.
+
+Would really appreciate any insights or recent experiences. Thanks in advance!",x,non-political,non-political,flagged_unchanged,Discussion about H1B stamping process and personal experience with visa appointments relates to immigrant labor in the US context without political content.,"Discussion about H1B visa stamping and related procedures, which are employment-based immigration programs in the US, without political content.",relevant,US,keep,exclude
+t3_1n9q1uj,"H1B Change of Status petition with H4
+
+[removed]",x,non-political,non-political,flagged_unchanged,H1B Change of Status petition with H4 refers to US employment-based immigration programs.,H1B Change of Status petition with H4 refers to US employment-based immigration programs.,relevant,US,keep,exclude
+t3_1g919uv,"H1B still in processing in Vermont received- receipt 28th June. Has ANYONE got Vermont approval?
+
+",x,non-political,non-political,flagged_unchanged,Discussion about H1B visa processing in Vermont relates to employment-based immigration in the US and focuses on individual application status without political content.,Discussion about H1B visa processing in Vermont relates to employment-based immigration in the US without political content.,relevant,US,keep,exclude
+t3_1hq3785,"H1b rfe
+
+What are my options that Got laid off from company A and joined company b after month but they sent petition to USCIS after 2 days of grace period. Now I got an RFE that out of status of 2 days. Can anyone please help me to how to respond to RFE?",x,non-political,non-political,flagged_unchanged,Discussion of H1B visa petition and USCIS RFE relates to immigrant labor in the US context and focuses on individual application procedures.,Discussion about H1B visa status and responding to an RFE relates to employment-based immigration in the US without political content.,relevant,US,keep,exclude
+t3_1phdew4,"[World] - 'I am struck': Indian H-1B kidney doctor can't join practice in North Carolina; awaiting $100,000 fee waiver | Times of India
+
+",x,non-political,political,flagged_changed,Mentions H-1B visa program and employment context in the US.,"Discussion of an H-1B visa issue affecting employment in the US, with mention of a fee waiver request.",relevant,US,keep,keep
+t3_2zbii0,"[#1] Anyone in the Seattle have an ""H1B experience""? I asked my Microsoft buddies buy they change the subject of discussion. [seattle] 0 comments
+
+",x,non-political,non-political,flagged_unchanged,"Mentions H1B visas and employment at Microsoft in Seattle, establishing US context and immigrant labor topic without political content.","The mention of H1B visas in a US context (Seattle) relates to employment-based immigration, but the text does not discuss policy, institutional practices, or political matters.",relevant,US,keep,exclude
+t1_nmaktdm,"When something sounds like it might be too good to be true, there's a good chance it is.
+
+Your descriptions of this company are full of future hopes, like:
+
+\- Continuing to enjoy working with them (might be different after your experience here, with you having a bit more leverage possibly)
+
+\- It being a safe path to an OPT (This is your dream speaking, not your reason)
+
+\- After you get the OPT + STEM Extension... (You're assuming you won't just get it, it's already as good as gold all the way through)
+
+\- Applying to and obtaining a high paying job are two very different things.
+
+\- Hope to get an H1B (Again, hoping and actually getting are too different things).
+
+Looking at the above, I see \*five\* consecutive ""Best Case Scenario"" assumptions, with each one building on the one before. You're into data, so think about the probabilities here. Are they good odds that every possible good thing happens specifically to you?
+
+I find that it's always good to assume that most things will \*not\* go your way, and to plan accordingly. Dreams are great, but I think it's important one recognizes that dreams very often never come true. Most of us end up with ""Good Enough"" - if we're lucky - and it isn't negative to contemplate the likelihood of this possibility for you; just realistic and human.",x,non-political,non-political,flagged_unchanged,"Discussion of OPT, STEM extension, and H1B visas in the context of employment prospects for international students in the US, without substantive political content.","Discussion of OPT, STEM extension, and H1B visas in the context of employment planning without substantive political content.",relevant,US,keep,exclude
+t1_fjswigo,"corrupt corporations colluding with corrupt governments means mutually beneficial results for the two. look at how the prison industry is basically slave labor, then look at how the concentration camps for immigrants are extensions of the prison industrial complex. also, the fact that you can be reported to ICE at any moment is an incentive to put up with all kinds of exploitation.",,political,political,unflagged_unchanged,"The comment discusses immigration enforcement (ICE) and its impact on employment and exploitation, which relates to immigrant labor in the US context and includes political content about systemic issues and policies.","The comment discusses immigration enforcement (ICE) and its impact on workers' rights and exploitation, which is relevant to immigrant labor in the US context and involves political content about institutional practices and workers' rights.",relevant,US,keep,keep
+t1_mrvfkzf,"Oh shut up. People constantly complained about ICE before, but not that it matters here because the ICE under this current administration is a whole new level of fucked. No warrants, no due process, grabbing people who look ""illegal"" and either detaining them for days (even if they show identification) or just straight up sending them to CECOT, etc. They are allowed to do what ever they want with literally no oversight, and Trump plans to expand the force by 20,000. This whole process and plan so far has the bill over 2 billion dollars. All this money wasted, and for what? Cool, we ruined the lives of working immigrants and their families who are doing some of the most physically demanding labor in the country. We devastated the meat, construction, and farming industries that we rely on. Just answer me. How does any of this make America better? Why do you want this?
+
+TDS is real, and it's when you cultist believe that this fucking idiot and the sycophants around him has your best interest in mind and know what they're doing.",,political,political,unflagged_unchanged,"Discussion of ICE enforcement affecting immigrant workers in the US, including impacts on industries reliant on immigrant labor and critique of immigration policy.","Discussion of ICE enforcement affecting immigrant workers in the US, including detention, due process, and impact on labor sectors like meat, construction, and farming.",relevant,US,keep,keep
+t1_dvcl613,"You're using the word 'criminal' very loosely.
+
+>Some may assume that all immigrants who are in the United States without legal status must have committed improper entry. This simply isn't the case. Many foreign nationals legally enter the country on a valid work or travel visa, but fail to exit before their visa expires for a variety of reasons.
+But mere unlawful presence in the country is not a crime. It is a violation of federal immigration law to remain in the country without legal authorization, but this violation is punishable by civil penalties, not criminal. Chief among these civil penalties is deportation or removal, where an unlawful resident may be detained and removed from the country.
+
+http://blogs.findlaw.com/blotter/2014/07/is-illegal-immigration-a-crime-improper-entry-v-unlawful-presence.html",,political,political,unflagged_unchanged,"Discussion of immigration law violations, unlawful presence, and deportation in the US context, with analysis of legal distinctions between criminal and civil penalties.","Discussion of immigration law violations, unlawful presence, and deportation policies in the US context.",relevant,US,keep,keep
+t1_enyk0zu,"This is the best tl;dr I could make, [original](https://www.foxnews.com/us/ice-hire-contractor-transport-225000-migrant-shelters) reduced by 66%. (I'm a bot)
+*****
+> The Trump administration is looking to hire a private contractor that will be responsible for transporting approximately 225,000 migrant children and families to shelters across the country over the next five years as they wait for their asylum claims to be processed.
+
+> ""Sometimes the contractor will have to plan commercial or charter flights in a period of less than 24 hours,"" the document states, highlighting an increased need for ""On demand escort-services"" as the Trump administration addresses a large influx of migrants from Central America who come to the U.S.-Mexico border to claim asylum.
+
+> President Trump announced a plan to ""Transform"" America's immigration system on Thursday, introducing a system to favor admissions based on job skills rather than family ties.
+
+
+*****
+[**Extended Summary**](http://np.reddit.com/r/autotldr/comments/bpxeej/ice_to_hire_contractor_to_transport_225000/) | [FAQ](http://np.reddit.com/r/autotldr/comments/31b9fm/faq_autotldr_bot/ ""Version 2.02, ~400662 tl;drs so far."") | [Feedback](http://np.reddit.com/message/compose?to=%23autotldr ""PM's and comments are monitored, constructive feedback is welcome."") | *Top* *keywords*: **Trump**^#1 **document**^#2 **family**^#3 **SYSTEM**^#4 **migrant**^#5",,political,political,unflagged_unchanged,Discussion of migrant transportation by ICE in the US and Trump's immigration system transformation policy.,"Discussion of ICE hiring a contractor to transport migrant children and families in the US, involving immigration policy and institutional practices.",relevant,US,keep,keep
+t1_jd4yo2g,"You wrote a lot but what is consistent in what you wrote is, at best, a position of willful ignorance. At worst, you're being intentionally disingenuous. Either way, ""often"" isn't the same as ""always and consistently."" Ignoring instances that are in contrast with your belief that anyone under 18 is a child won't change that fact. I esepcially loved that you asked me to google a summary of your argument as if that would prove anything. You're falling victim to confirmation bias, boss.
+
+Yes, the United States does treat those under 18 as children under *certain* circumstances. As does the media. However, there are thousands of times a year where the U.S. legally treats people under 18 as adults. Ever heard of the United States criminal justice system? It's been used, on more than one occasion, to charge people as young as 13 years old as adults with punishments up to and including **life in prison**. We even sentence those under 18 to death in this country, though these days they are adults by the time the state takes their life. Historically, that's not true but we'll consider the last 60 years of not doing that a win. There is also a renewed wave across the country aimed at rolling back child labor laws. It's already passed in Arkansas.
+
+Similarly, the media has sexualized underage girls for decades, treating them not as children but adults. See Britney Spears , Miley Cyrus, or most any underage pop star. The media also consistently treats minority teenagers both north and south of that 18 year line as dangerous adults when they commit crimes or potentially dangerous adults when they are vicitmized by police brutality or murdered by police.
+
+I like how you cite ICE, a notorious offender of crimes against children. Written policy means fuck all when your actions are inconsistent with it.
+
+[https://www.aclu.org/news/immigrants-rights/the-ice-kids](https://www.aclu.org/news/immigrants-rights/the-ice-kids)
+
+Also, you should really read your sources. You spent a few paragraphs on the UN and the UNCRC, getting some minor details wrong and missing a major detail. The minor: your wikipedia article states that there are now 196 countries who have signed onto the CRC, all except one elligible country. The major: care to take a guess at which country of the 197 elligible has not yet ratified the CRC? I'll give you a hint, it summarily defeats any semblance of an argument you had. It's the fucking United States of America. Yeah, those motherfuckers lmao.
+
+It's abundantly clear that the United States is not consistent in its treatment of those under 18. They won't ratify the CRC, being the last holdout. They lock up 13 year olds for life and sentence 17 year olds to death.
+
+There is no real justification for prohibiting gender affirming medical treatments. That's plainly obvious when you realize the Republican state officials and legislature are trying to ban all gender affirming care, not just the surgical treatment. Though even then, mastectomies have been performed for hundreds of years. They aren't experimental. We know this. Theoretically, banning puberty blockers would create a greater need for gender affirming surgery, no? It's all so illogical and clearly just political theater to drum up fear and outrage. Framing it as children, as oppposed to the more accurate term ""adolescents,"" helps spark outrage and fear. That's why the Republicans continue to do it.",,political,political,unflagged_unchanged,"The content discusses U.S. treatment of minors in the criminal justice system, media portrayal, and ICE policies, but does not meaningfully connect to immigrant labor, employment-based immigration, work visas, or immigration enforcement affecting employment.","The comment discusses U.S. treatment of minors in the criminal justice system, media portrayal of underage individuals, and U.S. non-ratification of the CRC, which involves political evaluation of institutional practices and policies.",irrelevant,US,exclude,exclude
+t1_kxxuspf,"Short term China will do well, long term EVs will wind up much cheaper to make than internal combustion ever was, so getting costs below historic ICE costs won't be that hard... but only after battery tech has gone through enough cycles of improvement.
+
+Who cares who 'wins' the EV wars really, everybody is going to wind up with massive amounts of robotic automation and ever falling prices over the next couple decades so the need to be reliant on over nations for production will hit a wall and then fall off a cliff. What happens in the meantime on anything but AI and robotic labor is rather inconsequential in the big picture of things because the costs to produce all those goods will drop to a fraction of today's costs and there won't be much incentive for globalized production like today.
+
+Basically the strategy should be benefit from cheap foreign labor while you still can while not falling behind in AI and robotic automation, everything else doesn't really matter.
+
+Because we are talking about getting battery costs down mostly that means China is going to have the affordable options first since they are cheaper and already produce a lot of batteries vs any other country. You can't really expect the richest countries to come out with the cheapest breakthrough products. They can have breakthrough, they just can't be the cheapest price point and for now EVs are struggling with battery costs and capacity. 
+
+There is no reason to ever think it could work out any other way other than the US/EU stumbles on a exponentially better battery tech.",,non-political,non-political,unflagged_unchanged,"The content discusses global production trends, automation, and battery technology without mentioning immigrant labor, employment-based immigration, or work visas. The focus is on economic and technological factors rather than labor or immigration policies.","The text discusses global EV production, battery technology, and automation without mentioning immigrant labor, employment-based immigration, work visas, or immigration enforcement affecting employment.",irrelevant,other,exclude,exclude
+t1_nlzwma4,"
+
+Thanks so much for taking the time to write that out that was super helpful! 
+
+I had one more question about the U.S. side, especially around the H-1B visa after graduation. I keep hearing mixed things about how realistic it actually is to stay back and work there long-term.
+
+If someone does a Master’s in Simulation, CFD, or Computational Engineering, how does it usually go after the OPT period?
+
+Is the H-1B lottery really that tough to get through?
+Does having a STEM master’s degree make any real difference?
+And if you don’t get picked, what other options do people usually go for to keep working?
+
+Also, I’m from a mechanical background, so I’m wondering if it is genuinely harder to find a job with visa sponsorship compared to those from computer science? Most people say the IT crowd has it easier with U.S. employers, and I’m curious if that’s true from your experience. and also recentally only I got converted into GET. Before I was working there as an intern for 8 months. And I also have other two internship experience of 4 months and 20 days
+
+Would love to hear your take on it.it’d really help me get a clearer picture before deciding.",x,non-political,non-political,flagged_unchanged,"Discussion about H-1B visas, OPT, STEM degrees, and employment opportunities for international students in the U.S. after graduation.","Discussion about H-1B visas, OPT, STEM degrees, and employment opportunities in the U.S. after graduation, focusing on individual career logistics without political analysis.",relevant,US,keep,exclude
+t1_fa93kby,"But not sharing information with ICE has nothing to do with the claim that the state is "" letting droves"" of illegal immigrants into the country.
+
+So there is mass state backed welfare fraud in california involving illegal immigrants and state leadership? Where is there evidence of this? 
+
+I'm not sure why parenting came into this conversation. I would rather my teenager focusing on school or working a job where he/she interacts with others in a customer/server relationship. Not picking strawberries. 
+
+It's healthcare for low income, young, undocumented immigrants. It won't drain the taxpayer because they're young and low income. It's a very select group of people. People receiving Medicare benefits cost the taxpayer so much more. let's keep in mind that this policy is VERY recent and you were under the assumption that in california, welfare benefits (not healthcare benefits) were available to illegal immigrants. That is just false. Where did this idea that illegal immigrants are draining tax dollars from Californian taxpayers come from? If that were true, wouldn't the homeless population in LA be predominantly latino ?",,political,political,unflagged_unchanged,"Discussion of illegal immigrants receiving healthcare benefits and implications for taxpayers, involving state policies and welfare fraud claims in California.","Discussion of illegal immigrants receiving healthcare benefits and implications for taxpayer costs relates to immigrant labor and employment in the US context, with political content about welfare fraud claims and policy impacts.",relevant,US,keep,keep
+t1_j7hnjbb,"Five main ways:
+
+\- Transfer with a company you already work for in the UK that has a US office/subsidary/branch (see L1-B/L1-A).
+
+\- Student visa that leads to Optional Practical Training (OPT) to work in the US temporaily)
+
+\- Exceptional ability in a particular field (see O-1, EB-1, EB-2 NIW) - requires national/international recognition or academic achievement beyond a PhD.
+
+\- Investment visas - requires starting a business in the US with at least $200k (E-2) or $5M (EB-5) that creates a certain number of US jobs.
+
+\- Marriage to a US Citizen or Greencard holder or other immediate relative path.
+
+Considering the last option is out (your partner is also British), you are pretty much out of options unless you re-train in some other field. It is technically possible for you to qualify for something like H-1B but no real employer will spend $10,000s on employing you from the UK after months of waiting.
+
+Have you considered Canada?",x,non-political,non-political,flagged_unchanged,"Discussion of US employment-based visas (L1, H-1B, OPT, O-1, EB-1, EB-2, E-2, EB-5) and immigration options, with mention of employment in the US and other countries like Canada.","Discussion of US employment-based visas (L1, H-1B, OPT, O-1, EB-1, EB-2, E-2, EB-5) and immigration pathways, with mention of employment in the US and other countries like Canada.",relevant,mixed,keep,exclude
+t1_gq4cmwv,"Nobody steals or takes a job. They’re given a job by a business owner who is comfortable paying less than competitive wages (or even less than federal minimum wages) to someone who isn’t in the country legally and therefore can just be turned over to ICE if they complain.  
+American citizens with stable businesses are taking advantage of vulnerable migrants *and* screwing over other Americans.  And they’ve done a very good job of convincing those poor Americans it is in fact the migrants’ fault for being taken advantage of.",,political,political,unflagged_unchanged,"Discussion of employment of undocumented migrants by US business owners and its effects on American workers, involving US employment context and policy implications.","Discussion of employment of undocumented migrants by US business owners and its impact on American workers involves immigrant labor and US employment context, with political content about institutional practices and workers' rights.",relevant,US,keep,keep
+t1_ewiyy1q,"https://pjmedia.com/trending/report-nearly-90-of-illegals-fail-to-show-up-for-court-hearings/
+
+Uh ice officials are ignorant about ppl showing up? K . You know more than them.
+
+Yes they are a danger . I worked with guys that tell me all about how this shit works. They still buy and sell drugs as a means to make more money . Get cash paying jobs don’t pay taxes etc.  it’s not morally bankrupt to enforce the law. Also the agents said they made sure there was one parent with the children at all times. Look it up. Your being fed shit. Who do you believe ? The immigration officials or the media? I’m going with immigration officials . Much less likely to bull shit  and make things up since their jobs are actually in the line if they mess up . Unlike reporters and media who redact stories all the time . 
+We are not morally bankrupt as a country. Maybe that’s you projecting or hoping that we are because you want to believe the lie that America bad.",,political,political,unflagged_unchanged,"Discussion of immigration enforcement and its effects on employment, including references to ICE and work-related activities of undocumented individuals.","Discussion of immigration enforcement (ICE) and its impact on employment and workers, including references to illegal immigrants and law enforcement practices.",relevant,US,keep,keep
+t1_li0mxla,"Yes, but the point I'm making is that they probably realized that domestic workers simply didn't want those jobs. Even though they brought in H-2A workers, they were legally required to hire any domestic that applied. There was probably a severe lack of domestic applicants, hence why it ended up being overtaken by migrant workers.
+
+I despise JD Vance. But to me this was a pretty tough sell from the beginning from someone who knew jack shit about ag.",,political,political,unflagged_unchanged,"Discussion of H-2A workers and domestic workers in employment context establishes topic as relevant, US context is clear, and mentions of JD Vance and political opinions establish political content.","Discussion of H-2A workers and domestic workers in the context of employment, with mention of legal requirements and implications for migrant labor in the US.",relevant,US,keep,keep
+t1_je7bmdr,"Did it though? It was a complete repackaging of the original game that wasn't a remake like re4. It included a way to toggle during gameplay the new and old graphics which is still impressive today. It came with a bunch of new maps for Reach. Any issue with how the og graphics were not due to 343s mistakes but because of how Bungie handled the pc port of CE because they were difficult and didn't give GearBox the files they needed to make a proper port which caused all though inconsistencies. 
+
+While the new graphics weren't the best, coming from a new studio, it was a pretty solid package and him saying ""this is how you do a faithful remaster"" is insinuating that he's talking about all their remasters and h2A is one of the best remasters in gaming imo. 
+
+And again, re4 is a remake, it didn't rely on the original game to work",,non-political,non-political,unflagged_unchanged,"The content discusses a video game remaster (H2A) and its graphical changes, which is unrelated to immigrant labor, employment-based immigration, or work visas.","The text discusses a video game remaster (H2A) and its graphical changes, which is unrelated to immigrant labor, employment-based immigration, or work visas.",irrelevant,other,exclude,exclude
+t1_er6vwgp,"Well, for us crabs are cheaper.
+
+Yeah it’s because of the H2B visa cuts and the processing plants can’t find enough seasonal workers to pick them from the shells for canning, and by doing that he’s hurting the crabbers and the seafood distribution companies so as a net to our economy it’s a negative.  But for the average consumer I pay $10-20 less per dozen for whole crabs, so at least we have that going for us?
+
+I’m a liberal and that whole paragraph is true but also entirely tongue in cheek.",,political,political,unflagged_unchanged,Discussion of H2B visa cuts affecting seasonal workers and their impact on the economy and consumer prices constitutes meaningful discussion of immigrant labor in a US context and includes substantive discussion of immigration policy effects.,Discussion of H2B visa cuts affecting seasonal workers and their impact on the economy and consumer prices.,relevant,US,keep,keep
+t1_nblbw5o,"The job market is tough right now, and being a non-STEM major makes it much worse. 
+
+Remember - as a non STEM major you get only one year of OPT. This means you have one shot to find an employer willing to sponsor AND to get selected. And depending on what term you graduate, you could have a really short amount of time to find that because the H1B process only happens once per year in March-April. 
+
+If you want to come here for the education, do it - but try to keep a balanced mindset about your future path. Sure, Plan A might be to get a good job on OPT and H1B sponsorship - but keep a solid Plan B in mind too.",x,non-political,non-political,flagged_unchanged,Discussion of H1B sponsorship and OPT for international students in the US employment context without political content.,"Discussion of H1B process, OPT, and employer sponsorship in the US context without political content.",relevant,US,keep,exclude
+t1_gixa3p9,"We really don't.
+
+Frankly, I find it insulting that so many Americans think they can just jump ship to our country while theirs burns. We don't have the resources or interest to handle that kind of influx - to say nothing of them thinking simply being American is good enough to get in longterm without a visa or any kind of prep work.
+
+What's the plan for when they show up at the border and get told to go home?",,political,political,unflagged_unchanged,"The comment discusses immigration policy and enforcement in the US context, addressing the handling of an influx of immigrants and visa requirements.","The comment discusses immigration policy and enforcement in the US context, addressing the handling of an influx of immigrants and visa requirements.",relevant,US,keep,keep
+t1_nmht3am,"'m not against deportation, I'm against needless cruelty, terrorism, and the erasure of due process promised by the bill of rights. And before you say ""they aren't citizens, they don't have rights"" ICE is also kidnapping citizens under the premise that they are protesters and agitators.
+
+Here is an example of what is going on here in Portland
+
+[https://www.youtube.com/watch?v=dP7VqtCRQwM](https://www.youtube.com/watch?v=dP7VqtCRQwM)
+
+[https://www.reddit.com/r/oregon/comments/1o7ftaf/ice\_detained\_robby\_roadsteamer\_he\_was\_just\_in/](https://www.reddit.com/r/oregon/comments/1o7ftaf/ice_detained_robby_roadsteamer_he_was_just_in/)
+
+They are arresting LEGAL immigrants:
+
+[https://www.koin.com/local/washington-county/hillsboro-man-taken-held-by-ice-after-case-of-mistaken-identity/](https://www.koin.com/local/washington-county/hillsboro-man-taken-held-by-ice-after-case-of-mistaken-identity/) \- Victor Cruz is STILL IN CUSTODY BTW if you want to look that up. It's been over two weeks of wrongful detainment. Consider how that could impact your life if you didn't show up to your job for two weeks and couldn't feed your kids or pay your rent.
+
+[https://www.reddit.com/r/MarchAgainstNazis/comments/1ok65xw/unknown\_secret\_police\_in\_civilian\_clothes/](https://www.reddit.com/r/MarchAgainstNazis/comments/1ok65xw/unknown_secret_police_in_civilian_clothes/)
+
+There are so many more. If you really want to see what's going on check out [r/ICE\_Raids](https://www.reddit.com/r/ICE_Raids/), There is a new atrocity daily, Like THIS one Watch the first couple seconds of the video closely to see the agent punching the handcuffed man in the face while he's on the ground :
+
+[https://www.reddit.com/r/ICE\_Raids/comments/1ol7ley/ice\_hitting\_a\_man\_on\_the\_ground\_as\_people\_yell](https://www.reddit.com/r/ICE_Raids/comments/1ol7ley/ice_hitting_a_man_on_the_ground_as_people_yell/)[/](https://www.reddit.com/r/ICE_Raids/comments/1ol7ley/ice_hitting_a_man_on_the_ground_as_people_yell/)",,political,political,unflagged_unchanged,"Discussion of ICE detaining legal immigrants and the impact on their employment and livelihoods, with specific US context and substantive policy discussion.","Discussion of ICE detaining legal immigrants and the impact on their employment and livelihoods, which relates to immigration enforcement affecting employment in the US context.",relevant,US,keep,keep
+t1_nsbfj4r,"Is this your honest reflection on Krystal’s appearance on the show? I’m not a fan of I’ve Had It- AT ALL. But here’s what my take away was: On the surface level, minority ICE agents aren’t a contradiction. Many American citizens and residents alike want to curtail illegal immigration. In fact, this sentiment might be even more intense for minorities of immigrant background- regardless of citizenship status- who feel that they or their family put in the time, effort, and MONEY to immigrate “the right way”, while illegal immigrants have “cut the line”. Even Sagaar has echoed this opinion. 
+
+However, the contradiction that Krystal is pointing out is the following: the same minorities who are citizens or who have migrated legally and cheer on the current crackdown - are being targeted AS IF they too are illegal. Often, simply on the basis of their appearance and other factors (i.e. features and skin tone, clothing, language spoken, work setting). This is what is known as profiling, and right now, it is perfectly legal for ICE to profile while conducting raids of an area. 
+
+We have seen minorities swept up in this crackdown regardless of status. And when ICE’s de facto policy is to detain first, ask questions later, there is often no time to plead your case, or prove your legal status. BP has done many videos on situations like this. As a consequence, Hispanic/latino, Arab, Black, Asian - many of whom are citizens, visa holders, or legal permanent residents have been summarily kidnapped and detained alongside the “illegals” who they THOUGHT would be the only recipients of this treatment. 
+
+Many former detainees- again, many whom are NOT illegal- have provided testimony. They have spoken to not only their unjust detainment, but to the poor conditions within detention facilities- often privately owned (CHA CHING $$$)- which have deleterious effects on people’s physical and mental health while depriving them of freedom, and for long stretches of time- without access to counsel or loved ones. Many people have died in ICE custody. Many people are unable to even locate their detained loved ones in this labyrinth of a system. 
+
+To keep it short and sweet: Krystal and many others are in shock to see minorities aiding and abetting agencies such as ICE, and supporting administration policies that could very easily- and often DO- take aim at them as well. For minority ICE agents- they are a part of an agency that can AND WILL take aim at pretty much anyone who LOOKS like them. 
+
+Did Krystal take a condescending tone to make this point? Absolutely yes. Does it feel uncomfortable to hear her express this view point, especially because Krystal isn’t a minority herself? For some, yes. Is the point still valid? Absolutely yes. 
+
+Thank you for your attention to this matter /s",,political,political,unflagged_unchanged,"Discussion of ICE enforcement practices affecting minority workers and legal residents, including profiling and detention, which relates to immigrant labor in the US context and involves immigration/labor policy and societal effects.","Discussion of ICE enforcement practices targeting minorities, including legal residents and citizens, and the impact on employment and detention conditions.",relevant,US,keep,keep
+t1_mm13lw5,"Are they legal citizens? or is there a chance the documents they used for their i-9 paperwork during the hiring process are counterfeit?
+
+maybe raise the question to ICE:  [https://www.ice.gov/webform/ice-tip-form](https://www.ice.gov/webform/ice-tip-form)
+
+have you reported them to site HR AND Ethics since site leadership are not holding them to the same standards as the rest of the workforce as you claim?
+
+true, Amazon and may other countries were forced by the government to hire 'dreamers' and asilum seekers, but not anymore. Now they should be coming to the us through legal immigration process like so many prople from other cultures that work for Amazon and any other company have done.   A company as large as amazon would not be paying people less.  But smaller companies or contractors would. Amazon hiring process is easy, they pay is okay, and the benefits are excellent. They are here for many of the same reasons we are. But if they are in the country illegally, thats not right and is taking jobs from legal citizens.
+
+
+
+anyways, I really do not know if you have a bias against people from other countries in general, or if they could possibly be legal or illegal immigrants. But it is known that Haiti has sent many people who fled hear under Temporary Protected status, key word temporary. 
+
+I dont know, maybe they are good people, maybe they're not; maybe you are biased, maybe you are not; maybe they are being harassed, maybe they are not.",,political,political,unflagged_unchanged,"Discussion of hiring practices, I-9 paperwork, ICE, and employment of undocumented immigrants in the US context, including policy implications and societal effects.","Discussion about hiring practices, I-9 paperwork, ICE, and employment of immigrants in the US context, including references to legal immigration processes and employment of undocumented workers.",relevant,US,keep,keep
+t1_nhajkfm,"This has nothing to do with deportation. You need to educate yourself because you are misinformed. You are willingly being obtuse for what? Are they the wrong color? Think they are stealing your job? 
+
+All that money sent to ICE could have been used to help naturalize everyone and preserve our workforce. Instead let's spew hate I guess? Screw our farmers by subsidizing Argentine soybeans? Give Musk even more of OUR money? Help Israel mow down more of Gaza? 
+
+Trump spent an estimated $151.5 million golfing across his first term so he is well on his way to blowing that total out of the water during this second term. He has already played golf 51 days this term.
+
+This timeline is fucking stupid.",,political,political,unflagged_unchanged,"The comment discusses immigration enforcement (ICE), workforce preservation, and mentions US-specific policies and figures (e.g., Trump's golfing expenses), indicating political content related to immigrant labor in the US context.","The text discusses ICE funding, workforce preservation, and political figures but does not mention immigrant labor, employment-based immigration, work visas, or immigration enforcement affecting employment.",irrelevant,US,exclude,exclude
+t1_ieem0nq,"New resident here in KL, wondering about processing times and poor store planning. Sorry if I sound like I’m complaining, everything else has been a charm so far and am very much enjoying the relative low density and greenery. Why is it that everything takes 2 weeks to process, even something as simple a work visa endorsement or validating payment on a golf membership? Also I’ve noticed that the store planning has been relatively poor, even at bigger chains - like how can Starbucks run out of ice by 11 AM and the Sentral Family Mart shelves are 25% full? I get breakdowns in Supply Chain, but it’s more than that, Thai and Chinese convenience stores were never this way during the height of the pandemic.",,non-political,non-political,unflagged_unchanged,Discussion of work visa processing times in a non-US context (KL) without political content.,Discussion of work visa endorsement in a non-US context (KL) without political content.,relevant,other,exclude,exclude
+t1_e1r4s8m,">holy shit you are nuts.
+
+[If you ignore a problem it goes away, right?](https://www.thenation.com/article/ices-captive-immigrant-labor-force/)
+
+>I though most were visa over stays? we are dealing with adults illegally crossing the border outside of a port of entry, keep up.
+
+And I'm talking about ICE, an unconstitutional and fascist entity that contributes nothing to the world except tears. 
+
+>This has nothing to do with stopping illegal aliens illegally crossing the border with unidentified minors.
+
+Damn...somebody failed english
+
+>I think encouraging mass illegal immigration only increases it down the road and increases suffering.
+
+The people you idiots vote for have more of an impact on my life then migrant workers. I don't see Jose down at the uhaul cutting medicaid. 
+
+>And now we have it. You truly are the ""no borders wacko"" that some point to here.
+
+And if the whacko is more in touch with reality then you, what does it say about the normies? 
+
+
+",,political,political,unflagged_unchanged,"Discussion of ICE and its role in immigrant labor, along with political statements about immigration policies and their effects.","Discussion of ICE and its role in immigrant labor, including references to unconstitutional practices and impacts on employment, indicates political content within a US context.",relevant,US,keep,keep
+t1_h19hifs,"Any Computer-related occupation is by far the best bet (still a bet though) if your intention is to get visa sponsorship to work there. The demand for skilled international workers is substantially higher in the tech industry than in any other occupational group.
+
+USCIS releases statistics about the H-1B visa every year in a report called the **""Characteristics of H-1B Specialty 
+Occupation Workers (Annual Report to Congress)""**. In the fiscal year 2020, USCIS reported that ~58.9% of all H-1B petitions approved for _new employees_, were for those in computer-related occupations. In comparison, ""Occupations in Architecture, Engineering, and Surveying"" made up ~11% of petitions approved for new employees. 
+
+The H-1B visa is the most popular non-immigrant work visa for skilled foreign workers, and I think that the report is a good indicator of the employment demand in different industries. So in my opinion, doing CE would be much more worth it compared to Aerospace Engineering, but engineering in general isn't too bad to pursue. Do note that most international students will first work under OPT before requesting their employer to sponsor & petition for their H-1B, and even then the competition is against foreign applicants and other recent graduates.
+
+Source: _[Characteristics of H-1B Specialty 
+Occupation Workers - Fiscal Year 2020](https://www.google.com/url?sa=t&source=web&rct=j&url=https://www.uscis.gov/sites/default/files/document/reports/Characteristics_of_Specialty_Occupation_Workers_H-1B_Fiscal_Year_2020.pdf&ved=2ahUKEwjMquy34YzxAhW5lEsFHWziCj0QFjAAegQIDRAC&usg=AOvVaw2PjSIy3g2qBGBePHe-BxbF&cshid=1623317809319)_",x,non-political,non-political,flagged_unchanged,"Discussion of H-1B visa sponsorship and employment demand in the tech industry establishes relevance to immigrant labor in the US context, with no substantive political content about policies or effects.","Discussion about H-1B visa sponsorship and employment demand in the tech industry establishes relevance to immigrant labor in the US context, with no substantive discussion of political matters.",relevant,US,keep,exclude
+t1_mz8ni5r,"In one of my worlds, it's more dnd like, whereas in the other world it's more modern secular.
+
+
+
+
+The d&d world of course is closer to 800 AD technology, so ""manipulative religion"" is more like a specific cult since pre-modern society NEEDS religion even to just merely function (this is especially true in a world where monsters & undead are real). Prior to the mid-1800s, the idea of any strong separation between the materialistic and the supernatural did not exist. Going backwards in time just a couple of centuries leads us to a time when no separation existed. Religion intertwined with everything from brushing one's teeth to all politics.
+
+
+
+
+It's almost the way that people treat science today, using it to justify any action whether it’s well proven, still conceptual or even pure pseudoscience.
+
+
+
+
+General theme in my story is that evil ambitious priests often try (& usually fail) to function as the arm of the state in order to enforce its ideology & his own prestige / power, and the chief or king uses its military force in service for the priest. There's even instances where it's backwards. The wicked orc King Gautbert the Wise in fact uses the priest as a means to prove his right to the throne, which he took illegally via murdering the previous king & all his offspring. The high priest has little say in this matter, or else faces death and is replaced with a more obedient puppet.
+
+
+
+
+The MC is tasked with not only defeating the King of the Orcs, but the priest himself must answer for his crimes.
+
+
+
+
+In my dystopian alternate reality modern / sci-fi story, most humans follow political ideology, pseudoscience and still conceptual theories, instead of religion or rather in place of religion. The government constantly pushes mere scientific theories into actual law, such as the Polygraph (Lie Detector) and the famous “correlation - causation fallacy”. Many statistical tests used in scientific research calculate correlations between variables, to the detriment of health and lives of millions of people (but to the benefit of secular businesses like medicine & hospitals). Anyone under 26 is legally a child and thus cannot vote or have sex, or else they'll be branded sex offender and go to jail (people in jail are important for prison labor, which is why police target minorities & immigrants the most). Anyone who disagrees is a closeted pedo, like trying to differentiate between Ephebophilia & Teleiophilia & Pedophilia still makes you sound like a pedo. Vaccines are strictly banned because it's a scientific “fact” that vaccines cause autism. Society is riddled with diseases and illnesses that almost puts it back to the dark ages. Most old people die at 65, but in order to live longer they use alternate medicine like Detoxification, Acupuncture, Aromatherapy, spa baths, etc in exchange for vaccines.
+
+
+
+
+Ice cream is banned because it's strongly correlated with violent crime. However, chocolate is heavily sold because it's correlated with nobel prizes! Trust the science!
+
+
+
+
+Dark matter, dark energy, loop quantum gravity, extraterrestrial aliens and string-theory, Many-Worlds Interpretation, are all treated with the same level of seriousness and reverence and absolutism as religious people treat angels and gods and the spirit realm. And just the same, such theories that are in fact mythologies in disguise have their own literate educated “priest” class, the “wise-men / druids / pastors” that the more illiterate and uneducated masses follow without question. We get the worst of religion with none of its built in moral restraint. Some priests, err, “scientists” and “professors” have proposed the idea that since all actions simply create a new alternate universe, then nothing matters and everything is futile. Enter Nihilism as a school of philosophy and way of life, with devoted followers calling themselves “Rick Sanchez’s” and “Darwinists”. Murder and assault and the pursuit of every selfish animal impulse is rampant, and the government is slowly self-destructing without any moral basis / foundation. The Chief Justiciar has been imprisoned by the High Council oligarchy for daring to imply the need for any sexual & moral restraint.
+
+
+
+
+The MC is eventually contacted by the “opposition” to assassinate the members of the High Council (especially the President) in order to spark a rebellion and overturn the government.",,non-political,non-political,unflagged_unchanged,"The text discusses fictional worlds with themes of religion, politics, and societal structures, but does not provide clear evidence of meaningful discussion about immigrant labor, employment-based immigration, or work visas in a US or other context.","The text discusses fictional worlds and dystopian themes without mentioning immigrant labor, employment-based immigration, work visas, or related topics.",irrelevant,other,exclude,exclude
+t1_jl5saqy,"The hospital systems are already bringing nurses via H1B and probably paying them scraps. In this story, the big, bad multi-billion dollar corporations win.",,political,political,unflagged_unchanged,"Discussion of H1B visas and employment conditions in US hospitals, with commentary on corporate influence.","Discussion of H1B visas and employment of nurses in US hospitals, with evaluation of corporate practices affecting workers.",relevant,US,keep,keep
+t1_lcqzimw,"
+
+The ""Mandate for Leadership"" is a set of policy proposals authored by the Heritage Foundation, an influential ultra conservative think tank. Project 2025 is a revision to that agenda tailored to a second Trump term. It would give the President unilateral powers, strip civil rights, worker protections, climate regulation, add religion into policy, outlaw ""porn"" and much more. The MFL has been around since 1980, Reagan implemented 60% of its recommendations, Trump 64% - proof. 70 Heritage Foundation alumni served in his administration or transition team. Project 2025 is quite extreme but with his obsession for revenge he'll likely get past 2/3rd's adoption.
+
+The Heritage Foundation already writes bills for Republicans to submit. That's how there have been over 500 anti-LGBTQ+ bills submitted to states since January 1st, 2024. They're the ones writing these bills and getting the GOP to pass them. They were also the ones who wrote Texas's pornography ID law that was passed. They have been behind abortion, contraception, and anti-drug laws, too. And Harrison Butker? They were the ones who sponsored him up on stage as Butker works with them frequently. And let’s not also forget that The Heritage Foundation has frequent confrences that showers GOP politicians with lavish gifts while teaching them how to create right-wing propaganda and craft bills against LGBTQ+ people, abortion, and everything else.
+
+There is no ""might"". It will happen. The Heritage Foundation controls the GOP.
+
+There's always a right-winger trying to make people think Project 2025 is no big deal. No, it's not just a think tank, it's The Heritage Foundation. They have massive influence over right-wing politicians. Ronald Reagan took direction from them, and Donald Trump let them pick his administration. Betsy DeVos, Mick Mulvaney, Rick Perry, Scott Pruitt, and Jeff Sessions were some of the people they picked.
+
+Back in 2022, The Heritage Foundation completely reversed its position on helping Ukraine. Most Republicans followed suit. They have a lot of power and a lot of Republicans licking their boots. It's definitely something to worry about.
+
+
+Here are all the connections between Project 2025 and Trump statements.
+
+Christian Nationalism
+
+https://www.nytimes.com/2020/08/09/us/evangelicals-trump-christianity.html
+
+https://www.pbs.org/newshour/politics/trump-says-hell-defend-christianity-from-radical-left-that-seek-to-tear-down-crosses
+
+https://www.rollingstone.com/politics/politics-features/trump-end-church-restrictions-politics-1234728218/
+
+Canceling Climate Change
+
+https://www.forbes.com/sites/markjoyella/2022/03/21/on-fox-donald-trump-calls-climate-change-a-hoax-in-the-1920s-they-were-talking-about-global-freezing/
+
+https://www.independent.co.uk/news/world/americas/donald-trump-climate-change-global-warming-b2459167.html
+
+https://www.npr.org/2020/09/14/912799501/i-don-t-think-science-knows-visiting-fires-trump-denies-climate-change
+
+Control of the Federal Government
+
+https://newrepublic.com/post/174370/inside-trump-fascist-plan-control-federal-agencies-wins
+
+https://www.bloomberg.com/view/articles/2019-04-23/trump-seeks-more-control-of-fed-sec-and-other-agencies
+
+https://thehill.com/policy/finance/324408-the-19-federal-agencies-trump-wants-to-eliminate/
+
+Use the DoJ and FBI to arrest critics and opponents
+
+https://www.citizensforethics.org/reports-investigations/crew-investigations/trump-has-threatened-dozens-of-times-to-use-the-government-to-target-political-enemies/
+
+Fire the Civil Service
+
+https://www.csmonitor.com/USA/Politics/2024/0507/trump-biden-schedule-f-civil-service
+
+https://www.reuters.com/world/us/trump-plan-gut-civil-service-triggers-pushback-by-unions-democrats-2023-12-22/
+
+https://www.vanityfair.com/news/2020/10/donald-trump-civil-servants-schedule-f
+
+Replace civil servants with loyalists
+
+https://www.commondreams.org/news/2022/08/03/distressing-republicans-eyeing-2024-race-support-plot-purge-federal-workers
+
+https://www.independent.co.uk/news/world/americas/us-politics/trump-civil-servants-plan-loyalists-b2132020.html
+
+https://www.project2025.org/personnel/
+
+Mass Deportations
+
+https://www.cnn.com/2024/05/01/politics/trump-immigration-what-matters/index.html
+
+https://abcnews.go.com/Politics/closer-donald-trumps-2024-vow-deport-millions-migrants/story?id=110469177
+
+https://www.youtube.com/watch?v=hyxSA_udawk
+
+Make abortion illegal
+
+https://www.cnn.com/2016/11/14/politics/trump-gay-marriage-abortion-supreme-court/index.html
+
+https://www.usatoday.com/story/news/politics/2020/09/16/abortion-rights-line-if-trump-administration-gets-4-more-years/5779444002/
+
+https://apnews.com/article/health-donald-trump-ap-top-news-politics-election-2020-1210f9012eec9818b25ac9abad46b955
+
+Canceling transgender rights
+
+https://www.rollingstone.com/politics/politics-news/trump-attacks-transgender-rights-video-1234671967/
+
+https://www.nytimes.com/2019/05/24/us/politics/donald-trump-transgender-protections.html
+
+https://www.miamiherald.com/news/politics-government/article277322158.html
+
+
+Commenting this for visibility. The claims that he and others are making that they have no connection to Project 2025 or the Heritage Foundation are false.
+
+Save this and repost wherever you see anything political or related to social issues because it's relevant to most of them.
+
+THIS IS IMPORTANT",,political,political,unflagged_unchanged,"The content discusses political policies, including immigration and labor-related issues like mass deportations and worker protections, but does not focus on immigrant labor, employment-based immigration, or work visas. It is primarily about broader political agendas and policies.","The text discusses political policies and influence of the Heritage Foundation on US politics, including topics like climate change, civil rights, and immigration, but does not mention immigrant labor, employment-based immigration, work visas, or related topics.",irrelevant,US,exclude,exclude
+t1_n4yfp00,"The Center for Naval Analyses put together a comprehensive report about this twenty years ago. 
+
+https://www.cna.org/archive/CNA_Files/pdf/d0006988.a1.pdf
+
+Commercial shipbuilding is the worst of both worlds. Your demand is tied to the success of the global economy, but your supply is reliant on skilled, frequently unionized labor, and they have a lot of power to demand higher pay and benefits. If you can't meet their demands, plenty of other sectors will; they'll just leave. It's not like these guys only learned how to weld on water and can't do it on land.
+
+To make matters worse, your competition is opaque quasi-public firms across a dozen countries benefiting from and lobbying for legislation to keep them competitive.
+
+The basic way to square this circle is government subsidies. Conventional wisdom - for lack of a better term, ""Keynesian military economics"" - understands that having an operational shipbuilding sector is a military necessary, regardless of profitability. So in peacetime you subsidize the creation of merchant vessels to keep the underwater welders paid and working, with the nice knock-on effect of enabling cheap trade. If war is on the horizon, you have a robust sector that can be directed to create military vessels.
+
+Ronald Reagan, [under the guidance of his Randian advisor Michael Lind](https://americanmaritimevoices.org/michael-lind-a-libertarian-radical-sank-americas-maritime-industry-it-needs-to-be-restored/), ended a great deal of American shipbuilding subsidies.
+
+>Acting on the advice of Anderson, who dogmatically opposed government subsidies, President Reagan in 1981 ended the existing subsides for U.S. ship construction through the Merchant Marine Act of 1970, signed into law by President Nixon: Title V (subsidies for the construction of foreign-trade ships), Title VI (subsidies for operation of foreign-trade ships), and Title XI (loan guarantees for U.S.-flag ships built in U.S. shipyards).
+
+What we see today is the long-term consequence of that. Strapped for cash, US shipbuilders couldn't invest in the technological advances that make mass production economical. A lack of orders compounds the problem. From the CNA report, we learn that of a 30-ship order, the first ship takes three times the labor-hours of the thirtieth ship. This isn't a problem in China, Korea, or Japan, where the orders are for 300 ships and followed up immediately with even more.",,political,non-political,unflagged_changed,"Discussion of US shipbuilding subsidies and their impact on labor, including government policy and economic effects.","The discussion focuses on shipbuilding subsidies and economic factors, not immigrant labor, employment-based immigration, work visas, or immigration enforcement affecting employment.",irrelevant,US,exclude,exclude
+t1_gadlquw,"So if you don't have skill, education or experience, and working manual labour your are basicly worth nothing? Im from eastern Europe, we have been robbed by neoliberal political elites for more then 30 years. Most people own jackshit. A working class family has no money to send their children to college, not even to a high school, not because of the tution - it's free - but because they cant even afford to pay for the kid to travel daily to the school. Then these poor, uneducated children are hired into big international firms for cheap manual labour. They pay them barely enough to afford to live. Now if they strike for better payment, they fire them and bring workers from even poorer countries, do work there. How do you pull yourself from this? Generations are keept in artifical poverty just to give YOU american people cheaper products. Then you come here with big mouth and tell US that we are not entitled to the vaule of our labour? Do you think anyone in this hellhole have a choice? To change workplaces? To move to another country? I could do what you did, and call you worthless,  but what's the point? Not like anything i wrote here will ever change your mind. It whould cause cognitive dissonance, and nobody can fight that. Just know that we leftist fight for you too.",,political,political,unflagged_unchanged,"Discussion of immigrant labor exploitation, employment conditions, and systemic issues affecting workers in both Eastern Europe and the US, with political commentary on neoliberal policies and labor rights.","Discussion of immigrant labor exploitation, employment conditions, and systemic economic issues affecting workers in both the US and Eastern Europe, with references to international firms and labor rights.",relevant,mixed,keep,keep
+t1_ebt8qo2,"This is a list of President Tump’s accomplishments that we never or very little ever hear about.  
+
+His list is below: �
+* Almost 4 million jobs created since election.
+* More Americans are now employed than ever recorded before in our history.
+* We have created more than 400,000 manufacturing jobs since my election.
+* Manufacturing jobs growing at the fastest rate in more than THREE DECADES.
+* Economic growth last quarter hit 4.2 percent.
+* New unemployment claims recently hit a 49-year low.
+* Median household income has hit highest level ever recorded.
+* African-American unemployment has recently achieved the lowest rate ever recorded.
+* Hispanic-American unemployment is at the lowest rate ever recorded.
+* Asian-American unemployment recently achieved the lowest rate ever recorded.
+* Women’s unemployment recently reached the lowest rate in 65 years.
+* Youth unemployment has recently hit the lowest rate in nearly half a century.
+* Lowest unemployment rate ever recorded for Americans without a high school diploma
+* Under my Administration, veterans’ unemployment recently reached its lowest rate in nearly 20 years.
+* Almost 3.9 million Americans have been lifted off food stamps since the election.
+* The Pledge to America’s Workers has resulted in employers committing to train more than 4 million Americans. We are committed to VOCATIONAL education.
+* 95 percent of U.S. manufacturers are optimistic about the future—highest ever.
+* Retail sales surged last month, up another 6% over last year.
+* Signed the biggest package of tax cuts and reforms in history. After tax cuts, over $300 billion dollars poured back in to the U.S. in the first quarter alone.
+* As a result of our tax bill, small businesses will have the lowest top marginal tax rate in more than 80 years.
+* Helped win U.S. bid for the 2028 Summer Olympics in Los Angeles.
+* Helped win U.S.-Mexico-Canada’s united bid for 2026 World Cup.
+* Opened ANWR & Approved Keystone XL and Dakota Access Pipelines.
+* Record number of regulations eliminated.
+* Enacted regulatory relief for community banks and credit unions.
+* Obamacare individual mandate penalty GONE.
+* My Administration is providing more affordable healthcare options for Americans through association health plans and short-term duration plans.
+* Last month, the FDA approved more affordable generic drugs than ever before in history. And thanks to our efforts, many drug companies are freezing or reversing planned price increases.e reformed the Medicare program to stop hospitals from overcharging low-income seniors on their drugs--saving seniors hundreds of millions of dollars this year alone.
+* Signed Right-To-Try Legislation.
+* Secured $6 billion dollars in NEW funding to fight the opioid epidemic.
+* We have reduced high-dose opioid prescriptions by 16% during my first year in office.
+* Signed VA Choice Act and VA Accountability Act, expanded VA telehealth services, walk-in-clinics and same-day urgent primary and mental health care.
+* Increased our coal exports by 60%; U.S. oil production recently reached all-time high.
+* United States is a net natural gas exporter for the first time since 1957.
+* Withdrew the United States from the job-killing Paris Climate Accord.
+* Cancelled the illegal, anti-coal, so-called Clean Power Plan.
+* Secured record $700 billion dollars in military funding; $716 billion next year.
+* NATO allies are spending $69 billion dollars more on defense since 2016.
+* Process has begun to make the Space Force the 6th branch of the armed forces.
+* Confirmed more circuit court judges than any other new administration.
+* Confirmed Supreme Court Justice Neil Gorsuch; Nominated Judge Brett Kavanaugh.
+* Withdrew from the horrible, one-sided Iran Deal.
+* Moved U.S. Embassy to Jerusalem.
+* Protecting Americans from terrorists with the Travel Ban, upheld by Supreme Court.
+* Issued executive order to keep open Guantanamo Bay.
+* Concluded an historic U.S.-Mexico Trade Deal to replace NAFTA. And negotiations with Canada are underway as we speak.
+* Reached a breakthrough agreement with the EU to increase U.S. exports.
+* Imposed tariffs on foreign Steel & Aluminum to protect our national security.
+* Imposed tariffs on China in response to China’s forced technology transfer, intellectual property theft, and their chronically abusive trade practices.
+* Net exports are on track to increase by $59 billion dollars this year.
+* Improved vetting & screening for refugees, and switched focus to overseas resettlement.
+* We have begun BUILDING THE WALL. Republicans want STRONG BORDERS and NO CRIME. Democrats want OPEN BORDERS which equals MASSIVE CRIME
+
+Creation of urban revitalization council.  Needed for too many years to count!
+*",,political,political,unflagged_unchanged,"The content discusses economic and policy accomplishments without focusing on immigrant labor, employment-based immigration, or work visas. It includes political statements about policies and their effects.","The text discusses economic and policy accomplishments without focusing on immigrant labor, employment-based immigration, or work visas. It mentions border policies and trade deals but does not address immigrant workers or employment-related immigration programs.",irrelevant,US,exclude,exclude
+t1_ge6vros,"Most of these countries are quite expensive to study in as a foreign student. Aus, NZ, UK, and USA will all set you back a ton. Other places in the EU vary, but they largely don't teach common law anyways, so your transferability to the other countries you mentioned would be near zero. I will caution you that while it can be much faster to receive a law degree from another country it can also be much less of a sure thing. A UK llb may be a direct entry undergrad, but many of the people who receive them are never able to actually work as lawyers. It may take longer in Canada, but graduating from a JD program here nearly guarantees you legal employment of some kind. The rates of articling placements at most Canadian schools is 90%+. Keep in mind that if you ever want to move back to Canada it is a painfully slow and expensive process to get your credentials certified through the NCA. Unless you go to Oxbridge or a T6 in the USA you will be discriminated against by employers for having studied abroad. Law is also a fairly tapped market around the globe. Even if you study abroad you might not be able to get a work visa once you are complete your studies, as locals may beat you out for the limited positions. As I mentioned in your other post, I would highly highly recommend going to school in Canada. If you are a good and diligent student you can graduate with your JD in Canada 5 years out of high school. From there, if you're still keen, you can look into the requirements to practicing abroad. Schools like McGill, Toronto, and UBC place a fair number of students in the USA and the UK. Any other path would be very expensive and risky.",x,non-political,non-political,flagged_unchanged,"Discussion of legal education and employment prospects for foreign students, including work visa challenges and employment in the US and other countries.","Discussion of legal education and employment prospects for international students, including work visa challenges and employment in the US and UK.",relevant,US,keep,exclude
+t1_h803wzb,"“Nearly impossible” is sugarcoating it. Getting a work visa for a PA job is flat out impossible and will never happen. No exceptions.
+
+Sorry OP, just the way it goes. I did an internship under a J1 visa, everything went great and I wanted to stay after the internship. My boss was the VP of the company and really wanted to hire me full-time but HR said getting into the process would cost them over $10k in lawyer fees, they would have to post an opening on a public job board and then explain USCIS why they need to hire this specific European guy instead of all the local people who applied for the job.
+
+I would definitely take an in-depth look into immigration laws and work visas before wasting too much time planning the move.",,political,political,unflagged_unchanged,"Discussion of work visa processes, USCIS requirements, and employer costs for hiring foreign workers in the US context, including evaluation of policy implications.","Discussion of work visa processes, USCIS requirements, and employer sponsorship in the US context, including institutional practices and costs associated with hiring foreign workers.",relevant,US,keep,keep
+t1_dzfjgvu,"https://www.forbes.com/sites/doliaestevez/2016/05/16/remittances-supersede-oil-as-mexicos-main-source-of-foreign-income/
+
+There is literally so much money being sucked out of the American economy and sent to Mexico by immigrants that it has taken the #1 spot in Mexican foreign income, more profitable and massive than any export they have. Is that helpful for the US? Are tgose Mexicans going to come to the US to spend that money? Are they concerned about using our money to provide us with jobs?
+
+>We have got to stop sending jobs overseas. It's pretty simple: If you're paying $12, $13, $14 an hour for factory workers and you can move your factory South of the border, pay a dollar an hour for labor,...have no health care—that's the most expensive single element in making a car— have no environmental controls, no pollution controls and no retirement, and you don't care about anything but making money, there will be a giant sucking sound going south.
+    ...when [Mexico's] jobs come up from a dollar an hour to six dollars an hour, and ours go down to six dollars an hour, and then it's leveled again. But in the meantime, you've wrecked the country with these kinds of deals.",,political,political,unflagged_unchanged,"Discussion of immigrant labor's economic impact on the US, including job outsourcing and wages, which involves substantive policy and labor-market effects.","Discussion of immigrant labor's economic impact on the US, including job outsourcing and wages, which relates to employment-based immigration and labor policies.",relevant,US,keep,keep
+t1_kjohbco,"Yea YTA. Great job kicking your daughter while down. Sometimes even low performance is beyond an employees control. People get put on bad projects, get paired with bad managers, or just have bad tools in place. Sometimes the job is just not a fit and they can’t achieve their numbers no matter how hard they try. 
+
+Clearly your daughter isn’t lazy if she was able to get a scholarship to study in the US and land a job at a company willing to sponsor her H1B. Those types of visas are expensive and time consuming for companies to maintain and they don’t just give them out like candy. 
+
+With regards to the company doing well, are you aware that just within the last week, Microsoft both became the second company to ever top $3 trillion and also laid off a ton of people. Companies do layoffs even when they’re doing well financially because they want to keep doing well financially.",,non-political,non-political,unflagged_unchanged,Discussion of H1B visa sponsorship by a company and employment context in the US without substantive political content.,Discussion of H1B visa sponsorship by a company and employment context in the US without substantive political evaluation of policies or institutional practices.,relevant,US,keep,exclude
+t1_mnb0xy3,"I’m more than happy for a manageable amount of immigrants to come in that respect women and our culture and have something to bring to the table, diversity is a good thing. Just a balancing act as locals also need jobs like you say. It seems that America is strongly against diversity and immigrants. The way it’s so hard to get work visas says that loudly. It’s the opposite end of the spectrum to the UK.",,political,political,unflagged_unchanged,"The comment discusses work visas and immigration policy in the US context, comparing it to the UK, and evaluates the difficulty of obtaining work visas as a reflection of policy stance.","The comment discusses work visas in the US context and critiques the difficulty of obtaining them, which relates to immigration policy and employment.",relevant,US,keep,keep
+t1_jeqydh4,">Why are we debating this anyway?  This is suppose to be about Boeing failing.
+
+Good question. I was talking about Boeing and then you went off on a tangent posting all this:
+
+​
+
+>China has free education and trains many more scientists and engineers than the USA does. China's economy is a mix of free marked and centrally directed. The political leadership of China controls the oligarchy unlike in the USA. So Chinese aviation is going to advance much faster than US aviation. (Then there's always the question of whether or not the EU is going to chaff under the burden of carrying the US Oligarchy on its back. Freeing Airbus.) Did you notice that all of the members of the US math team that won the (last if I recall correctly) international competition were of Chinese ancestry? (I don't recall which year though) Here's a photo of the team that tied China in 2019. It isn't that the Chinese are inherently smarter. It's that the American Oligarchy is afraid of an educated American public -- which is why they push for charter schools that concentrate in rote learning of irrelevant facts. And that the Oligarchy has developed a ""good ole boys club"" that sends only their children to the ""top schools"" where they learn to be... Oligarchs. Not engineers or scientists. The company I worked for 20 years ago was dominated by H1B Indians maybe because Americans were too stupid to do the job? Or was it that importing indentured servants was cheaper. Either way, no native US born talent.
+
+Now if you decide to go off topic I cant really control that but don't get frustrated when I respond.",,political,political,unflagged_unchanged,"Discussion mentions H1B workers and employment of foreign talent in the US, along with broader political commentary on US education and labor policies.","Discussion of H1B workers and their employment in the US, along with broader political commentary on immigration and labor policies.",relevant,US,keep,keep
+t1_las8v4i,"Construction is another industry that relies on undocumented workers
+
+See, if they actually gave a shit they'd implement sane immigration policies along with mandatory E-Verify. Since they don't actually want to fix things, that won't happen
+
+All that being said I prefer immigrants and asylum seekers as neighbors over bigots and neonazis",,political,political,unflagged_unchanged,"The comment discusses undocumented workers in construction and mentions immigration policies and E-Verify, establishing relevance to immigrant labor in the US context and substantive discussion of immigration policy.","The comment discusses undocumented workers in construction and mentions E-Verify, which relates to employment-based immigration policies in the US context, and evaluates institutional practices.",relevant,US,keep,keep
+t1_dd9vgbq,"Keep at it.  I was in your shoes for just over a year until Wednesday, when I started my first dev job.  It should get easier for awhile because of the uncertainty regarding the future of the H1B program as well.    ",,non-political,non-political,unflagged_unchanged,Mention of H1B program in the context of employment and personal experience without substantive political discussion.,Mention of H1B program in the context of employment and personal experience without discussing policy or institutional practices.,relevant,US,keep,exclude
+t1_h859n5k,"I really like what you are trying to do here, and I think the intent will comes across to applicants that you care about their experience.  This is a big plus.
+
+In terms of the actual content, the first bit is maybe a bit too long and comes across too strong IMO.  I sort of agree with your points but it does come across as super-opinionated which might make some folks a bit nervous even if they DO agree with you.  Just my take!
+
+Also the ""take ownership of a massive project"" seems a bit extreme for the pay.  How massive are your projects?  If it's a small company then massive might actually mean a few months work and that is fine.
+
+Finally, quite a few people here saying the pay is a bit low considering the years of experience.   This surprises me a little because the average pay for someone with that level of experience in tier 1 investment banks in the US is about $140K a year ($180K within two STDs) mined from H1B data and based on about 3000 data points (although it is about a few months old now). Note that the average across all the data is around $110K but I imagine that could be because most devs have less than 10 yoe.
+
+Would be interested to know how you decided the salary range?",,non-political,non-political,unflagged_unchanged,Discussion of H1B data and pay for experienced workers in the US context without substantive political content.,"The comment discusses salary ranges and job expectations without mentioning immigrant labor, employment-based immigration, work visas, or immigration enforcement affecting employment.",irrelevant,unclear,exclude,exclude
+t1_kf36wyu,"The Jerusalem Post: ""Why moving to the Sinai peninsula is the solution for Gaza's Palestinians""
+
+> The facts demonstrate that the northern Sinai Peninsula is an ideal location to develop a spacious resettlement for the people of Gaza. Its open areas, along with the existing infrastructure, can easily host large-scale development projects that, if led by the Chinese and supported by local labor, for example, can easily mature in just one to two years.
+
+> Firm American and international guidance lined with financial and operative support can surely pave the way to this creative and prosperous solution and jointly help Egypt’s dire demographic and economic situation that is challenging its political authority. Israel will also be cooperative in sharing its hi-tech-oriented agricultural capabilities with Egypt as it did following the Peace Treaty in the early 1980s.
+
+> If Egypt bravely chooses to change its rigid, old-fashioned policy of keeping Palestinian Gazans in constant distress and consents to such an endeavor, its geopolitical gains will be threefold: It will be hailed by the international community as the savior of the dire plight of Gazans; it will strengthen its status as a leader of the Arab world; and it will finally fulfill its 30+-year-old plan to settle the Sinai and strengthen its control of this zone.
+
+> However, history has taught us that Gazans, despite their complaints about their humanitarian situation, may object towards genuine rehabilitation programs. This stubbornness substantially relies on their desire to destroy Israel, which repeatedly comes at their own expense. The ongoing obliteration of Hamas, which terrorizes Palestinian Authority officials and many Gaza residents, may pave the way to the emergence of the proposed Sinai solution, if presented in a wise and discrete manner that conforms to the Middle East mentality.
+
+https://archive.is/JBuvA",,political,political,unflagged_unchanged,"The text discusses resettlement of Gazans in Sinai with international support, including labor and geopolitical implications, which relates to immigrant labor in a non-US context with political discussion of policies and effects.","The text discusses resettling Gazans in Sinai with international support, including labor and development, which relates to immigrant labor in a non-US context, and includes political discussion about geopolitical strategies and policies.",relevant,other,exclude,exclude
+t1_m9n6gd1,"I come from a big outsourcing region (Balkans), and I'm baffled why any company would do this h1b crap with India?
+
+It's just a nepotism cascade. As if it's embedded in the culture.
+
+Even the price/quality argument doesn't make sense. They aren't 10x cheaper, but they are often 1/10th productive if you let it.
+
+Like why wouldn't you just outsource to mid price regions like mine or Eastern Europe or even LATAm and hire the management and architects in the US?
+
+You get great and very motivated engineers for half the price than local without the Visa hassle.",,political,political,unflagged_unchanged,"Discussion of H1B visas and outsourcing practices involving US companies and foreign workers, with analysis of labor costs and visa policies.","Discussion of H1B visas and outsourcing practices involving US companies and foreign workers, with evaluation of policy implications and workforce treatment.",relevant,US,keep,keep
+t1_dxrygbu,"Greeting. FINALLY, Oprah Winfrey, a 'Childhood Trauma' \(#ACEs\) victim\-survivor, addresses America's easily PREVENTABLE, though potentially life scarring PUBLIC HEALTH CRISIS.
+
+May I share medical knowledge about America's expanding ""Public Health Crisis"" Oprah Winfrey states she recently became aware of?
+
+""Oprah Winfrey Dancing On Table Tops, Fixing The 'Hole In Your Soul'""
+
+[https://www.youtube.com/watch?v=xGjeeNaaW0c/](https://www.youtube.com/watch?v=xGjeeNaaW0c/)
+
+For twelve years I was a cop, robbery and death investigator serving YOUNG 'Childhood Trauma' \(#ACEs\) victims Jay\-Z and Biggie Smalls' Brooklyn neighborhoods. I can attest the medical health data and information Oprah, as well as medical doctors and 'Childhood Trauma' \(#ACEs\) medical researchers share in this POWERFUL '60 Minutes' segment are accurate and true.
+
+On Sunday, March 11, 2018, during a 60 Minutes segment titled ""Treating Trauma"", Belinda Pittman\-McGee, a Domestic Abuse victim\-survivor, EDUCATES Oprah Winfrey, a 'Childhood Trauma' aka 'Adverse Childhood Experiences' \(#ACEs\) victim\-survivor, about our Nation's PUBLIC HEALTH CRISIS, a potentially life scarring medical disease and condition known as, 'Childhood Trauma' aka 'Adverse Childhood Experiences' \(#ACEs\).
+
+In my opinion, this brief exchange with world renown Childhood Development researcher Dr. Bruce Perry, M.D., Ph.D, is the most 'important highlight' of the entire 14 minute segment.
+
+[https://www.cbsnews.com/news/oprah\-reports\-on\-childhood\-traumas\-long\-term\-effects/](https://www.cbsnews.com/news/oprah-reports-on-childhood-traumas-long-term-effects/)
+
+The second mind blowing highlight is when Oprah asks Mrs. Pittman\-McGee if she believes the cycle of poverty, joblessness, homelessness and incarceration can be solved without first addressing the issue of Childhood Trauma...and Mrs. Pittman\-McGee immediately replies, ""No.""
+
+[https://www.cbs.com/shows/60\_minutes/video/vm02T0fGuBx6X3KK\_YPO5Kse6UBHxad8/treating\-childhood\-trauma/](https://www.cbs.com/shows/60_minutes/video/vm02T0fGuBx6X3KK_YPO5Kse6UBHxad8/treating-childhood-trauma/)
+
+Perhaps training, conditioning, educating our Nation's most precious assets to believe it is okay to 'snitch' by reporting to their school officials ""Suspected Cases of Child Abuse, Emotional Neglect and Maltreatment"", will help reduce the number of abused, emotionally  neglected and maltreated children maturing into depressed, angry, frustrated, sometimes suic!dal, homic!dal thinking teens and adults \(\*May 18, 2015 \- Rise in Suic!de by Black Children Surprises Researchers \- The New York Times\*\) largely lacking compassion, empathy and respect for their peaceful as well as less fortunate neighbors?
+
+\_\_\_\_
+
+I am focused on finding SOLUTIONS, as well as improving the Quality of Life for American kids, who THRU NO FAULT OF THEIR OWN, are IRRESPONSIBLY introduced to a potentially life scarring child and teen upbringing depriving them of enjoying a SAFE, fairly or wonderfully happy American kid childhood all Americans have a right, as well as ABSOLUTE NEED to experience during a critical period of human childhood development.
+
+I write about and share evidence of America’s MUCH IGNORED, oppressive, potentially life scarring black or African American \*MATERNAL CHILD CARE\* #T\_H\_U\_G\_L\_I\_F\_E NATIONAL PUBLIC HEALTH CRISIS that I, as well as a growing number of my reasonably responsible, caring, concerned American and foreign born neighbors believe is impeding our black or American friends, neighbors and co\-workers of African descent from experiencing the equality and respect all peaceful, reasonably responsible Americans are entitled to enjoy.
+
+""The Hate U Give Little Infants Fvvks \*EVERYONE""\* \~Tupac Shakur \- 'Childhood Trauma' \(#ACEs\) Victim
+
+""We need more people who care; you know what I'm saying? We need more women, mothers, fathers, we need more of that..."" \~Tupac Shakur
+
+Unfortunately, before he developed the confidence to properly promote his #THUGLIFE Child Abuse \*AWARENESS\* concept, Tupac was brutally murdered by OTHER emotionally or mentally ill victims \(\*May 18, 2015 \- Rise in Suic!de by Black Children Surprises Researchers \- The New York Times\*\) of America's Culture of African American Child Abuse, Neglect and Emotional Maltreatment evolving from America's multi\-generational, ignorant, once legal Culture of Racism.
+
+Sadly, Tupac LOUDLY and consistently revealed to his fans and admirers, THROUGH NO FAULT OF HIS OWN, he was a 'Childhood Trauma' \(#ACEs\) victim who matured into an admitted depressed, suic!dal thinking teen and adult speaking about harming his peaceful neighbors to acquire cash needed to feed his neglected, hungry, ""hurting"" belly...yet NO ONE listened!
+
+Much like Tupac I’m sorry to pick on moms, though since ancient times they are the primary caregivers we look to keep our young minds feeling SAFE, protected, cared for and loved right from our start.
+
+In her own way, Dr. Nadine Burke Harris, M.D., pediatrician and CEO of 'The Center for Youth Wellness' joins Tupac Shakur, the late American urban story\-TRUTH\-teller and creator of the #THUGLIFE Child Abuse, Emotional Maltreatment & Neglect \*AWARENESS\* concept, in PASSIONATELY speaking about the relationship between Adverse Childhood Experiences \(#ACEs\), aka \*Childhood Trauma\*, and later\-life health and well being.
+
+[https://vimeo.com/119419175/](https://vimeo.com/119419175/)
+
+""How 'Childhood Trauma' affects health across a lifetime"" \- Pediatrician Dr. Nadine Burke Harris, M.D. 
+
+[https://www.youtube.com/watch?v=95ovIJ3dsNk/](https://www.youtube.com/watch?v=95ovIJ3dsNk/)
+
+[https://www.facebook.com/notes/avery\-jarman/dr\-nadine\-burke\-harris\-md\-tupac\-shakur\-passionate\-americans/2016394482018331/](https://www.facebook.com/notes/avery-jarman/dr-nadine-burke-harris-md-tupac-shakur-passionate-americans/2016394482018331/)
+
+Peace.
+
+\_\_\_
+
+""I agree that SINGLE MOTHERS are DESTROYING their sons."" \~Neko Cheri 
+
+[https://www.youtube.com/watch?v=SCf0vPCvovs/](https://www.youtube.com/watch?v=SCf0vPCvovs/)
+
+\_\_\_
+
+""BLACK MOTHERS CORRUPTING THEIR DAUGHTER'S"" \~LadyMocha  
+
+[https://youtu.be/i8sT\_g9yRmQ?t=7m59s](https://youtu.be/i8sT_g9yRmQ?t=7m59s)
+
+""Young Mothers Are Poisoning the black community"" \~LadyMocha
+
+[https://youtu.be/JwECimUTcx4?t=7m6s](https://youtu.be/JwECimUTcx4?t=7m6s)
+
+\_\_\_
+
+""How black Women sabotage their sons"" \- Polaris Law
+
+[https://www.youtube.com/watch?v=ppRq6\_AYOBs/](https://www.youtube.com/watch?v=ppRq6_AYOBs/)
+
+""How Black Community's Ignorance of Mental Illness Almost Killed Me"" \~Polaris Law
+
+[https://www.youtube.com/watch?v=4H9bT5m77Eg/](https://www.youtube.com/watch?v=4H9bT5m77Eg/)
+
+[https://www.reddit.com/r/mentalhealth/comments/7ola78/how\_black\_communitys\_ignorance\_of\_mental\_illness/](https://www.reddit.com/r/mentalhealth/comments/7ola78/how_black_communitys_ignorance_of_mental_illness/)
+
+If you watch both Polaris Law video broadcasts and do not want to offer him a hug or hand shake, accompanied by kind words praising, as well as thanking Polaris for showing his strength and imparting his hard earned wisdom, you may need to take a long look in the mirror.
+
+""'Pro\-Black American' Logic Succinctly Explained By Social Commentator Mr. David Carroll""
+
+[https://www.youtube.com/watch?v=Hbm7xE99jVI/](https://www.youtube.com/watch?v=Hbm7xE99jVI/)
+
+\_\_\_
+
+American \*\(Children's\)\* Lives Matter; Take Pride In Parenting; End Our National Health Crisis; Child Abuse and Neglect; End Community Violence/Fear, Police Anxiety & Educator's Frustrations
+
+Tagged: #Parenting, #ACEs, #ChildAbuse, #MedicalDisease, #ChildhoodTrauma, #ChildMaltreatment, #MentalHealth, #FatherlessBoys, #FatherlessGirls, #FatherlessTeens, #FatherlessAdults, #Sadness, #Resentment, #T\_H\_U\_G\_L\_I\_F\_E \>\>\>REMEDY\>\>\> #A\_F\_R\_E\_C\_A\_N
+
+\*""America’s Firm Resolve to End Childhood Abuse and Neglect”\*",,political,non-political,unflagged_changed,"The content discusses public health issues related to childhood trauma and social policies, which is political but not directly related to immigrant labor or employment-based immigration.","The content discusses childhood trauma, public health crises, and related social issues, but does not mention immigrant labor, employment-based immigration, work visas, or immigration enforcement affecting employment.",irrelevant,US,exclude,exclude
+t1_nabymm1,"Was your previously stamped H-1B visa already expired when you went, or was it still valid? I’m trying to confirm if we can go for stamping while our current stamped visa is still valid.",,non-political,non-political,unflagged_unchanged,Discussion about H-1B visa stamping process and related procedures in the US context without political content.,Discussion about H-1B visa stamping process and procedures without political content.,relevant,US,keep,exclude
+t1_mc7ztua,"I'm not sure what it's like in America but in Japan you're not allowed to work while you're changing visas. An extention is fine if course,  but not a change of visa. It could definitely also be that they did it once for your colleagues then decide it was too much trouble and stopped doing it etc. 
+It sucks but it's not unexpected, I'd say. You say it's about the timing, but weren't you aware of your visa ending before that time? Did you look into all of the options you had? 
+
+If it is destiny that just means something way better will come in your path  so that means it will end up being something good in the end",,non-political,non-political,unflagged_unchanged,"Discussion of visa changes and employment restrictions in Japan, with no substantive US context or political discussion.","Discussion of visa changes and employment restrictions in Japan, with no substantive US context or political content about immigration/labor policy.",relevant,other,exclude,exclude
+t1_nm1ctlm,"Put it in the intro section together with name, email, links ... It depends on the role. Some positions are specifically designated and qualified for H-1B sponsorship, while others aren’t. We generally prefer local candidates for simplicity, but strong international applicants with the right fit are considered. It's not our call, it's the hiring manager decision.",,non-political,non-political,unflagged_unchanged,Discussion of H-1B sponsorship and employer preferences for local versus international candidates relates to immigrant labor in the US context and focuses on practical employment considerations without political content.,Discussion about H-1B sponsorship and employer preferences for local versus international candidates relates to immigrant labor in the US context without political content.,relevant,US,keep,exclude
+t1_do7c4mn,"> LOL no, this just shows how very little you know about the process of bringing in workers through the H1B1 visa program. In order to qualify you have to apply ahead of time and he has already done it. You really really need to stop and think before you type, do some research.
+
+
+> Your ""excuse"" is that other companies are doing, that's the worst possible excuse or defense that you could come up with. For one, you said that there are millions of Americans that could EASILY replace these illegals. Why couldn't trump replace 20 or so workers ? yeah you're stupid idea wouldn't and isn't working.
+
+Right, it has to be done 6-7 months in advance, which means it *still* didn't happen while Trump was President. You've vindicated him in your own words, and it's impossible for him to do this again, so now were just beating a dead horse. 
+
+
+Why couldn't Trump replace the 20 workers? God, how many times have we been over this. Legal under a free market and cheaper than hiring American. It's not that Americans won't do the work, it's that they won't do it for the price a poor immigrant from a third world country would -- 10 bucks an hour. That's why it should be illegal. It undercuts our economy and puts Americans out of work.
+
+Once immigration laws are enforced, there's no telling how much wages for manual labor jobs will increase once the market is given a chance to function. Just look at the coal mining industry. An equally backbreaking and labor-intensive industry that is dominated completely by Americans. The average employee's wage straight out of high school is [73 grand a year.](https://nma.org/wp-content/uploads/2016/09/annual_mining_wages_16.pdf) How is it so much? No imported labor and no illegals (or very few illegals, it's Kentucky afterall)
+
+
+> you're dodging the questions and facts because it doesn't benefit you. That's something you're gonna have to come to terms with because it shows a lack of character on your part.
+
+
+But see, you're all talk with zero proof of that. I just wrote two long paragraphs comparing the objectivity of our sources to see if you could notice the difference, and you completely ignored it and then accused ME of dodging! Another round of the circular-reasoning logical fallacy please! By saying *""you're dodging the questions and facts""*, you are actually just stating the thing that you are trying to prove without any evidence to do so. At the same, ironically, you completely ignore the two paragraph long question I asked you, showing that you are in fact the one dodging questions, but honestly, I could care less about the mental gymnastics you will go through to justify your own narrative. I'm just trying to show you that farms aren't going to be devastated without illegal or visa labor, but don't take my word for it. We'll both be watching it unfold for real very soon.
+",,political,political,unflagged_unchanged,"Discussion of H1B visa program, employment of immigrants, wage impacts, and immigration enforcement in the US context with policy and economic effects.","Discussion of H1B visa program, employment of immigrants, and impact on wages and American workers in the US context, including policy implications.",relevant,US,keep,keep
+t1_e6nd2lj,From what I've seen H1b's are being paid the same or more than US hires with similar experience.,,non-political,political,unflagged_changed,"The comment discusses H-1B visa holders' pay relative to US workers, which is relevant to immigrant labor in the US context and does not include substantive political content.","The comment discusses H-1B workers' pay in relation to US workers, which is a relevant topic about immigrant labor in the US context and involves evaluation of wage practices, a political matter.",relevant,US,keep,keep
+t1_kftaiv3,"You’d be eligible to go via an L1 which is much more easier to get than an H1B. Granted, your employer would need a strong enough reason to facilitate the transfer. However, there’s a big risk here as if you decide to switch employers, you’d have to get a H1B again and given the lottery system, you’ll have a tough time when it comes to finding exit opportunities.",,non-political,non-political,unflagged_unchanged,Discussion of L1 and H1B visas relates to employment-based immigration in the US context without substantive political content.,Discussion of L1 and H1B visas in the US context without political content.,relevant,US,keep,exclude
+t1_iaot1iw,"> Trump était intervenu d'ailleurs là-dessus, pour mettre un salaire minimum pour les visas en question (H1B).
+
+Le salaire minimum pour les H1-B (prevailing wage) existe depuis longtemps, bien avant Trump. Trump avait voulu remplacer la loterie aléatoire par une selection basée sur ce salaire en préférant les immigrants les mieux payés.",,political,political,unflagged_unchanged,Discussion of H1B visa wage requirements and Trump's policy changes relates to immigrant labor in the US and involves immigration/labor policy.,"Discussion of H1B visa wage requirements and policy changes under Trump, which relates to employment-based immigration and US policy decisions.",relevant,US,keep,keep
+t1_ehyxn58,"Legal immigration for the benefit of “our corporations” is not what trump promised. 
+
+He promised an immigrantion system that put American workers first. We are not at full employment and poll after poll shows that Americans want massive cuts in LEGAL IMMIGRATION 
+
+See Trumps sep 2016 speech where he said we will not increase legal immigration. He also repeatedly called the visa program a scam (it is). 
+
+Breitbart is correct. ",,political,political,unflagged_unchanged,"Discussion of legal immigration policy and its impact on American workers, referencing Trump's promises and visa programs in the US context.","Discussion of legal immigration policies, visa programs, and their impact on American workers and employment context in the US.",relevant,US,keep,keep

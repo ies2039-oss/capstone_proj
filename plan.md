@@ -240,5 +240,19 @@ hostility, and polarization analysis are later tasks.
 | Human labels and sample manifests | Sampling design, splits, independent and adjudicated labels |
 | Reports | Brief development review, held-out validation, exclusions, and post-run audit |
 
-Implementation and model execution are future work. Updating this plan does not
-run sampling, labeling, filtering, or inference.
+## Current implementation status
+
+- Prepared corpus: 1,358,038 records from 2015–2025, excluding halo and UKPersonalFinance.
+- Pilot: 100 development records and an original 400-record validation sample.
+- Qwen3-14B runs: development V1–V5, followed by 400-record V5 and V6 runs.
+- Political eligibility is now required for final retention. Binary `political_label`
+  is independent of topic/geography and does not require a stance.
+- Keep requires topic relevant, geography US/mixed, and political_label political.
+  Any clearly failing criterion excludes; remaining unresolved combinations are uncertain.
+- Preserve topic/geography-only results as `relevance_decision`.
+- V6 working review: 32/400 errors (8%), with 13 borderline cases unresolved and
+  one acceptable either way. This is a reviewed-sample result, not an independent
+  held-out estimate; the original validation sample informed V6 revisions.
+- Review decisions: [V6 summary](dataset/labeling/validation/qwen14b-validation-v6/review_summary.md).
+- Full-corpus inference has not run. Resolve the review status before claiming
+  the team's less-than-10% error target has been established.

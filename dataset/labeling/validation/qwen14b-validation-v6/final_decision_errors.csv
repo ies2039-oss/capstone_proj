@@ -1,0 +1,286 @@
+﻿record_id,record_type,review_status,qwen_decision,reviewer_decision,review_reason,original_text,post_context_title,post_context_body,topic_label,us_label,political_label,qwen_reason
+t3_1n3qs64,post,error,exclude,keep,"Explicit nationality-based travel ban and prolonged processing prevent taking up employment; institutional restrictions are described, not merely a status inquiry.","H1B on AP for 18 months and now travel ban, any chance to get the visa approved?
+
+Hi all, I am asking for a friend who is not on Reddit or social media:
+
+""I got a permanent STEM job in a very prestigious institution, I was already in the US before, got a GC approved through EB2-NIW, but priority date was not current at that time. I got H1B for my new job, went overseas to get the stamp and visit family, but I was sent to AP, its been 20 months since then, just radio silent, my job has tried everything, but nothing happened. On top of that, I am from one of those Muslim countries that is under travel ban, and I ran out of resources so far, has anyone been in this situation?, has anyone been denied H1B after a long AP process?""
+
+Thank you all for your help!. ",,,relevant,US,non-political,"Discussion of H1B visa approval process, employment context in the US, and individual application status without political evaluation of policies or institutions."
+t3_69f70v,post,error,exclude,keep,Reports corporate US hiring changes linked to H1B constraints: collective labor-market effects.,"[Business] - H-1B Woes: After Infosys Another IT Company To Ramp Up US Hiring | NDTV
+
+",,,relevant,US,non-political,"Mentions H-1B visas and US hiring in the context of IT companies, establishing relevance to immigrant labor and US geography without political content."
+t3_m0zxh5,post,error,exclude,keep,"Reports inordinate work-authorization delays affecting H1B spouses as a group: an institutional practice, not an individual timeline question.","Inordinate delay in processing of H-4 work authorisation: Spouses of H-1B
+
+",,,relevant,US,non-political,Discussion of H-4 work authorization processing delays relates to immigrant labor in the US context without evaluating policy or institutional practices.
+t3_m831yk,post,error,exclude,keep,Explicitly criticizes the H1B lottery system and connects it to forced relocation and uncertainty; more than frustration about a personal wait.,"[Rant] Last chance at H1b
+
+I'm on STEM OPT and this is my last shot at the H1B. I didn't get it the last two times.
+
+I've been extremely stressed for the last couple of days because if I dont get the H1b I'll have to move somewhere else. I'm dreading that because I've had to move homes 3 times in the past 5 years, and every time I've had to reset my life. Its exhausting and I don't want to do it again.
+
+The worst part is the social circle. It takes me forever to make good friends, and i never get to hold on to them for long because I have to move. The same thing is going to happen now and its stressing me out so much. I also hate having to get used to a totally new place. I'm so used to where i am now; i have my favorite spots, I know the area well, I'm actually comfortable. I dont want to give that up.
+
+Normally, going somewhere new would excite me. But as i said, I've had to do it multiple times in the last few years and now I'm just exhausted. I dont want to move. I hate the H1B lottery system and how theres so much uncertainty with it. And i'm really jealous of all my friends and colleagues who got it in their first two attempts.",,,relevant,US,non-political,"Discussion of H1B visa application and STEM OPT in the US context, focusing on personal experience and frustration with the lottery system without evaluating policy or institutional practices."
+t3_ft2d8p,post,error,exclude,keep,"Substantive government reporting on H1B selection, registration policy, and national/educational composition; political reporting needs no stance.","H1B 2021 - Over 275k applications
+
+USCIS link [here](https://www.uscis.gov/news/news-releases/fy-2021-h-1b-cap-petitions-may-be-filed-april-1)
+
+April 1, 2020
+
+""U.S. Citizenship and Immigration Services today announced that H-1B cap-subject petitions for fiscal year (FY) 2021, including those petitions eligible for the advanced degree exemption, may now be filed with USCIS if based on a valid selected registration.
+
+A petitioner is only eligible to file an FY 2021 H-1B cap-subject petition if they electronically registered the beneficiary in the H-1B registration process and USCIS selected the registration submitted for the beneficiary through the random selection process.
+
+The H-1B electronic registration process was well-received by users, who provided a high satisfaction score with the system. **Nearly 275,000 unique registrations** were submitted during the initial registration period. Roughly 46% of all registrations were for prospective beneficiaries with U.S. advanced degrees. There were more than 40,000 registration accounts created, and nearly 81% of submitted registrations were for potential beneficiaries from India (67.7%) and China (13.2%). Prior to the launch of the electronic registration system, USCIS conducted robust public outreach to ensure users were equipped to effectively use the new system.""",,,relevant,US,non-political,"Discussion of H-1B visa applications and USCIS procedures without evaluating policies, institutional practices, or collective effects."
+t3_1mwfa9j,post,error,exclude,keep,"Reports collective layoffs of 1200 H1B workers, a group-level employment outcome.","1200 H1B's terminated from Walmart
+
+[removed]",,,relevant,US,non-political,Mention of H1B visas and employment at Walmart establishes immigrant labor topic and US context; no political content is present.
+t3_1optv2s,post,error,exclude,keep,"Explicitly connects tightened US H1B rules to retaining workers offshore; substantive visa-policy/employer response, despite promotional framing.","With H-1B Rules Tightening, Retain Talent Legally in India with TMS’ EOR Solutions.
+
+",,,relevant,US,non-political,"Mentions H-1B rules and employment solutions in the US context without discussing policy, institutional practices, or collective effects."
+t3_63dn1z,post,error,exclude,keep,"Reports possible exclusion of a category of foreign workers from H1B access, rather than individual eligibility advice.","Entry-level Indian computer programmers may not get H-1B work visas
+
+",,,relevant,US,non-political,Discussion of H-1B work visas for Indian computer programmers in the US context without political evaluation.
+t3_1ompruh,post,error,exclude,keep,Makes a general claim about employment barriers affecting F1/OPT/H1B workers as groups.,"I don’t think people realize how hard it is already for those on a F1 visa, OPT and/or H1B visa to find a job in the US.
+
+",,,relevant,US,non-political,"Discussion of employment challenges for individuals on F1, OPT, and H1B visas in the US establishes topic relevance and US context without evaluating policies or institutions."
+t3_1ocfggg,post,error,exclude,keep,Explicitly evaluates a public H1B clarification as good news keeping the US employment path viable; practical advice does not erase that evaluation.,"H1B clarification: good news but here's what it doesn't mean
+
+For everyone celebrating the H1B clarification, yes, it's definitely good news since it keeps the path the US open as a viable one for someone looking to get a job on the H1B.
+
+  
+But to all of you celebrating this and now thinking of applying to the US, please keep in mind:
+
+  
+1. Think clearly about the financial ROI before committing to studying abroad (but especially in the US). If getting a job after college/masters is your goal, please plan for that specifically, especially if you have to take a loan. The H1B clarification does not change this.
+
+  
+2. Don't go study at a shitty school or an unemployable specialization just for the sake of studying abroad. You need to play the long game here and maximize your future returns. An education is super important still but you should always have a good 5 year plan in mind of what happens after that! 
+
+
+
+my\_qualifications: student at top US masters program in my field, founder of Diya AI.  ",,,relevant,US,non-political,Discussion of H1B visa implications for employment and education ROI without evaluating policies or institutions.
+t3_di942b,post,error,exclude,keep,Reports wages of H1B workers as a group; unlike merely borrowing H1B data for an unrelated salary benchmark.,"What IBM Pays H-1B Software Engineers and Developers
+
+",,,relevant,US,non-political,Discussion of H-1B software engineers' pay in the US context without political content.
+t1_nhywteg,comment,error,exclude,keep,Explains ICE workplace enforcement against immigrant workers. Factual explanations do not require criticism.,For instance ICE may have gotten a tip that there are many illegal immigrants present at a job site. Then they will conduct an operation there and potentially arrest people. The badges identify them as ICE agents,,,relevant,US,non-political,Discussion of ICE operations at a job site involving potential arrests of undocumented workers connects to immigrant labor in the US context without evaluating policy or institutional practices.
+t1_dn8f7th,comment,error,exclude,keep,Explicitly rejects Republican claims blaming immigrants for reduced job opportunities; immigrant-labor competition is meaningfully addressed.,"I think thats why I'll never vote for a Republican. I don't see myself as a temporarily embarrassed millionaire. I've never believed in the American Dream. Or American Exceptionalism to a certain extent. Which is funny because my entire family is hardcore right wing conservatives. 
+
+Our country will always need worker ants who do not strive for anything more due to laziness, lack of will or the game being rigged against them. At the moment I'm one of those worker ants. I fucked off all four years of high school, barely made it out. Got a job in the clerical medical world and I've worked my way up from medical records to a decent paying job. It's nothing glamorous but I'm still nothing but a worker ant. Maybe one day I'll be inspired to do something else. But who knows. This might be it. I currently make enough to sustain a decent/fun lifestyle so I'm not complaining. 
+
+One which Republicans would love to exploit by telling me I can't get a better job because off some immigrant, or some other asinine bullshit. ",,,irrelevant,US,political,"The text discusses political views on immigration and its impact on employment, but lacks meaningful discussion of immigrant labor, employment-based immigration, or work visas."
+t1_hn1fory,comment,error,exclude,keep,"Substantive analysis of migrant-worker recruitment, employer motivations, skills, wages, and nationality groups, including the US.","I would challenge your estimates.  LOL. 
+
+Worldwide, it’s estimated that there are between 1 and 1.1 million Thai citizens living in other countries.  
+
+Given that only around 30% if Thai people hold any type or university degree, that range drops to 300,000 - 330,000 people who may be recruited to work overseas for “good” jobs.  
+
+Obviously, there are a lot of maids, nannies, manual laborers, prostitutes, Thai restaurant workers, etc who are not being hired for their diverse backgrounds, but because they’re either willing to work cheap or because they’re Thai.  
+
+In fact, although I can’t find any statistics on this, I would suspect that of the Thai citizens living outside of the US, university degree holders are underrepresented, meaning they’re less than 30% of Thais living abroad.  
+
+Because also included in that 1 - 1.1 million are spouses of foreign citizens and students studying at foreign universities who do not yet hold a degree and when they do eventually obtain a degree it will be from a non-Thai university.  
+
+And also included in that 1 - 1.1 million are Thais who graduated from a foreign university. 
+
+In fact, personally, I know far more Thais living in the US that graduated from US universities than I know Thais that graduated from any Thai university.   
+
+And, of the Thais that I do know with Thai university degrees, many, maybe most, work for Thai companies operating in the US.  
+
+For instance, I know people at Singha US, Thai Air, and CP US who graduated from Thai universities.  
+
+You’ve said that you’re from the US, so I’m curious why you think the US is handing out H1B visas to Thais simply to increase the organization’s diversity.   
+
+That’s not a thing.  US companies sponsor foreign nationals because they have a need for a particular skill set.  
+
+That’s why there are so many Indian and Chinese as H1B recipients.  There’s a shortage of tech workers so they import them from countries that have a large supply.  
+
+EDIT:   Hit the wrong button.",,,relevant,US,non-political,"Discussion of H1B visas and employment of Thai nationals in the US, including employer practices and workforce needs."
+t1_nl8nj37,comment,error,keep,exclude,"General ICE profiling, due process, and politics lack a substantive immigrant-employment connection. USPS pay is an unrelated issue.","What a shocker, the foreigner who knows nothing about our country is regurgitating inaccurate information. Man it's almost like when you're ignorant you shouldn't speak on something
+
+>But sure, let’s all clutch our pearls over illegal immigrants
+
+All those legal American citizens getting picked up by the American Gestapo? Those ""illegal immigrants?"" ICE is nothing more than a government funded gang organization full of child diddlers and Klan members and anyone who actually believes they're going after actual immigrants and not anyone with brown skin is willingly siding with fascism.
+
+They revoke Visas, denaturalize and deport legal citizens on the regular.
+
+ICE has been shown on camera assaulting teenagers and chasing down people off of a glance and no evidence. ""Let's clutch our pearls over illegal immigrants"" my fucking ass.
+
+Yeah let's go to bat for the thugs who hide their identity while they assault american citizens, pick fights with cops and commit human rights violations under government payroll. ""But muh illegal immigrants"" a fucking felony doesn't require ziptying a person and carrying them around on a rolling dolly like an object.
+
+The entire government being controlled by one party? The president working to enforce state sponsored media? Enacting bills that will allow states to lessen the amount of voting power that blue cities have? Stopping teachers from actually teaching about slavery and segregation (which is a significant facet of fascism.) Defunding PBS of all things? Are you serious?
+
+Don't get me started on Project 2025.
+
+>At least the U.S. you're free if you're a law abiding citizen
+
+Sure, all those cops who'll get away with filling you with holes because they ""felt threatened"" by your hoodie? That's nothing. All the POC who get arrested on false charges because Jim Bob the inbred pigfucker took a week of gun ""safety"" training so he could brutalize black and mexican people? Psh, that's just another day in the life. Republicans deciding their gun control is more important than the hundreds of dead children in their school? Oh I'm sure you agree with that one, bet you loooooooooooove your firearms and your dog more than you'll ever show any respect for your neighbor.
+
+The government being shut down for a month because republicans refuse to compromise? Democrat's fault somehow. Fuck the United States Postal service, who are currently working for the past month without pay, and can't even NOT work despite the lack of pay because they'll get fired. The president has repeatedly threatened to intervene if Mamdani becomes mayor of New York. The president is also tearing down the white house (while the government is shut down, he waited until now to do this because no one would be able to stop him) to build a gold plated ballroom.
+
+Can barely afford eggs, and I gotta watch my damn back so some masked thug in tactical gear doesn't ram into my car and arrest me on the charges of having my hands in my pocket, and the damn president is threatening to circumvent the constitution and democracy.
+
+It's no surprise you're saying such bullshit with all your bitching about ""muh liberals"" i know a MAGA fan when i see one. Oh but sure, oh ignorant foriegner, PLEASE tell me more about my country. Stay in your damn lane next time.",,,relevant,US,political,"The comment discusses ICE's actions, visa revocations, and government policies affecting legal citizens and immigrants, which relates to immigration enforcement and institutional practices in the US."
+t1_dg7vxuq,comment,error,keep,exclude,"Discusses illegal entry, unlawful presence, penalties, and deportation without employment connection.","> Illegally entering is a ~~misdemeanor~~ crime
+
+It's really that easy. I guess overstaying your visa is fine as a civil matter, despite it being literally called ""unlawful presence.""
+
+Bottom line is it isn't allowed because, as your source states that misdemeandor crime entails:
+
+>Enter or attempt to enter the United States at any time or place other than designated by immigration officers; 
+
+>Elude examination or inspection by immigration officers; 
+
+>or Attempt to enter or obtain entry to the United States by willfully concealing, falsifying, or misrepresenting material facts
+
+I'm sure the punishment for those things is perfectly justifiable...
+
+>The punishment under this federal law is no more than six months of incarceration and up to $250 in civil penalties for each illegal entry
+
+Just peachy.
+
+>But mere unlawful presence in the country is not a crime. **It is a violation of federal immigration law to remain in the country without legal authorization**, but this violation is punishable by civil penalties, not criminal. Chief among these civil penalties is **deportation or removal**, where an unlawful resident may be detained and removed from the country.
+
+If you were trying to convince me that my previous statement was wrong, you did a poor job.",,,relevant,US,political,"Discussion of unlawful presence, deportation, and immigration law enforcement in the US context, with evaluation of legal consequences and institutional practices."
+t1_mxxhgdn,comment,error,keep,exclude,"General immigration enforcement and government spending. Federal job losses are a separate budget argument, not immigrant labor.","Wow, way to name call. How productive. Many people agree that the influx of undocumented immigrants is a problem. What is not okay is the way this is being “handled,” with unmarked unidentified agents grabbing people off the streets and sending them to countries that are not even their countries, without due process. Also, all this ICE activity seems so expensive. Between that and spending $45 million on a parade, it’s counter productive to the agenda of decreasing our national debt, which is the reason that thousands of people have been fired from their federal jobs. Why is it ok to spend $45 million on a parade when you’re trying to decrease national debt? There are many, many other reasons why I dislike this administration. These are just a couple examples, which I hope will be more helpful for thought than calling someone an idiot.",,,relevant,US,political,"Discussion of ICE activities, deportation practices, and federal spending connects to immigration enforcement and its effects on employment and national policy."
+t1_m6oszxs,comment,error,exclude,keep,Explicitly predicts replacement labor demand for H1B workers if AI fails; brevity does not remove its collective labor-market claim.,"but then, when AI is suddenly not working will need a bunch of H-1B visa workers to fill the gap...",,,relevant,US,non-political,"Mentions H-1B visa workers in a US context, discussing their potential role in filling gaps, without political evaluation of policies or institutions."
+t1_fpdrd1i,comment,error,exclude,keep,"The long middle section explicitly links hostility to immigrants to job competition, job insecurity, and capitalist interests in a substantive US political discussion.",">A color blind person and a bee may see it differently. And who am I to tell them that they are wrong? Doesn't detract from the fact that the computer screen exists, and I'm looking at it.
+
+Seeing something differently does not make the thing different. The screen is still emiting the same wavelegnths of colour, regardless of if the colour blind man sees them. Reality has not changed, perception of it has. Perception has not shaped reality.
+
+> just bringing to light how much of a catastrophy his ideology is.
+
+Despite admitting you know little about it.
+
+>fiscal policy and as such, saying Capitalism killed X or Communism killed Y masks violence perpetrated by larger institutions
+
+Capitalism isn't fiscal policy, capitalism is a fundamental structure of society.
+
+> Not centralised power? A general lack of resources? infectious diseases? Constant warfare? Governments worldwide overspending on armies, border enforcement and international organisations, instead of spending that directly on their people?
+
+Here's why all of those are a product of capitalism. In order:
+
+1. The political and economic class are not separate. Centralisation of power happens in places like America precisely because it benefits the huge corporate donors of certain political candidates. 80% of the time, the political candidate with the most donations wins. If big Capitalists wanted a small government, they would have one. But they don't. A big government destroys their competition through regulation, and therefore buffs their profit margins. 
+
+2. There is no lack of resources, the earth has enough capacity for at least 15 billion people. The issue is distribution. Capitalism generates artificial scarcity to give people this fear of resources running out, so that they become more selfish, buy more, fight for land/resources, etc.
+
+3. The vast majorities of illnesses (malaria, meningitis, measles)  that kill millions every single year have a vaccine, but those who own the vaccine simply do not see the profit in giving it to people who are not physically able to pay for it. Therefore, they die. Profits over people.
+
+4. (and also 5) Warfare is primarily a result of resources or economic interest. Gulf war, Iraq, Afghanistan, overthrows of democratic socialist governments all across South America, East Asia, Middle-East. America doesn't do them for fun, or for ""freedom"". It's because the economic hegemony of the American capitalist class was in question, they got worried, and the government goes to war. Noam Chomsky actually wrote a good short-ish book on the specifics of each war, going into detail, but not going on too long about each war. It's called What Uncle Sam Really Wants
+
+
+6. Border enforcement is again, an issue generated by the capitalist class. Why do you think anybody worries about immigrants? Primarily, it's economic distress. Nobody is truly comfortable in their job, and that's because that's bad for profits. They don't want people having job security, they want to hire and fire t will, with as few hurdles as possible. That's simply good for profits.
+
+When people in a given nation see immigrants coming in and taking jobs, they see job prospects being potentially taken away. It's not that they hate immigrants, they are economic distressed. Of course, there are those who are simply racist, but I would argue that is not the majority.
+
+> Governments are the real evil, not capitalism
+
+Actually this is the issue. Viewing things as though a perosn is acting out of pure malice. Nobody is ""evil"". Selfish, sure. But generally not evil. This isn't a kids show. People act in their own self interest. The reason these issues in the world exist is not because somebody is evil, but because somebody is selfish, or otherwise acting in their own self-interest, and also holding a lot of power over the affected issue.
+
+>Exactly.
+
+You have chosen to absolutely ignore my whole point on the topic there, so I will do the same to you.
+
+>You're seriously calling those regions anarchist?
+
+Do you know literally anything about this topic? 
+
+>Do I? I don't support control at all. The fuck do you mean?
+
+
+>aaaand I don't support capitalism. Is that much clear?
+
+Capitalism is private control over the means of production. 
+
+Socialism is collective control over the means of production.
+
+You support one, or the other. Either a private group of people controls, or a collective does. Your call. I don't do this whole ""lmao im neither"" bullshit. 
+
+>Primary state-owned industry led by labour unions, 
+
+Not even remotely. It is led by a small group of elites. More akin to capitalism than socialism
+
+>Imperialism came with the promises of democracy and a successful, capitalist government,
+
+Do you know what imperialism is?
+
+>The ruling class here is the government, and the oppressed class here is its opposition.
+
+Did ostensibly ""communist"" nations have flawed political structures? Yes. Does this make them problematic for socialists? Yes. Does that inherently mean a problem for socialism? No. Does that mean these nations weren't major improvments on previous governance? No
+
+>  >  He was openly calling for these exact policies in his national campaign
+
+>Ignoring the Versailles Treaty, yes
+
+You legit aren't even reading my comments, and just reading what you want to read, aren't you?
+
+>Catalans, Soviets, --- are we just going to group revolutionaries in with reformists now?
+
+French Revolution
+early socialists
+
+Swedens March unrest
+Left Party
+
+Spanish Civil War
+Popular Front
+CNT-FAI
+UGT
+
+German revolution
+
+ Spartacus League
+    Communist Party of Germany
+    Bavarian Soviet Republic
+    People's State of Bavaria
+    Revolutionary Stewards
+
+Portuguese Carnation Revolution
+Portuguese communist party 
+Socialist party
+
+>Does that detract from my point in any way?
+
+Yes, bcos u said I nitpicked, when I literally did the opposite.
+
+>A region filled with conflict, drug warfare and population instability, yeah. 
+
+BECAUSE OF THE WEST, THEREFORE A PRODUCT OF CAPITALISM.",,,irrelevant,other,political,"The text discusses capitalism, imperialism, and border enforcement as products of economic systems, touching on political content related to institutional practices and collective economic effects, but lacks direct discussion of immigrant labor or employment-based immigration in the US or elsewhere."
+t1_jss1mmj,comment,error,exclude,keep,"Analyzes Indian H1B migration via Canada, group wage differences, and employer incentives; substantive collective analysis, not only personal logistics.","Majority of the comments are right - Indian H1B holders want to come to Canada, get a Canadian passport, and then go back to the US on TN.  As a strategy it's good on paper.  However, I think not everyone who is coming this way will succeed in going back to the States.  First, getting a citizenship will take at least 4 years - and that is a **long** time.  And 4 years is an optimistic timeline.  One has to be physically present in Canada as a permanent resident for 3 years (1095 days) out of a 5 year period, to apply for citizenship.  Current citizenship application processing time is around 18 months (I got lucky and got mine in 15).  The skilled tech workers, while they are paid significantly lower than their American counterparts, they still earn well above what average Canadians make in many other sectors. Uprooting lives once and moving to Canada, and then uprooting lives again and moving back to US *is not* going to be fun.  A lot will do it, but highly doubt it will be 100%.  Not to mention, a lot of H1B holders are not the best of the best software engineers.  Their skillset may stagnate and technology keeps moving on, reducing their demand more.  Lets also not forget that many H1B holders are paid less than what an American or Canadian tech worker would be paid.  Once you are no longer on H1B and demanding salaries same as a US/ Canadian citizen, you are less desirable to employers (the only plus side is employers won't have to handle your H1B processing).",,,relevant,mixed,non-political,"Discussion of H1B visa holders considering moving to Canada and returning to the US involves US and Canadian immigration/work visa contexts, but focuses on individual employment and career logistics without evaluating policies or institutional practices."
+t1_fz111ck,comment,error,exclude,keep,Substantive explanation of H1B compensation and employer/intermediary pay practices; an explicit policy stance is unnecessary.,"B/c you don't know what you're even looking at. The H1B data you're looking at is not what gets paid to the individual. Those dollar values are what gets paid to the companies that contract out these people. The companies themselves typically take in a majority of that pay that you're referring to.
+
+The fact you don't know this should be a wake up call for you to stop arguing and start listening to someone who LITERALLY does this kind of stuff for a living. B/c yes I am authority on this. I quite literally do this for a living. So stop being Karen acting like you know everything and listen to an expert",,,relevant,US,non-political,Discussion of H1B visas and employer practices related to payment distribution establishes immigrant labor topic and US context; no substantive policy evaluation or institutional critique is present.
+t1_nfloq4d,comment,error,exclude,keep,Explains and evaluates the new public H1B fee in supplied proclamation context; not an individual payment instruction.,"It's not ""$100k every time that person wants to visit home"" just $100k when the initial H1B application is made. Still a lot of money, but not quite THAT bad.",Regarding the new H-1B Proclamation,"Microsoft just sent this to their employees after trump declaration. 
+
+Did Amazon send out an alert too?",relevant,US,non-political,Discussion of H1B application costs and procedures without evaluating policy or institutional practices.
+t1_m4luhk4,comment,error,keep,exclude,"Only a terminology/classification disagreement about immigrant versus nonimmigrant status, with no substantive policy, rights, group-treatment, or collective-effects discussion.",">Following your definition, H1B should be considered both non-immigrant and immigrant simultaneously.",,,relevant,US,political,"The comment discusses the H1B visa, a US employment-based immigration program, and evaluates its classification, which involves institutional evaluation of immigration policy."
+t1_nh519tl,comment,error,keep,exclude,Speculative political scenario mentions deportation and general labor economics separately; no meaningful immigrant-employment link.,"Low crime(btw non white criminals are just flat out deported even if they’re citizens),decreased housing prices(mass deportations + many people dying from a brutal civil war makes for a housing surplus),segregation probably lighter than in the Jim Crowe south but still quite bad for the average black American not the end of the world if you’re Hispanic or Asian but still not a fun time,blocking certain parties from political power but probably not England levels of internet regulations but bans on porn and “degeneracy” somewhat more like Hungary or Russia on political freedom,heavy levels of gerrymandering and likely ending women’s rights to vote possible ending of non white rights to vote,fundamental changing of the idea and the rights of citizenship,possible banning of PACs,Corporatism is more command economesque so it’d be good at getting jobs up and running quick after the civil war so likely the job market is not awful but I could see increasing Union power increasing unemployment long term but short term I think corporatism could be good to get the economy up and running quickly,trillions in pre war debt plus reconstruction costs from a civil war means the government is probably gonna have 40 trillion in debt,Post war it’s gonna be hard to transfer wartime production to civilian but that’ll be solved within a year or two,Hamiltonians usually have high influence in their coalition with the Jacksonians so expect high levels of tech investment and a lot ai investment which could cause high rates of unemployment,idk what else",,,relevant,US,political,"Discussion of potential changes to citizenship rights, political power, voting rights, labor market effects, and government debt in a US context."
+t1_mf9a70e,comment,error,exclude,keep,Generalizes institutional hiring barriers affecting international graduates across employer categories; collective employment access discussion.,"I can't speak to Canada, but in the USA an international student has extra challenges related to visas and long-term sponsorships. Our students with degrees in a STEM field can work on their student visas for three years before needing to have arranged some other kind of visa. Many small and mid-sized businesses (which is a great many businesses) aren't prepared to support sponsorship so they don't accept applications from international candidates. The very large organizations tend to provide more of a chance, but expect strong competition.
+
+Again, I don't know Canada. It could be very different there.",,,relevant,US,non-political,Discussion of STEM student work visas and employer sponsorship practices in the US context without evaluating policies or institutions.
+t1_njx6rqq,comment,error,keep,exclude,"Family visa interview advice and general tightening. A question about the husbands work is incidental, not immigrant-labor discussion.","Hello! Criminal background check is required for all, regardless if you have a clean record. You can look up how to get an official police criminal record check in your area. As for my husband’s (previously fiance) interview, the interviewer was nice and asked basic questions about his work, our relationship, etc. It’s different for everyone, every interviewer is different. As for recently (like September and onward), I did read that USCIS officials are cracking down more strictly, so I’m not sure what that entails for visa, greencard, and citizenship interviews. Hope this helps you guys!!",,,relevant,US,political,"Discussion of USCIS officials cracking down more strictly on visa, green card, and citizenship interviews relates to immigration policy and institutional practices affecting employment and work authorization."
+t1_fy62vwv,comment,error,exclude,keep,Explicitly compares US public-health/housing policy with crowded migrant-worker dormitories in Singapore; meaningful mixed-context worker conditions.,"And this is the real reason why COVID-19 is uncontrollable in the United States unless martial law were declared and the country cut into 5 million person pieces isolated from each other.
+
+Well before the pandemic, unrelated adults were forced to cram together to save housing expenses.
+
+Singapore has the best contact tracing in the world and even they couldn't stop a massive COVID-19 outbreak among their migrant workers crammed together into dormitories.
+
+Eventually COVID-19 will find and infect concentrations of people crammed indoors.  It's just a scientific fact.",,,irrelevant,US,non-political,"The text discusses general housing conditions and COVID-19 transmission without meaningful connection to immigrant labor, employment-based immigration, or work visas."
+t1_m9uqg2h,comment,error,exclude,keep,Explicitly challenges bias against H1B applicants and advocates accessible hiring practices; supplied post clarifies the group stereotype being disputed.,"Sounds biased. Like ALL candidates, some are qualified and some are not.
+
+Just got off the phone with an H1B candidate that is a great match, but unfortunately my company is not offering sponsorship. Thankfully it came out early in our discussion.
+
+H1B visa holders may not use English as their primary language. That puts responsibility on the hiring team to analyze their experience and use more accessible language (or interpreters) by avoiding idioms, etc. You also need to consider differences in employment culture.
+
+I was speaking with a candidate last month who recently moved from China. When digging into his experience, he was thrown by my questions when asked about challenges and/or mistakes. Now my goal was to learn how he handled these situations. I realized that the employment culture he was accustomed to didn't allow much room for any errors.",I am sorry to say this but applicants who require H1B visa sponsorship are mediocre,"Right now I don't look at resumes from applicants on H1B or require sponsorship. Their work experience tend to be all over the place and a bit sketchy or when they have great experience from ""top companies"" they can't elaborate on anything they mentioned on their resumes. I would rather to take an American recent graduate or someone with little experience over an H1B applicants with 10 years experience on paper.",relevant,US,non-political,"Discussion of H1B visa sponsorship, employment culture differences, and employer practices with immigrant workers in a US context without evaluating policies or institutions."
+t1_i4360zj,comment,error,exclude,keep,"Explicitly evaluates restrictive US immigration institutions and nationality/skill competition, beyond the subsequent practical advice.","I'm British in the USA and I can tell you that we are spoilt for immigration. We can easily go to Europe, Canada, and Aus/NZ. But the USA is completely different. The doors to the USA are closed and it's very, very difficult to enter. That said, it's definitely not impossible, just it's on a scale of difficulty you're not even conscious of. You can't just apply for a work visa and get one. It's best to consider it as the USA doesn't want you and you have to be so amazing you need to make them drag their feet into giving you a chance.
+
+Essentially the main routes are: education, marriage, STEM. 
+
+For education, you can get a student visa pretty easily and it often comes with a year (or more, depending on situation) of work authorization. Once you have a year of work under your belt, if you're good it won't be too hard to get sponsorship to stay. This is the easiest route but expensive.
+
+Marriage is self-explanatory.
+
+STEM education means that if you have a PhD in bio, chem, or physics, then it's really easy to get a temp work visa and relatively easy to get long term residence after that. If you are good at computing, have a big following online from projects you publish, then get Masters then it's possible to get a company to temp sponsor you and then you could again look into something more permanent if you are excellent.
+
+You say you're into software development. In this case it's all in your hands. If you study really hard and publish some online projects then there's are schemes to get talented developers into the USA fairly easily as interns. But if you're just average then you won't be worth the effort to sponsor you. And there's no pathway for you to sponsor yourself or get through as someone who is just trained and 'capable'. You have to be world class cause you're competing with 50,000 extremely intelligent and hard working Indians at one of the best technology schools in the world, in addition to tens of thousands of natural born Americans from excellent colleges who require no sponsorship at all.",,,relevant,US,non-political,"Discussion of work visa pathways, sponsorship, and employment opportunities for immigrants in the US context without evaluating policies or institutions."

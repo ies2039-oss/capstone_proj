@@ -39,8 +39,8 @@ Annotator names: `ivy`, `leo`, `howard`, and `minnie`.
 ## LLM files and comparison
 
 - Each split has an `llm_inputs.jsonl` file containing the same target text and context as the human CSVs.
-- Follow the inclusion guide; the V3 runner sends only the concise [llm_prompt.md](llm_prompt.md).
-- Development runs V1–V3 are complete; keep V3 for validation.
+- Follow the inclusion guide; the runner sends only the concise [llm_prompt.md](llm_prompt.md).
+- Development V1–V5 and 400-record V5–V6 runs are complete. The current prompt is V6.
 - Save model outputs separately from human labels.
 - Compare criterion labels and derived decisions, rather than treating reasons as categorical labels.
 
@@ -71,3 +71,13 @@ Annotator names: `ivy`, `leo`, `howard`, and `minnie`.
 - Full-corpus inputs come from prepared Parquet parts; save labels by `record_id` under `dataset/labeled/`.
 - The runner and Torch environment have been used successfully on one L40S.
 - Review corrections are saved in [V3 human review](../dataset/labeling/development/qwen14b-development-v3/human_review.md); original annotations are preserved.
+
+## Current combined filter and review
+
+- `political_label` is political/non-political; political content does not require a stance.
+- Final keep requires topic relevant, geography US/mixed, and political content political.
+- Non-political records are excluded from the analysis, even when topic-relevant.
+- `relevance_decision` preserves topic/geography-only eligibility.
+- V6 review and group decisions: [review summary](../dataset/labeling/validation/qwen14b-validation-v6/review_summary.md).
+- The working count is 32/400 errors (8%); 13 borderline cases remain unresolved.
+- The 400-record sample informed V6, so it is no longer an untouched test set.

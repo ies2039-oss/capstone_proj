@@ -19,6 +19,6 @@ export TOKENIZERS_PARALLELISM=false
 nvidia-smi --query-gpu=name,memory.total --format=csv
 srun python -u labeling/run_qwen.py \
   --model "$SCRATCH/capstone/models/Qwen3-14B" \
-  --input dataset/labeling/development/llm_inputs.jsonl \
-  --output "$SCRATCH/capstone/results/qwen14b-development-v4" \
-  --limit 100
+  --input dataset/labeling/validation/llm_inputs.jsonl \
+  --output "$SCRATCH/capstone/results/qwen14b-validation-v6" \
+  --limit 400

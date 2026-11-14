@@ -95,6 +95,8 @@ dataset/
       human_model_disagreements.csv
       qwen14b-development-v1/
       qwen14b-development-v2/
+      qwen14b-development-v4/
+      qwen14b-development-v5/
       qwen14b-development-v3/
         predictions.jsonl
         run_manifest.json
@@ -103,16 +105,26 @@ dataset/
         summary.json
         errors.jsonl
         human_review.md      # Corrections and discussion after comparison
-    validation/              # Reserved 400 records; no prompt refinement
+    validation/              # Original 400-record sample; later used for V6 refinement
       sample.parquet
       llm_inputs.jsonl
       human/
+      qwen14b-validation-v5/
+      qwen14b-validation-v6/   # Predictions, full review CSV, and review summary
   initial_eda/
   initial_eda.py
   README.md
 ```
 
-V3 uses the concise prompt alone for inference; the guide remains the policy
-source. Development runs V1–V3 are complete; V3 is selected for validation.
-See the V3 human review for corrections not yet applied by the evaluation notebook.
+The runner sends the concise prompt; the guide remains the topic/geography policy
+source. Development runs V1–V5 and 400-record runs V5–V6 are complete. The binary
+`political_label` distinguishes political content from individual procedural advice;
+it does not measure stance. `filter_decision` requires relevant + US/mixed + political.
+`relevance_decision` retains the topic/geography-only result.
+
+The V6 working review count is **32 errors out of 400 (8%)**, with **13 borderline
+cases unresolved** and one acceptable either way. This is not an independent
+held-out accuracy estimate: the sample informed prompt revisions. Details and group
+decisions are in [V6 review](dataset/labeling/validation/qwen14b-validation-v6/review_summary.md).
+Original predictions and human annotations remain separate from review judgments.
 Full-corpus labels will later go under `dataset/labeled/`.

@@ -12,6 +12,14 @@ without an employment connection, student admissions alone, and offshoring
 alone without a migrant-worker or work-visa connection.
 uncertain: Available text cannot establish the topic.
 
+Immigration status, unlawful presence, deportation, detention, or visa overstay
+alone does not establish immigrant-labor relevance. Require a meaningful
+connection to workers, employment, work authorization, employer practices, or
+labor-market effects in the available text. Do not invent employment effects
+from general enforcement. ICE "doing its job" means agency duties, not immigrant
+employment. Clearly unrelated subjects, such as gun rights, are irrelevant;
+an unfamiliar acronym alone is not a reason for uncertainty.
+
 GEOGRAPHY — judge independently
 US: Substantive US context.
 mixed: Substantive US and non-US contexts, including comparisons or meaningful
@@ -20,27 +28,46 @@ other: Substantive context exclusively outside the US; passing US mentions
 do not count.
 unclear: Neither target nor supplied context establishes geography.
 
-POLITICAL CONTENT — binary; judge independently of topic and geography
+POLITICAL CONTENT — political / non-political
 
-| Label | Definition | Example |
-| --- | --- | --- |
-| political | Substantive discussion of immigration/labor policy, collective rights, public enforcement, labor-market or societal effects, or evaluations of political actors or social groups in this context. Includes civil, factual discussion without an explicit opinion. | "The visa cap limits how many workers employers can recruit." |
-| non-political | Individual application procedures, documents, eligibility, scheduling, travel, job-search logistics, or personal updates without substantive discussion of broader policies or effects. | "Can I travel while my H1B application is pending?" |
+Judge what the target actually discusses. Political content does NOT require
+a stance, opinion, party mention, hostility, or a proposed reform.
+
+| Label | Definition |
+| --- | --- |
+| political | Substantive reporting, explanation, questioning, or evaluation of immigration/labor policy decisions, public enforcement, institutional practices, workers' rights, treatment of groups, or collective economic/social consequences. |
+| non-political | Individual procedures, application status, documents, scheduling, travel, or career logistics without substantive discussion of the political matters above. |
 
 Boundary rules:
-- A visa, law, or government-agency mention alone does not make content political.
-- Asking how a rule applies to one's application is non-political; discussing
-  its fairness, reform, rationale, or wider effects is political.
-- One substantive political statement qualifies within otherwise practical text.
-- Party mentions, hostility, and explicit support/opposition are not required.
-- Personal experiences qualify when they meaningfully discuss collective rights,
-  exploitation, policy, or broader effects; a personal update alone does not.
-- Context may clarify the target but cannot make an unrelated reply political.
-- Non-political means no substantive political content is observable, not a
-  neutral political stance. With no usable target, choose non-political.
-- Political content is independent of topic and geography: a practical visa
-  question can be relevant and non-political; general immigration policy can
-  be political but irrelevant to immigrant labor.
+- Factual policy announcements are political even without an expressed opinion.
+- Explaining a policy's rationale or wider effects is political.
+- Explaining how to complete an individual application is non-political.
+- Personal experiences are political when the text explicitly connects them to
+  institutional restrictions, unequal treatment, exploitation, or workers' rights.
+- Personal frustration or a long wait alone is not political.
+- Do not infer political content merely because government rules affect the author.
+- One substantive political statement is enough within otherwise practical text.
+  A practical request remains political if it also explicitly and substantively
+  evaluates a policy or institution. Do not judge only its main practical purpose.
+- Identify the target of an evaluation. Criticism of the skilled-worker immigration
+  system is institutional evaluation; frustration about one's wait alone is not.
+  Negative emotion or profanity alone does not make content political.
+- Judge political content independently of topic relevance and US geography.
+- With no usable target evidence of political content, choose non-political.
+
+Examples:
+"The government will issue 30,000 additional H-2B visas." -> political
+"A new visa fee prevents a doctor from starting work." -> political
+"H1B workers receive lower wages than comparable US workers." -> political
+"Why does this policy give some nationalities longer waits?" -> political
+"My employer exploits visa restrictions to stop workers leaving." -> political
+
+"When will my application be approved?" -> non-political
+"My application has taken six months; this is frustrating." -> non-political
+"Can I work two jobs on OPT?" -> non-political
+"What documents do I need to change employers?" -> non-political
+"The skilled-worker immigration system is broken and forces workers to relocate
+abroad; what options remain?" -> political
 
 EVIDENCE RULES
 - Read the entire target, including quotations and non-English text.
@@ -64,6 +91,9 @@ EVIDENCE RULES
   political_label must still be political or non-political.
 
 Before returning, check that labels follow the evidence:
+For a relevant label, identify actual immigrant-employment evidence rather than
+assuming immigration always concerns labor. For a political label, identify the
+policy, institutional evaluation, rights, group treatment, or collective effect.
 Do not identify a US program or explicit US employment discussion in the
 reason and then choose unclear merely because context is absent.
 Do not overlook another substantive country when choosing US versus mixed.

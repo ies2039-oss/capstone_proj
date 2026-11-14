@@ -111,10 +111,14 @@ def main():
                     raise ValueError('Invalid political label')
                 if not isinstance(result['reason'], str) or not result['reason'].strip():
                     raise ValueError('Missing reason')
-                decision = ('exclude' if topic == 'irrelevant' or geography == 'other' else
-                            'keep' if topic == 'relevant' and geography in {'US', 'mixed'} else
-                            'uncertain')
-                result.update(filter_decision=decision, input_tokens=length,
+                relevance_decision = (
+                    'exclude' if topic == 'irrelevant' or geography == 'other' else
+                    'keep' if topic == 'relevant' and geography in {'US', 'mixed'} else
+                    'uncertain')
+                decision = ('exclude' if result['political_label'] == 'non-political'
+                            else relevance_decision)
+                result.update(filter_decision=decision,
+                    relevance_decision=relevance_decision, input_tokens=length,
                     output_tokens=len(tokens), seconds=round(time.monotonic()-tick, 3))
                 output.write(json.dumps(result, ensure_ascii=False) + '\n')
                 succeeded += 1

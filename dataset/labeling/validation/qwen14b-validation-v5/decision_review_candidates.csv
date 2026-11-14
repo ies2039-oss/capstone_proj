@@ -1,0 +1,209 @@
+﻿record_id,review_status,qwen_decision,suggested_decision,issue,review_reason,original_text,post_context_title,post_context_body,qwen_reason
+t3_1i1vfw9,likely error,uncertain,exclude,Topic,"Gun-rights reciprocity headline, not immigrant labor; topic should be irrelevant, not uncertain.","Action Needed to Expand 2A Rights Nationwide - GOA Alert on Reciprocity Bill H.R. 38
+
+",,,"The text mentions a US bill (H.R. 38) related to 2A rights, but does not clearly discuss immigrant labor, employment-based immigration, work visas, or immigration enforcement affecting employment."
+t3_69f70v,likely error,exclude,keep,Political,Corporate US hiring changes explicitly tied to H1B constraints: group-level labor-market effects.,"[Business] - H-1B Woes: After Infosys Another IT Company To Ramp Up US Hiring | NDTV
+
+",,,"Mentions H-1B visas in a US context, which relates to employment-based immigration, but does not discuss policy, enforcement, or political matters."
+t3_m0zxh5,likely error,exclude,keep,Political,"Group-level H4 work-authorization delays; institutional practice, not an individual status query.","Inordinate delay in processing of H-4 work authorisation: Spouses of H-1B
+
+",,,"Discussion of H-4 work authorization processing delays, which relates to employment-based immigration in the US, but does not discuss policy, institutional practices, or broader political matters."
+t3_63dn1z,likely error,exclude,keep,Political,Reports visa access restrictions for a category of foreign workers.,"Entry-level Indian computer programmers may not get H-1B work visas
+
+",,,Discussion of H-1B work visas in the context of employment for Indian computer programmers in the US.
+t3_di942b,likely error,exclude,keep,Political,"Reports compensation of H1B workers as a group, unlike merely using H1B data to benchmark unrelated salaries.","What IBM Pays H-1B Software Engineers and Developers
+
+",,,"The text mentions H-1B software engineers, which relates to employment-based immigration in the US, but does not discuss policy, institutional practices, or political matters."
+t3_11wp6b7,likely error,exclude,keep,Political,"Explicit negative evaluation of the skilled-worker immigration system, not only personal logistics.","Any foreign nationals relocated to an international market for the inability to obtain a H1B visa and managed to move back to the US?
+
+Asking for friend who’s having daily panic attacks because the immigration system for skilled workers here is completely fucked",,,Discussion of H1B visa issues affecting skilled workers in the US context without substantive political analysis or evaluation of policy.
+t3_1mwfa9j,likely error,exclude,keep,Political,Reports collective layoffs of 1200 H1B workers.,"1200 H1B's terminated from Walmart
+
+[removed]",,,Mention of H1B visas and employment at Walmart establishes relevant topic and US context; no political content is discussed.
+t3_1ompruh,likely error,exclude,keep,Political,Explicit group-level claim about barriers to employment for international students and visa workers.,"I don’t think people realize how hard it is already for those on a F1 visa, OPT and/or H1B visa to find a job in the US.
+
+",,,"Discussion of employment challenges for individuals on F1, OPT, and H1B visas in the US context without political content."
+t1_hn1fory,likely error,exclude,keep,Political,"Substantive analysis of Thai migrant-worker recruitment, employer motives, skills, and group employment patterns.","I would challenge your estimates.  LOL. 
+
+Worldwide, it’s estimated that there are between 1 and 1.1 million Thai citizens living in other countries.  
+
+Given that only around 30% if Thai people hold any type or university degree, that range drops to 300,000 - 330,000 people who may be recruited to work overseas for “good” jobs.  
+
+Obviously, there are a lot of maids, nannies, manual laborers, prostitutes, Thai restaurant workers, etc who are not being hired for their diverse backgrounds, but because they’re either willing to work cheap or because they’re Thai.  
+
+In fact, although I can’t find any statistics on this, I would suspect that of the Thai citizens living outside of the US, university degree holders are underrepresented, meaning they’re less than 30% of Thais living abroad.  
+
+Because also included in that 1 - 1.1 million are spouses of foreign citizens and students studying at foreign universities who do not yet hold a degree and when they do eventually obtain a degree it will be from a non-Thai university.  
+
+And also included in that 1 - 1.1 million are Thais who graduated from a foreign university. 
+
+In fact, personally, I know far more Thais living in the US that graduated from US universities than I know Thais that graduated from any Thai university.   
+
+And, of the Thais that I do know with Thai university degrees, many, maybe most, work for Thai companies operating in the US.  
+
+For instance, I know people at Singha US, Thai Air, and CP US who graduated from Thai universities.  
+
+You’ve said that you’re from the US, so I’m curious why you think the US is handing out H1B visas to Thais simply to increase the organization’s diversity.   
+
+That’s not a thing.  US companies sponsor foreign nationals because they have a need for a particular skill set.  
+
+That’s why there are so many Indian and Chinese as H1B recipients.  There’s a shortage of tech workers so they import them from countries that have a large supply.  
+
+EDIT:   Hit the wrong button.",,,Discussion of H1B visas and Thai workers in the US context without substantive political content.
+t1_dh9yy04,likely error,exclude,keep,Political,Describes interstate labor-mobility policy and compares groups access to labor markets; no opinion required.,"The US already has a [Compact of Free Association](https://en.wikipedia.org/wiki/Compact_of_Free_Association) with three Pacific Island nations: the Federated States of Micronesia, the Marshall Islands, and Palau. The Compact lets most citizens of those nations live and work in the US.
+
+Edit to add some text from the Executive Summary of the actual policy paper:
+
+> The ability to access external
+labour
+markets varies significantly across
+the Pacific.
+Some
+Pacific islands
+have free labour
+market access to the United States or New Zealand.
+Others
+have
+historically
+had
+high levels of labour mobility. Five countries are the particular focus of this report.
+The
+three
+Melanesian countries
+of PNG, Solomon Islands and Vanuatu
+have amongst the lowest rates
+of outward migration in the
+world
+due to severely restricted external
+labour
+market access.
+The atoll
+countries of
+Kiribati and Tuvalu
+have low to moderate levels of labour mobility, and both face high
+levels of climate risk.
+
+> Pacific migrants go
+mainly
+to one of
+three
+countries: Australia,
+New Zealand
+and the United
+States
+.
+*The report
+mainly
+focuses on reforms for Australia and New Zealand because of the strategic
+importance of the Pacific to them.* The paper also considers Korea, because of one particular Korean
+employment scheme which could be of significant benefit to the Pacific if it was extended to the
+countries of the region.",,,"Discussion of US labor market access for Pacific Islanders and mentions of labor mobility in the Pacific, including the US and other countries, without substantive political content."
+t1_nfloq4d,likely error,exclude,keep,Political,"Explains and evaluates the new H1B fee as a public policy, clarified by supplied proclamation context.","It's not ""$100k every time that person wants to visit home"" just $100k when the initial H1B application is made. Still a lot of money, but not quite THAT bad.",Regarding the new H-1B Proclamation,"Microsoft just sent this to their employees after trump declaration. 
+
+Did Amazon send out an alert too?",Discussion of H1B application costs in the US context without substantive political evaluation of policy or institutional practices.
+t1_fy62vwv,likely error,exclude,keep,Topic and political,Explicit migrant-worker dormitory conditions in Singapore compared with US housing and public-health policy; relevant/mixed/political.,"And this is the real reason why COVID-19 is uncontrollable in the United States unless martial law were declared and the country cut into 5 million person pieces isolated from each other.
+
+Well before the pandemic, unrelated adults were forced to cram together to save housing expenses.
+
+Singapore has the best contact tracing in the world and even they couldn't stop a massive COVID-19 outbreak among their migrant workers crammed together into dormitories.
+
+Eventually COVID-19 will find and infect concentrations of people crammed indoors.  It's just a scientific fact.",,,"The text discusses general housing and pandemic control measures without specific focus on immigrant labor, employment-based immigration, or work visas."
+t1_i4360zj,likely error,exclude,keep,Political,"Evaluates US immigration openness and compares national access and group competition, beyond application instructions.","I'm British in the USA and I can tell you that we are spoilt for immigration. We can easily go to Europe, Canada, and Aus/NZ. But the USA is completely different. The doors to the USA are closed and it's very, very difficult to enter. That said, it's definitely not impossible, just it's on a scale of difficulty you're not even conscious of. You can't just apply for a work visa and get one. It's best to consider it as the USA doesn't want you and you have to be so amazing you need to make them drag their feet into giving you a chance.
+
+Essentially the main routes are: education, marriage, STEM. 
+
+For education, you can get a student visa pretty easily and it often comes with a year (or more, depending on situation) of work authorization. Once you have a year of work under your belt, if you're good it won't be too hard to get sponsorship to stay. This is the easiest route but expensive.
+
+Marriage is self-explanatory.
+
+STEM education means that if you have a PhD in bio, chem, or physics, then it's really easy to get a temp work visa and relatively easy to get long term residence after that. If you are good at computing, have a big following online from projects you publish, then get Masters then it's possible to get a company to temp sponsor you and then you could again look into something more permanent if you are excellent.
+
+You say you're into software development. In this case it's all in your hands. If you study really hard and publish some online projects then there's are schemes to get talented developers into the USA fairly easily as interns. But if you're just average then you won't be worth the effort to sponsor you. And there's no pathway for you to sponsor yourself or get through as someone who is just trained and 'capable'. You have to be world class cause you're competing with 50,000 extremely intelligent and hard working Indians at one of the best technology schools in the world, in addition to tens of thousands of natural born Americans from excellent colleges who require no sponsorship at all.",,,"Discussion of work visa options, sponsorship, and employment pathways for immigrants in the US context without evaluating policies or institutional practices."
+t1_nl8nj37,likely error,keep,exclude,Topic,"General ICE profiling, civil rights, and politics without a substantive immigrant-employment link.","What a shocker, the foreigner who knows nothing about our country is regurgitating inaccurate information. Man it's almost like when you're ignorant you shouldn't speak on something
+
+>But sure, let’s all clutch our pearls over illegal immigrants
+
+All those legal American citizens getting picked up by the American Gestapo? Those ""illegal immigrants?"" ICE is nothing more than a government funded gang organization full of child diddlers and Klan members and anyone who actually believes they're going after actual immigrants and not anyone with brown skin is willingly siding with fascism.
+
+They revoke Visas, denaturalize and deport legal citizens on the regular.
+
+ICE has been shown on camera assaulting teenagers and chasing down people off of a glance and no evidence. ""Let's clutch our pearls over illegal immigrants"" my fucking ass.
+
+Yeah let's go to bat for the thugs who hide their identity while they assault american citizens, pick fights with cops and commit human rights violations under government payroll. ""But muh illegal immigrants"" a fucking felony doesn't require ziptying a person and carrying them around on a rolling dolly like an object.
+
+The entire government being controlled by one party? The president working to enforce state sponsored media? Enacting bills that will allow states to lessen the amount of voting power that blue cities have? Stopping teachers from actually teaching about slavery and segregation (which is a significant facet of fascism.) Defunding PBS of all things? Are you serious?
+
+Don't get me started on Project 2025.
+
+>At least the U.S. you're free if you're a law abiding citizen
+
+Sure, all those cops who'll get away with filling you with holes because they ""felt threatened"" by your hoodie? That's nothing. All the POC who get arrested on false charges because Jim Bob the inbred pigfucker took a week of gun ""safety"" training so he could brutalize black and mexican people? Psh, that's just another day in the life. Republicans deciding their gun control is more important than the hundreds of dead children in their school? Oh I'm sure you agree with that one, bet you loooooooooooove your firearms and your dog more than you'll ever show any respect for your neighbor.
+
+The government being shut down for a month because republicans refuse to compromise? Democrat's fault somehow. Fuck the United States Postal service, who are currently working for the past month without pay, and can't even NOT work despite the lack of pay because they'll get fired. The president has repeatedly threatened to intervene if Mamdani becomes mayor of New York. The president is also tearing down the white house (while the government is shut down, he waited until now to do this because no one would be able to stop him) to build a gold plated ballroom.
+
+Can barely afford eggs, and I gotta watch my damn back so some masked thug in tactical gear doesn't ram into my car and arrest me on the charges of having my hands in my pocket, and the damn president is threatening to circumvent the constitution and democracy.
+
+It's no surprise you're saying such bullshit with all your bitching about ""muh liberals"" i know a MAGA fan when i see one. Oh but sure, oh ignorant foriegner, PLEASE tell me more about my country. Stay in your damn lane next time.",,,"The comment discusses ICE's actions, visa revocations, and government policies affecting immigrants and citizens, which are directly related to immigrant labor and employment in the US context and involve political content about immigration enforcement and policies."
+t1_dg7vxuq,likely error,keep,exclude,Topic,"General unlawful presence and entry law, without employment connection.","> Illegally entering is a ~~misdemeanor~~ crime
+
+It's really that easy. I guess overstaying your visa is fine as a civil matter, despite it being literally called ""unlawful presence.""
+
+Bottom line is it isn't allowed because, as your source states that misdemeandor crime entails:
+
+>Enter or attempt to enter the United States at any time or place other than designated by immigration officers; 
+
+>Elude examination or inspection by immigration officers; 
+
+>or Attempt to enter or obtain entry to the United States by willfully concealing, falsifying, or misrepresenting material facts
+
+I'm sure the punishment for those things is perfectly justifiable...
+
+>The punishment under this federal law is no more than six months of incarceration and up to $250 in civil penalties for each illegal entry
+
+Just peachy.
+
+>But mere unlawful presence in the country is not a crime. **It is a violation of federal immigration law to remain in the country without legal authorization**, but this violation is punishable by civil penalties, not criminal. Chief among these civil penalties is **deportation or removal**, where an unlawful resident may be detained and removed from the country.
+
+If you were trying to convince me that my previous statement was wrong, you did a poor job.",,,"The comment discusses unlawful presence in the US, deportation, and immigration law violations, which are directly related to immigrant labor and immigration enforcement affecting employment."
+t1_myak5zy,likely error,keep,exclude,Topic,Due process and ICE enforcement without employment connection; ICE doing its job is not immigrant employment.,"I agree with your general sentiment about the current policies but youre acting like a child.
+
+It is a FACT that ICE(""Immigration"" and Customs Enforcement) exists to handle undocumented people within the US.
+
+And while the current approach has been beyond extreme, he issue is NOT because illegal immigrants are being deported in general. That is the LAW and the proper response for the civil offense of being undocumented within the US. 
+
+The actual issue is the lack of DUE PROCESS, and that they sre indiscriminately taking people who are likely legally here in some form, or not giving people the chance to prove their case, or snatching people at court appearances who are actively following the laws.
+
+But being upset that ICE is doing its job in general and lashing out making comparisons of ignorance to hitler about some random person asking a pretty innocuous question, is beyond extreme. 
+
+You are unhinged and it makes it hard for people like me to associate with emotional extremists like yourself whos heart may be in the right place, but you fly off the handle and go into attack mode at the slightest question, as if questioning things isnt a normal human reaction. Your reaction is just as extreme as ICE swooping in and arresting people without proof. You have ZERO proof of the intent of the redditor youre attacking, but it doesnt stop you. Two wrongs apparently equals a right now?",,,"The comment discusses ICE's role in enforcing immigration laws, due process issues, and the impact on individuals, which relates to immigration enforcement affecting employment and institutional practices."
+t3_1n3qs64,boundary case,exclude,keep,Political,"Personal request, but explicitly connects nationality-based travel ban and long administrative processing to blocked employment.","H1B on AP for 18 months and now travel ban, any chance to get the visa approved?
+
+Hi all, I am asking for a friend who is not on Reddit or social media:
+
+""I got a permanent STEM job in a very prestigious institution, I was already in the US before, got a GC approved through EB2-NIW, but priority date was not current at that time. I got H1B for my new job, went overseas to get the stamp and visit family, but I was sent to AP, its been 20 months since then, just radio silent, my job has tried everything, but nothing happened. On top of that, I am from one of those Muslim countries that is under travel ban, and I ran out of resources so far, has anyone been in this situation?, has anyone been denied H1B after a long AP process?""
+
+Thank you all for your help!. ",,,"Discussion of H1B visa approval process, employment context in the US, and personal application status without political evaluation of policies."
+t3_m831yk,boundary case,exclude,keep,Political,Explicit criticism of lottery system tied to forced relocation; distinguish from frustration alone.,"[Rant] Last chance at H1b
+
+I'm on STEM OPT and this is my last shot at the H1B. I didn't get it the last two times.
+
+I've been extremely stressed for the last couple of days because if I dont get the H1b I'll have to move somewhere else. I'm dreading that because I've had to move homes 3 times in the past 5 years, and every time I've had to reset my life. Its exhausting and I don't want to do it again.
+
+The worst part is the social circle. It takes me forever to make good friends, and i never get to hold on to them for long because I have to move. The same thing is going to happen now and its stressing me out so much. I also hate having to get used to a totally new place. I'm so used to where i am now; i have my favorite spots, I know the area well, I'm actually comfortable. I dont want to give that up.
+
+Normally, going somewhere new would excite me. But as i said, I've had to do it multiple times in the last few years and now I'm just exhausted. I dont want to move. I hate the H1B lottery system and how theres so much uncertainty with it. And i'm really jealous of all my friends and colleagues who got it in their first two attempts.",,,"Discussion of H1B visa application and STEM OPT in the US context, focusing on personal experience and frustration without substantive political content."
+t3_dgox8a,boundary case,exclude,keep,Political,"Employer retaining visa document may concern power and rights, but title does not establish coercion.","My employer has physical possession of my h1b visa, what can i do?
+
+[removed]",,,"The text mentions an H1B visa, which is a US employment-based visa program, indicating relevance to immigrant labor in the US context. The content is about an individual's visa possession and possible actions, which is non-political as it does not discuss policy, institutional practices, or broader political matters."
+t1_jqv9q8n,boundary case,keep,uncertain,Geography,America is presented as an alternative destination; missing post context does not establish where the main immigration debate occurs.,"Ah. So. They're just temporary slaves. That makes it fine then? 
+
+The inflationary pressures rampant immigration drives into the economy and society are fine?
+
+Do note: I have no problem with skilled migrant immigration. It's just the vast majority of immigrants at this time, are not that. And you can't pretend were just miraculously finding hundreds of thousands of PhDs who want to work here, when they could go to America and do significantly better for themselves.
+
+And as others have mentioned in this thread, the stat's prove the lie of skilled migration to be just that. A lie.",,,"The comment discusses immigration's impact on the economy and society, referencing skilled migrant immigration and its effects, which relates to employment-based immigration and its broader consequences in the US context."
+t1_njx6rqq,boundary case,keep,exclude,Topic,"Family visa interview advice and general stricter interviews; interviewee work mentioned incidentally, not clear immigrant-labor subject.","Hello! Criminal background check is required for all, regardless if you have a clean record. You can look up how to get an official police criminal record check in your area. As for my husband’s (previously fiance) interview, the interviewer was nice and asked basic questions about his work, our relationship, etc. It’s different for everyone, every interviewer is different. As for recently (like September and onward), I did read that USCIS officials are cracking down more strictly, so I’m not sure what that entails for visa, greencard, and citizenship interviews. Hope this helps you guys!!",,,"Discussion of USCIS officials cracking down more strictly on visa, green card, and citizenship interviews relates to immigration enforcement affecting employment and institutional practices."
+t1_mf9a70e,boundary case,exclude,keep,Political,"Generalized employer barriers for international graduates; group-level analysis, though framed as career advice.","I can't speak to Canada, but in the USA an international student has extra challenges related to visas and long-term sponsorships. Our students with degrees in a STEM field can work on their student visas for three years before needing to have arranged some other kind of visa. Many small and mid-sized businesses (which is a great many businesses) aren't prepared to support sponsorship so they don't accept applications from international candidates. The very large organizations tend to provide more of a chance, but expect strong competition.
+
+Again, I don't know Canada. It could be very different there.",,,Discussion of STEM student work visas and employer sponsorship challenges in the US context without political content.
+t1_hsyuvl4,boundary case,exclude,keep,Political,Group evaluation of Russian coworkers on work visas; clarify whether this is substantively immigrant-worker group treatment or incidental workplace context.,I’ve had Russian coworkers who have came over to America on a work/travel visa. They are all fairly racist even though some may not realize it just casually dropping hard Rs. That’s what you get when 99% of your population is white (not including Siberia).,,,"Discussion of foreign workers in the US context, but focuses on personal observations of behavior rather than immigration policy, enforcement, or employment-related institutional practices."
