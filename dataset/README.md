@@ -191,3 +191,20 @@ PYTHON
 
 Raw CSVs and API keys stay local and are excluded from Git. You can also read
 `.csv.gz` files directly in tools that support gzip compression.
+
+
+## Final analysis exports
+
+`labeling/FINAL/` contains CSV and Parquet versions of two datasets:
+
+- `kept`: 600,442 records for analysis.
+- `all_candidates`: 600,711 records initially marked keep or uncertain, with
+  final decisions for that cohort, including 269 exclusions.
+
+`created_at_utc` is the record's own timestamp. `record_type` distinguishes
+posts from comments. Use `post_join_id` to group threads and `subreddit` to
+group communities. `context_status` describes whether a comment's parent
+post was found and had usable text. Posts use `not_applicable`.
+`decision_source` identifies who assigned the final decision, and
+`review_reason` records the rationale for review overrides. The export also
+preserves Qwen's original labels and reason.

@@ -8,7 +8,18 @@
 Run commands from the project root. Guides and the current prompt stay in
 `labeling/`; samples and results stay in `dataset/labeling/`.
 
-## Current runner (version 2)
+## Completed corpus run
+
+All 64 shards produced final decisions for 1,358,038 records. The run spanned
+3 days, 11 hours, and 14 minutes from first start to last finish, including
+gaps between jobs, and used 502.9 GPU-hours including retries.
+
+Reviewed decisions resolved 135 remaining failures (9 keep and 126 exclude).
+The 325 uncertain decisions were then reviewed for the analysis export
+(56 keep and 269 exclude, including seven manual exclusions). The final
+kept dataset has 600,442 records.
+
+## Historical rollout (version 2)
 
 `run_corpus.py` now uses `corpus_prompt.md`, which preserves v6 criteria but
 requests only labels and a reason. The input ID is attached by code using the

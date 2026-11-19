@@ -31,8 +31,7 @@ The October 17 original exports and their documentation are in **`dataset/raw/`*
 
 These are **keyword-selected candidates**, not relevance-validated records or
 complete threads. Matching data ends August 31, 2026, despite the requested
-October 17 endpoint. Preserve raw exports; apply planned exclusions and labels
-to derived records.
+October 17 endpoint. Exclusions and labels are applied to derived records.
 
 ## Prepared candidate dataset
 
@@ -49,6 +48,14 @@ Date exclusions are applied first; subreddit counts cover only the retained date
 window, so exclusions do not overlap. These **1,358,038 records are candidates,
 not relevance-labeled data**. Comments without matching post context are retained.
 Raw exports remain unchanged.
+
+## Final analysis dataset
+
+Corpus labeling covered **1,358,038 prepared records**. The analysis subset
+contains **600,442 kept records** in `dataset/labeling/FINAL/kept.parquet`.
+The `all_candidates` export contains **600,711 records initially marked keep or
+uncertain**, including 269 excluded during review. Both exports are available
+locally in CSV and Parquet.
 
 ## Folder roles
 

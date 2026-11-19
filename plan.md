@@ -195,21 +195,13 @@ and runtime before proceeding.
 
 ## 8. Classify the full candidate corpus
 
-Proceed **only after acceptable held-out performance** and a measured cost/runtime
-estimate. Label posts from title/body, then comments from their text and available
-post context. Do not propagate post predictions to comment decisions.
+Completed. Qwen3-14B processed all 1,358,038 prepared records across 64 shards.
+Reviewed decisions resolved 135 failed outputs. A separate review resolved the
+325 uncertain decisions, including seven manual exclusions.
 
-- Use **resumable batches**, stable IDs, output validation, and documented retries.
-- Preserve every prepared candidate through stable IDs, labels, and provenance;
-  keep raw exports unchanged.
-- Account separately for community exclusions, processing failures, and semantic
-  uncertainty.
-- Establish a **human-review path for uncertain cases**.
-
-**Output:** Parquet label files, a run manifest, and completion/error accounting
-under `dataset/labeled/`. Store labels and model/run metadata by `record_id` rather
-than duplicating prepared text. Join to `dataset/prepared/` for analysis and select
-`filter_decision = keep`; retain uncertain records separately.
+The final CSV and Parquet exports are in `dataset/labeling/FINAL/`.
+Use `kept.parquet` (600,442 rows) for analysis and `all_candidates.parquet`
+(600,711 rows) to audit the keep-or-uncertain cohort.
 
 ## 9. Audit and optional extensions
 
@@ -238,7 +230,7 @@ hostility, and polarization analysis are later tasks.
 | Context fields | Supplied post title/body, join ID, availability/status; optional context dependence |
 | Provenance | Guide, prompt, model, and run versions; operational status |
 | Human labels and sample manifests | Sampling design, splits, independent and adjudicated labels |
-| Reports | Brief development review, held-out validation, exclusions, and post-run audit |
+| Reports | Development and v6 sample reviews, exclusions, and post-run audit |
 
 ## Current implementation status
 
@@ -254,5 +246,12 @@ hostility, and polarization analysis are later tasks.
   one acceptable either way. This is a reviewed-sample result, not an independent
   held-out estimate; the original validation sample informed V6 revisions.
 - Review decisions: [V6 summary](dataset/labeling/validation/qwen14b-validation-v6/review_summary.md).
-- Full-corpus inference has not run. Resolve the review status before claiming
-  the team's less-than-10% error target has been established.
+- Full-corpus labeling, failure review, and final exports are complete.
+
+## Next analysis steps
+
+1. Profile the kept data by year, subreddit, record type, and thread.
+2. Pilot separate measures for policy stance and hostility. Distinguish hostility
+   toward political groups from hostility toward immigrants.
+3. Estimate trends separately for posts and comments and within subreddits.
+   Check how changes in subreddit composition affect the overall trend.

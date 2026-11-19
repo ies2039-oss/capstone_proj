@@ -47,9 +47,9 @@ Annotator names: `ivy`, `leo`, `howard`, and `minnie`.
 ## Sampling files
 
 - `sample.parquet`: selected prepared records, saved within each split.
-- `sample_membership.csv`: split membership, post groups, and validation inclusion probabilities.
-- `assignments.csv`: annotator assignments and shared-record flags.
-- `sampling_manifest.json`: sampling settings and source provenance.
+- [sample_membership.csv](../dataset/labeling/development/sample_membership.csv): split membership, post groups, and validation inclusion probabilities.
+- [assignments.csv](../dataset/labeling/development/assignments.csv): annotator assignments and shared-record flags.
+- [sampling_manifest.json](../dataset/labeling/development/sampling_manifest.json): sampling settings and source provenance.
 - Validation has equal numbers of posts and comments; weight combined estimates by prepared corpus counts.
 - The enriched development sample cannot estimate corpus relevance rates.
 
