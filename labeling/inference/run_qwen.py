@@ -26,7 +26,7 @@ def main():
     if not torch.cuda.is_available():
         raise RuntimeError('No CUDA GPU allocated; run through Slurm')
     here = Path(__file__).resolve().parent
-    guide, prompt = here / 'inclusion_rule.md', here / 'llm_prompt.md'
+    guide, prompt = here.parent / 'inclusion_rule.md', here.parent / 'llm_prompt.md'
     records = [json.loads(line) for line in args.input.read_text().splitlines() if line.strip()]
     ids = [r['record_id'] for r in records]
     if len(ids) != len(set(ids)):

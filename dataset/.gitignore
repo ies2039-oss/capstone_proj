@@ -18,3 +18,9 @@ data/
 !/labeling/**/*.csv
 
 /prepared/
+
+# Generated full-corpus input shards and predictions stay local/on Torch.
+/labeling/corpus/
+
+# Final analysis exports are shared outside Git.
+/labeling/FINAL/

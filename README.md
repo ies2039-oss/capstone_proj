@@ -15,6 +15,7 @@ Explore Reddit discussion of immigrant labor in a US context.
 | Inspect numerical summaries | [EDA summary](dataset/initial_eda/summary.json) |
 | Regenerate numerical summaries | [EDA script](dataset/initial_eda.py) |
 | Review V3 development corrections | [Human review](dataset/labeling/development/qwen14b-development-v3/human_review.md) |
+| Run corpus labeling | [Inference instructions](labeling/inference/README.md) |
 | Compare human and model labels | [Evaluation notebook](labeling/evaluate_labels.ipynb) |
 | Configure the archive MCP connection | [Setup instructions](dataset/README.md) |
 
@@ -56,7 +57,7 @@ Raw exports remain unchanged.
 - **`dataset/initial_eda/`:** Written report and generated numerical summary.
 - **`dataset/prepared/`:** Prepared candidate Parquet parts, preparation manifest, and inspection report.
 - **`preparation/`:** Full-corpus preparation notebooks.
-- **`labeling/`:** Guide, prompt, annotation instructions, sampling/evaluation notebooks, and Qwen runner.
+- **`labeling/`:** Guide, prompt, annotation instructions, sampling/evaluation notebooks, and an `inference/` folder for Qwen runners.
 - **`dataset/labeling/`:** Pilot samples, human annotations, assignments, and versioned model results.
 - **Local configuration:** `.codex/`, `.cursor/`, `.mcp.json`, and `.csmap-key`
   support local archive access. Credentials must remain private.
@@ -79,16 +80,23 @@ labeling/
   sample_pilot.ipynb
   evaluate_labels.ipynb
   llm_prompt.md               # Current execution prompt
-  run_qwen.py
-  run_qwen.slurm
+  inference/                 # Python runners, Slurm scripts, run instructions
+    README.md
+    run_qwen.py
+    run_qwen.slurm
+    benchmark_qwen.py
+    benchmark_qwen.slurm
+    prepare_corpus_shards.py
+    run_corpus.py
+    run_corpus.slurm
 dataset/
   raw/                       # Original exports, manifests, extraction notes
   prepared/                  # Local generated Parquet parts and preparation reports
   labeling/
-    sampling_manifest.json
-    sample_membership.csv
-    assignments.csv
     development/
+      sampling_manifest.json
+      sample_membership.csv
+      assignments.csv
       sample.parquet
       llm_inputs.jsonl
       human/                 # Independent annotator files

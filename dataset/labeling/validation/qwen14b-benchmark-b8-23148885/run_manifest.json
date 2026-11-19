@@ -1,0 +1,24 @@
+{
+  "model": "/scratch/mr5970/capstone/models/Qwen3-14B",
+  "batch_size": 8,
+  "records": 400,
+  "seed": 20261107,
+  "seed_scope": "once per run",
+  "enable_thinking": false,
+  "settings": {
+    "do_sample": true,
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "max_new_tokens": 256
+  },
+  "input_sha256": "52f0c13c8372dd0836e980e080391d601edc3f90f48bad083ba702bc8a1c6356",
+  "prompt_sha256": "f466fcf8e58ba83d9ef28828da9a1e95683751681a53b7e49e0aba64df28f0b5",
+  "runner_sha256": "03c3cd54b48a8d240bd265c3f3936b5356a20ebd14289583c7ea60e52f5e760a",
+  "pilot_runner_sha256": "758fdfb0571ed92add6bf318dec219ec6d0c434cd974e7db4568ead1aef8b820",
+  "packages": {
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "accelerate": "1.15.0"
+  }
+}

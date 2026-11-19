@@ -1,0 +1,13 @@
+{
+  "attempted": 400,
+  "succeeded": 400,
+  "failed": 0,
+  "batch_size": 8,
+  "seconds_excluding_model_load": 524.35,
+  "total_seconds": 607.597,
+  "successful_records_per_second": 0.7628,
+  "peak_allocated_gpu_gib": 36.17,
+  "peak_reserved_gpu_gib": 40.51,
+  "gpu": "NVIDIA L40S",
+  "estimated_hours_16_gpus": 30.91
+}

@@ -17,7 +17,7 @@ export HF_HUB_OFFLINE=1
 export TOKENIZERS_PARALLELISM=false
 
 nvidia-smi --query-gpu=name,memory.total --format=csv
-srun python -u labeling/run_qwen.py \
+srun python -u labeling/inference/run_qwen.py \
   --model "$SCRATCH/capstone/models/Qwen3-14B" \
   --input dataset/labeling/validation/llm_inputs.jsonl \
   --output "$SCRATCH/capstone/results/qwen14b-validation-v6" \
