@@ -1,0 +1,44 @@
+<style>
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+.section-nav{position:fixed;left:12px;right:auto;top:50%;transform:translateY(-50%);
+ width:106px;z-index:50;background:none;border:0;padding:0}
+.section-nav-title,.section-nav label,.section-nav select{display:none}
+.section-nav nav{display:block;margin:0}
+.section-nav ol{list-style:none;margin:0;padding:0}
+.section-nav li{margin:3px 0}
+.section-nav a{display:block;position:relative;width:106px;height:30px;
+ padding:5px 14px 5px 0;font-size:12px;line-height:20px;
+ text-align:right;color:#52635b;text-decoration:none}
+.section-nav a::before{content:"";position:absolute;left:auto;right:0;top:7px;
+ width:3px;height:16px;border-radius:3px;background:#c1c9c4}
+.section-nav a[aria-current="location"]::before{width:4px;height:24px;
+ top:3px;background:#8054a5}
+.section-nav a[aria-current="location"]{color:#67418a;font-weight:700}
+.section-nav a:hover::before{background:#8054a5}
+main,.masthead-inner{width:min(1170px,calc(100% - 48px));margin-left:auto;margin-right:auto}
+.masthead nav{display:none}
+#administration{scroll-margin-top:24px}
+@media(max-width:1420px){
+ .section-nav{left:3px;right:auto;width:12px}
+ .section-nav a{width:12px;font-size:0;padding:0}
+ .section-nav a::before{left:auto;right:4px}
+}
+@media(max-width:760px){
+ main,.masthead-inner{width:calc(100% - 28px);margin-left:auto;margin-right:auto}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<aside class="section-nav" aria-label="Dashboard sections">
+ <p class="section-nav-title">On this page</p>
+ <nav aria-label="Section navigation"><ol>
+  <li><a href="#overview">Overview</a></li>
+  <li><a href="#scores">Scores</a></li>
+  <li><a href="#joint">Joint X/Y</a></li>
+  <li><a href="#trends">Trends</a></li>
+  <li><a href="#metrics">Metrics</a></li>
+  <li><a href="#administration">Administrations</a></li>
+  <li><a href="#codebook">Codebook</a></li>
+  <li><a href="#appendix">Appendix</a></li>
+ </ol></nav>
+ <label for="section-jump">Section</label><select id="section-jump"></select>
+</aside>

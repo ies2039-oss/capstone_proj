@@ -1,0 +1,129 @@
+{
+  "records_changed": 10,
+  "scores_changed": false,
+  "corrections": [
+    {
+      "record_id": "t1_d3voyan",
+      "original_target_groups": [
+        "domestic_workers"
+      ],
+      "reviewed_target_groups": [
+        "other_people_groups"
+      ],
+      "reason": "Mocks domestic workers by boasting about undercutting their pay.",
+      "policy_score": "",
+      "expression_score": "1"
+    },
+    {
+      "record_id": "t1_d81phuu",
+      "original_target_groups": [
+        "foreign_workers"
+      ],
+      "reviewed_target_groups": [
+        "political_groups"
+      ],
+      "reason": "Sarcastically mocks the domestic-good/foreign-bad policy camp, not foreign workers.",
+      "policy_score": "",
+      "expression_score": "2"
+    },
+    {
+      "record_id": "t1_dmy9uc8",
+      "original_target_groups": [
+        "domestic_workers"
+      ],
+      "reviewed_target_groups": [
+        "other_people_groups"
+      ],
+      "reason": "Wishes job replacement and coerced training on the addressed people.",
+      "policy_score": "",
+      "expression_score": "2"
+    },
+    {
+      "record_id": "t1_fy2yph4",
+      "original_target_groups": [
+        "international_proletariat"
+      ],
+      "reviewed_target_groups": [
+        "political_groups"
+      ],
+      "reason": "Mocks radical liberals for selective harm reduction; international workers are not the mocked target.",
+      "policy_score": "",
+      "expression_score": "2"
+    },
+    {
+      "record_id": "t1_ipp03qn",
+      "original_target_groups": [
+        "international_capitalist_exploiters",
+        "management_dogs"
+      ],
+      "reviewed_target_groups": [
+        "employers_recruiters"
+      ],
+      "reason": "Calls for death of capitalist exploiters and managers, not workers.",
+      "policy_score": "",
+      "expression_score": "3"
+    },
+    {
+      "record_id": "t1_jovtqwy",
+      "original_target_groups": [
+        "american_workers"
+      ],
+      "reviewed_target_groups": [
+        "employers_recruiters"
+      ],
+      "reason": "Sarcasm criticizes companies disregarding American workers; workers are not the endorsed hostile target.",
+      "policy_score": "0",
+      "expression_score": "2"
+    },
+    {
+      "record_id": "t1_lno9euh",
+      "original_target_groups": [
+        "undocumented_workers"
+      ],
+      "reviewed_target_groups": [
+        "unclear"
+      ],
+      "reason": "Quoted hostile treatment concerns Black Americans; the author\u2019s endorsed hostile target cannot be resolved from available text.",
+      "policy_score": "",
+      "expression_score": "2"
+    },
+    {
+      "record_id": "t1_n4wblix",
+      "original_target_groups": [
+        "domestic_workers"
+      ],
+      "reviewed_target_groups": [
+        "other_people_groups",
+        "government_officials"
+      ],
+      "reason": "Expresses contempt toward domestic strikebreakers and contrasts foreign workers with MTG, a public official.",
+      "policy_score": "",
+      "expression_score": "1"
+    },
+    {
+      "record_id": "t1_ndme9vs",
+      "original_target_groups": [
+        "government"
+      ],
+      "reviewed_target_groups": [
+        "government_officials"
+      ],
+      "reason": "Direct contempt toward the author\u2019s government.",
+      "policy_score": "",
+      "expression_score": "1"
+    },
+    {
+      "record_id": "t1_nfposlc",
+      "original_target_groups": [
+        "h1b_defenders"
+      ],
+      "reviewed_target_groups": [
+        "political_groups"
+      ],
+      "reason": "Accuses the pro-H1B policy camp of benefiting from harm to Americans.",
+      "policy_score": "",
+      "expression_score": "2"
+    }
+  ],
+  "valid_unclear_record_unchanged": "t1_d5pyuhu"
+}

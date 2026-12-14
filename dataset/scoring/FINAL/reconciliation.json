@@ -1,0 +1,51 @@
+{
+  "sources": [
+    {
+      "source": "dataset/scoring/full-v1/interim/labels.csv",
+      "expected": 39994,
+      "actual": 39994
+    },
+    {
+      "source": "burst_predictions.tar: results/full-part-1..8/predictions.jsonl",
+      "expected": 69439,
+      "actual": 69439
+    },
+    {
+      "source": "burst_predictions.tar: results/salvaged_predictions.jsonl",
+      "expected": 18,
+      "actual": 18
+    },
+    {
+      "source": "uv_predictions.tar.gz: uv-clean-part-1..24/predictions.jsonl",
+      "expected": 490753,
+      "actual": 490753
+    },
+    {
+      "source": "uv_predictions.tar.gz: retry-oom-{longest,rest}/predictions.jsonl",
+      "expected": 61,
+      "actual": 61
+    },
+    {
+      "source": "uv_predictions.tar.gz: retry-targets-specific/predictions_complete.jsonl",
+      "expected": 177,
+      "actual": 177
+    }
+  ],
+  "archived_hpc_labels_match_local": true,
+  "combined_rows": 600442,
+  "combined_unique_ids": 600442,
+  "duplicate_rows": 0,
+  "duplicates": [],
+  "kept_parquet_rows": 600442,
+  "kept_parquet_unique_ids": 600442,
+  "kept_parquet_duplicate_rows": 0,
+  "missing_count": 0,
+  "missing_ids": [],
+  "extra_count": 0,
+  "extra_ids": [],
+  "passed": true,
+  "output": "dataset/scoring/FINAL/labels.csv",
+  "output_sha256": "84e6f60525196a12060b229f29abaa34151086a898f617c26e9edb6da4189276",
+  "output_order_matches_kept_parquet": true,
+  "target_tag_review": "dataset/scoring/FINAL/target_tag_review.json"
+}
