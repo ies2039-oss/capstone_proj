@@ -3,6 +3,16 @@
 Explore Reddit discussion of immigrant labor in a US context.
 **Start with the [research plan](plan.md).**
 
+## Live dashboard
+
+[Open the interactive dashboard](https://ies2039-oss.github.io/capstone_proj/).
+It covers **600,442 scored records** from 2015–2025: **27,988 posts** and
+**572,454 comments**. Select posts, comments, or both for the quarterly trends
+and polarization metrics.
+
+The site updates when the generated dashboard is pushed to `main`.
+See [dashboard source and publishing instructions](EDA/README.md).
+
 ## Project navigation
 
 | Task | File |
@@ -17,6 +27,9 @@ Explore Reddit discussion of immigrant labor in a US context.
 | Review V3 development corrections | [Human review](dataset/labeling/development/qwen14b-development-v3/human_review.md) |
 | Run corpus labeling | [Inference instructions](labeling/inference/README.md) |
 | Compare human and model labels | [Evaluation notebook](labeling/evaluate_labels.ipynb) |
+| Define policy and expression scores | [Scoring codebook (draft)](labeling/scoring_codebook.md) |
+| Review real scoring examples | [Codebook examples](labeling/scoring_codebook.md#6-real-examples-one-per-score-per-axis) |
+| Prepare Qwen scoring instructions | [Scoring prompt (draft)](labeling/inference/scoring_prompt.md) |
 | Configure the archive MCP connection | [Setup instructions](dataset/README.md) |
 
 ## Original research exports
@@ -60,6 +73,7 @@ locally in CSV and Parquet.
 ## Folder roles
 
 - **`dataset/`:** MCP setup and EDA.
+- **`EDA/`:** Current dashboard, earlier snapshots, aggregate metrics, and publishing scripts.
 - **`dataset/raw/`:** Original compressed CSV exports, manifests, and extraction notes.
 - **`dataset/initial_eda/`:** Written report and generated numerical summary.
 - **`dataset/prepared/`:** Prepared candidate Parquet parts, preparation manifest, and inspection report.
@@ -69,7 +83,7 @@ locally in CSV and Parquet.
 - **Local configuration:** `.codex/`, `.cursor/`, `.mcp.json`, and `.csmap-key`
   support local archive access. Credentials must remain private.
 
-**The latest EDA covered all 109,833 posts and 1,550,118 comments**, reading both
+**The initial EDA covered all 109,833 posts and 1,550,118 comments**, reading both
 `.csv.gz` exports with Conda Python to handle NUL characters in comments. Rerunning `initial_eda.py` updates **only `summary.json`**;
 the written `review.md` was updated separately from those results. The preparation
 notebook reads compressed raw inputs, keeps 2015–2025 UTC, excludes the two agreed communities,

@@ -5,14 +5,18 @@ data, and research-question image, so it can be opened locally without a server.
 
 ## Live site
 
-Expected URL after the owner enables Pages:
-https://ies2039-oss.github.io/capstone_proj/
+[Open the live dashboard](https://ies2039-oss.github.io/capstone_proj/).
 
-Repository owner: select **Settings → Pages → Source → GitHub Actions**.
-The `Publish dashboard` workflow publishes updates pushed to `main`. It also
-supports **Actions → Publish dashboard → Run workflow** after enabling Pages.
+Pages is enabled with GitHub Actions. The
+[`Publish dashboard` workflow](../.github/workflows/dashboard-pages.yml)
+publishes updates pushed to `main`. It also supports
+**Actions → Publish dashboard → Run workflow**.
 The workflow packages the saved HTML; it does not rerun model scoring or upload
 the large source datasets.
+
+The report covers 600,442 scored records: 27,988 posts and 572,454 comments.
+Record-type selectors update quarterly trends, counts, polarization metrics,
+and administration comparisons. The section rail provides navigation.
 
 ## Updating the report
 

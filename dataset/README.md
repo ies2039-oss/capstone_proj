@@ -1,5 +1,9 @@
 # CSMaP team setup
 
+For the scored analysis, use the
+[live dashboard](https://ies2039-oss.github.io/capstone_proj/) and
+[dashboard documentation](../EDA/README.md). The setup below concerns archive access.
+
 Run one setup command in this repo’s `dataset/` directory, then talk to the archive through your own
 Claude Code, Codex, or Cursor account. The script connects those apps to NYU's
 existing hosted archive MCP server; it does not provide a model or subscription.
@@ -208,3 +212,12 @@ post was found and had usable text. Posts use `not_applicable`.
 `decision_source` identifies who assigned the final decision, and
 `review_reason` records the rationale for review overrides. The export also
 preserves Qwen's original labels and reason.
+
+## Scored analysis
+
+`scoring/FINAL/labels.csv` contains one score row per retained record: 600,442
+unique IDs matching `labeling/FINAL/kept.parquet`, with no missing, extra, or
+duplicate IDs. Join the two local files on `record_id` for analysis.
+The tracked [reconciliation report](scoring/FINAL/reconciliation.json) records
+these checks; the large input files stay local. Published charts embed aggregate
+data and are updated by rebuilding the dashboard and pushing it to `main`.
