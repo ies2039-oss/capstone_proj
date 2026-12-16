@@ -9,7 +9,7 @@ function metricShading(){
   shapes:[{type:"rect",xref:"x",yref:"paper",x0:27.5,x1:31.5,y0:0,y1:1,
    fillcolor:"#e6ddc4",opacity:.3,line:{width:0},layer:"below"}],
   annotations:[{xref:"x",yref:"paper",x:29.5,y:1.07,showarrow:false,
-   text:"2022: low post counts",font:{size:11}}]
+   text:"2022: low post counts",font:{size:chartType.caption}}]
  }:{shapes:[],annotations:[]};
 }
 function metricLine(id,key,title,percent=false){

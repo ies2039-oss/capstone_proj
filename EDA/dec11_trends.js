@@ -23,13 +23,13 @@ function postTrendView(){
   trend("Ease work rules for specific cases (+1)","#df9750",rows,[4]),
   ...(exclude?[]:[trend("No expressed policy direction (0)",gray,rows,[3])])
  ],{height:440,uirevision:"post-time",margin:{l:65,r:35,t:30,b:115},
-  legend:{orientation:"h",y:-.25,font:{size:15},entrywidth:.5,entrywidthmode:"fraction"},
+  legend:{orientation:"h",y:-.25,font:{size:chartType.legend},entrywidth:.5,entrywidthmode:"fraction",itemclick:"toggleothers",itemdoubleclick:false},
   xaxis:{type:"category",tickangle:-45,dtick:2},
   yaxis:{autorange:true,uirevision:unit,ticksuffix:"%",rangemode:"tozero"},
   shapes:isPost?[{type:"rect",xref:"x",yref:"paper",x0:27.5,x1:31.5,
    y0:0,y1:1,fillcolor:"#e6ddc4",opacity:.3,line:{width:0},layer:"below"}]:[],
   annotations:isPost?[{xref:"x",yref:"paper",x:29.5,y:1.08,showarrow:false,
-   text:"2022: low post counts; Q1/Q3 below n=100",font:{size:11}}]:[]});
+   text:"2022: low post counts; Q1/Q3 below n=100",font:{size:chartType.caption}}]:[]});
  plot("post-counts",[
   {name:combined?"Total records":isPost?"Total posts":"Total comments",values:quarters.map(r=>r.n),color:gray},
   {name:"Valid X",
@@ -39,7 +39,7 @@ function postTrendView(){
  ].map(r=>({type:"bar",name:r.name,x:postPeriods,y:r.values,
   marker:{color:r.color},hovertemplate:"%{x}<br>%{y:,} "+noun+"<extra>"+r.name+"</extra>"})),
   {height:420,uirevision:"post-time",barmode:"group",margin:{l:65,r:35,t:10,b:100},
-   legend:{orientation:"h",y:-.3,font:{size:14}},
+   legend:{orientation:"h",y:-.3,font:{size:chartType.axis}},
    xaxis:{type:"category",tickangle:-45,dtick:2},
    yaxis:{title:{text:"Number of "+noun},autorange:true,uirevision:unit,
     ticksuffix:"",rangemode:"tozero"}});

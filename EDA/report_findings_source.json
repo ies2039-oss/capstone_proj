@@ -1,0 +1,20 @@
+{
+  "updated": "2026-12-15",
+  "source": "DS1006_Capstone_Final_Report.pdf",
+  "sha256": "9bc379356dc7642ace51a09a70af5311e2f74cf01b1061f79ba0fba41e164d19",
+  "sections": [
+    "Results (page 3)",
+    "Discussion and Conclusion (page 4)",
+    "Appendix C (page 8)",
+    "Appendix D (page 9)"
+  ],
+  "scope": "Pooled posts and comments, original full-corpus scores",
+  "notes": [
+    "Chart findings use their selected record type and score subset.",
+    "Report second-pass results are qualified with 9,897 valid outputs and 103 unresolved failures.",
+    "Human-audit findings are attributed to the report; no corpus-wide error rate is inferred.",
+    "Administration both-zero percentages divide by complete pairs, not all records.",
+    "Retain exact UTC inauguration boundaries used by the implemented metrics.",
+    "Election plots retain May\u2013November results; the report supplies no election-cycle result."
+  ]
+}

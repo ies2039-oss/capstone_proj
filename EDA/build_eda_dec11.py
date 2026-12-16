@@ -220,28 +220,19 @@ null_rows = [('Policy X null', int(xn.sum())),
              ('Expression Y null', int(yn.sum())),
              ('Both axes null', int((xn & yn).sum())),
              ('Either axis null', int((xn | yn).sum()))]
-null_report = ('<h3 style="font-size:inherit">Null scores and human review</h3>'
-    '<style>.null-summary{width:100%;max-width:620px}'
+null_report = ('<style>.null-summary{width:100%;max-width:620px}'
     '.null-summary th,.null-summary td{padding:6px 8px}</style>'
     '<table class="null-summary"><thead><tr>'
-    '<th>Null scores</th><th>Records</th><th>Share of all records</th>'
+    '<th>Missing scores</th><th>Records</th><th>Share of all records</th>'
     '</tr></thead><tbody>' + ''.join(
         f'<tr><td>{label}</td><td>{n:,}</td><td>{100*n/len(rows):.2f}%</td></tr>'
         for label, n in null_rows) + '</tbody></table>'
-    '<p>The rows overlap: both-null records are included in each axis count, '
-    'and either-axis null counts each record once.</p>')
+    '<p>Categories overlap; “either axis” counts each record once.</p>')
 html = re.sub(r'<div class="callout" style="margin-top:24px">.*?</div>',
     '<div class="callout" style="margin-top:24px">'
-    '<p><strong>Complete scoring, 2015–2025</strong></p>'
-    '<div style="display:flex;flex-wrap:wrap;gap:24px;margin:16px 0">'
-    '<div><strong>600,442</strong><br>Total records</div>'
-    '<div><strong>27,988</strong><br>Posts</div>'
-    '<div><strong>572,454</strong><br>Comments</div></div>'
-    '<details><summary>Data quality and validation</summary>'
-    '<p>IDs match kept.parquet exactly, with zero missing, extra, '
-    'or duplicate IDs. A scored row can still contain a semantic null on '
-    'either axis.'
-    f'</p>{null_report}</details></div>',
+    '<p><strong>600,442 scored records across 2015-2025 (27,988 posts, 572,454 comments)</strong></p>'
+    '<details><summary>Data quality and missing scores</summary>'
+    f'{null_report}</details></div>',
     html, count=1, flags=re.S)
 html = html.replace('Preliminary trends of posts', 'Trends of scored posts')
 html = html.replace('Computed from 27,972 scored posts in the interim Qwen file.\n'
@@ -488,6 +479,33 @@ navigation = (root / 'EDA/dec11_navigation.html').read_text()
 html = html.replace('<body>', '<body>\n' + navigation, 1)
 navigation_js = (root / 'EDA/dec11_navigation.js').read_text()
 html = html.replace('</body>', '<script>\n' + navigation_js + '\n</script></body>')
+html = html.replace('<h2 id="administration" style="margin-top:28px">Administration comparison</h2>', '<div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px"><h2 id="administration" style="margin:0">Administration comparison</h2><label class="inline-score-view">Record type <select id="admin-unit"><option value="posts">Posts</option><option value="comments">Comments</option><option value="combined" selected>Posts + Comments</option></select></label></div>')
+for control in ('trend-unit', 'metrics-unit'):
+    start = html.index('<select id="' + control + '"')
+    end = html.index('</select>', start)
+    options = html[start:end].replace('<option value="combined">', '<option value="combined" selected>')
+    html = html[:start] + options + html[end:]
+html = html.replace('<div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:28px"><h2 id="administration" style="margin:0">Administration comparison</h2><label class="inline-score-view">Record type <select id="admin-unit"><option value="posts">Posts</option><option value="comments">Comments</option><option value="combined" selected>Posts + Comments</option></select></label></div><div class="controls"><label class="inline-score-view">Score view <select id="admin-mode"><option value="nonzero">Both axes nonzero</option><option value="all">Include zero scores</option></select></label></div>', '<h2 id="administration" style="margin-top:28px">Administration comparison</h2><div class="controls" style="display:flex;align-items:center;gap:20px;flex-wrap:wrap"><label class="inline-score-view">Score view <select id="admin-mode"><option value="nonzero">Both axes nonzero</option><option value="all">Include zero scores</option></select></label><label class="inline-score-view" style="font-weight:700">Record type <select id="admin-unit" style="font-weight:700"><option value="posts">Posts</option><option value="comments">Comments</option><option value="combined" selected>Posts + Comments</option></select></label></div>')
+from election_cycle import election_data, add_election_section
+elections = election_data(x, y, posts, dates)
+html = add_election_section(html, elections, root/'EDA')
+(root/'EDA/election_cycles_Dec11.json').write_text(json.dumps(elections, indent=2)+'\n')
+from relevance_codebook import add_relevance_codebook
+html = add_relevance_codebook(html, root)
+from result_interpretations import add_interpretations
+html = add_interpretations(html, root/'EDA')
+html = html.replace('<div class="grid" id="regime-heatmaps"', '<h3 style="margin-top:24px">Policy-score distributions by administration</h3><div class="grid" id="admin-policy-distributions"></div>\n<div class="grid" id="regime-heatmaps"', 1)
+html = html.replace('<div id="wasserstein-plot" class="plot"></div>', '<p class="note" style="font-size:16px;line-height:1.6"><strong>Upper triangle:</strong> Including zero scores · <strong>Lower triangle:</strong> Both scores nonzero. Both halves share one color scale and follow the record-type selector only.</p>\n<div id="wasserstein-plot" class="plot"></div>', 1)
+html = html.replace("</head>", '<style id="section-subtitles">section>h2+p,#admin-mode-note{font-size:18px;line-height:1.6}@media(max-width:760px){section>h2+p,#admin-mode-note{font-size:16px}}</style>' + "\n</head>", 1)
+from refine_dashboard_layout import refine_layout
+html = refine_layout(html)
+from dashboard_typography import apply_typography
+html = apply_typography(html, root/"EDA")
+from distribution_titles import add_distribution_counts
+html = add_distribution_counts(html)
+html = re.sub(r'<title>.*?</title>', '<title>U.S. Immigrant-Labor Discourse on Reddit</title>', html, count=1)
+html = re.sub(r'(<header class="masthead"><div class="masthead-inner">\s*)<h1>.*?</h1>\s*<p>.*?</p>',
+    lambda m: m[1]+'<h1>U.S. Immigrant-Labor Discourse on Reddit</h1>', html, count=1, flags=re.S)
 destination.write_text(html)
 print(json.dumps(dict(output=str(destination), records=len(rows),
     posts=int(posts.sum()), comments=int((~posts).sum()),

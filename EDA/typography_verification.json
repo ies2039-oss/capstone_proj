@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "html_font_tokens": [
+    "1.75rem",
+    "1.375rem",
+    "1.125rem",
+    "1rem",
+    "0.875rem"
+  ],
+  "chart_axis_px": 14,
+  "chart_tick_px": 13,
+  "chart_cell_px": 13,
+  "chart_legend_px": 14,
+  "paragraph_measure": "Full available width",
+  "checks": [
+    "No numeric pixel/rem font sizes in generated CSS or inline HTML",
+    "All application scripts parse",
+    "No duplicate HTML IDs",
+    "Bundled Plotly unchanged",
+    "Python generation sources parse"
+  ],
+  "browser_review": "Unavailable: browser access host is unavailable",
+  "chart_explanation_html_px": 16
+}

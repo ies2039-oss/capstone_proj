@@ -1,0 +1,82 @@
+{
+  "verified_on": "2026-12-14",
+  "sources": {
+    "dataset/scoring/FINAL/labels.csv": "84e6f60525196a12060b229f29abaa34151086a898f617c26e9edb6da4189276",
+    "dataset/labeling/FINAL/kept.parquet": "e98974da418fb749c7c0b014fc2e5b11c57a7d67de107379341997a8054ed458"
+  },
+  "checks": {
+    "scored_records": 600442,
+    "scope_aggregates": 3,
+    "quarter_aggregates": 132,
+    "administration_subsets": 24,
+    "wasserstein_pairs": 36,
+    "election_months": 63,
+    "community_record_types": 3,
+    "interpretation_states": 186
+  },
+  "scopes": {
+    "posts": {
+      "records": 27988,
+      "valid_x": 23335,
+      "valid_y": 27747,
+      "complete_pairs": 23335,
+      "both_axes_nonzero": 506,
+      "restrictive_pct": 12.98050139275766,
+      "open_pct": 3.1840582815513176,
+      "restrictive_nonzero_pct": 80.30222693531283,
+      "minus2_nonzero_pct": 48.939554612937435,
+      "hostile_nonzero_pct": 91.7686318131257,
+      "plus2_nonzero_pct": 62.62513904338154,
+      "strong_hostility_pct": 4.555447435758821,
+      "zero_pair_pct_complete": 80.6085279622884,
+      "zero_pair_pct_corpus": 67.20737458910962,
+      "minus2_plus2_pct_nonzero": 47.03557312252964
+    },
+    "comments": {
+      "records": 572454,
+      "valid_x": 467848,
+      "valid_y": 570256,
+      "complete_pairs": 467784,
+      "both_axes_nonzero": 35215,
+      "restrictive_pct": 15.154494622184982,
+      "open_pct": 5.121535199466494,
+      "restrictive_nonzero_pct": 74.74093673901814,
+      "minus2_nonzero_pct": 52.57165747778328,
+      "hostile_nonzero_pct": 94.54825279690614,
+      "plus2_nonzero_pct": 58.89255013384371,
+      "strong_hostility_pct": 17.086536573047894,
+      "zero_pair_pct_complete": 66.65298513843996,
+      "zero_pair_pct_corpus": 54.46586101241322,
+      "minus2_plus2_pct_nonzero": 61.60726962941928
+    },
+    "combined": {
+      "records": 600442,
+      "valid_x": 491183,
+      "valid_y": 598003,
+      "complete_pairs": 491119,
+      "both_axes_nonzero": 35721,
+      "restrictive_pct": 15.051213091658303,
+      "open_pct": 5.029490027138562,
+      "restrictive_nonzero_pct": 74.95361592975982,
+      "minus2_nonzero_pct": 52.432755771394966,
+      "hostile_nonzero_pct": 94.51576627817032,
+      "plus2_nonzero_pct": 58.93617436184112,
+      "strong_hostility_pct": 16.505101144977534,
+      "zero_pair_pct_complete": 67.31606799981267,
+      "zero_pair_pct_corpus": 55.0597726341595,
+      "minus2_plus2_pct_nonzero": 61.40085663895188
+    }
+  },
+  "corrections": [
+    "Strong hostility among comments rounds to 17.1%, rather than 17.0%, using available Y scores.",
+    "May\u2013October combined-corpus volume declines from 3,064 to 1,914 in 2016, is nearly unchanged (3,099 to 3,069) in 2020, and rises from 3,571 to 5,798 in 2024.",
+    "May\u2013October combined-corpus strong hostility rises in 2016 and 2024 but declines in 2020; no uniform pre-election increase is inferred."
+  ],
+  "implementation_notes": [
+    "Chart findings calculate values from the embedded, raw-data-verified aggregates.",
+    "Trend and selected-quarter zero controls hide marks without changing denominators.",
+    "Marginal nonzero views filter each axis independently; joint and administration nonzero views require both axes nonzero.",
+    "Community context retains its pre-existing hidden state. The appendix and its navigation link are removed.",
+    "Browser rendering could not be inspected because the browser access host was unavailable."
+  ]
+}

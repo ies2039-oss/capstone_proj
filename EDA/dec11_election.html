@@ -1,0 +1,19 @@
+<section id="elections">
+<style>
+.election-comparison-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:stretch}
+.election-comparison-grid>div{min-width:0}
+@media(max-width:760px){.election-comparison-grid{grid-template-columns:1fr}}
+</style>
+<h2>Election-cycle analysis</h2>
+<p>May–November of the 2016, 2020, and 2024 presidential election years. November includes records from before and after Election Day. These are descriptive trends, not causal effects of elections.</p>
+<div class="controls"><label class="inline-score-view">Record type <select id="election-unit"><option value="posts">Posts</option><option value="comments">Comments</option><option value="combined" selected>Posts + Comments</option></select></label></div>
+<p class="note">Policy percentages include all non-null X scores, including zero; hostility percentages include all non-null Y scores, including zero. Counts include all relevant records in the selected record type.</p>
+<div class="panel"><h3>Discussion volume</h3><div id="election-volume" class="plot"></div><p id="election-volume-note" class="note" style=";color:#26332d"></p></div>
+<div class="panel"><h3>Policy direction</h3>
+<div class="election-comparison-grid">
+<div><h4>Restrictive positions (X &lt; 0)</h4><div id="election-restrictive" class="plot"></div></div>
+<div><h4>Open positions (X &gt; 0)</h4><div id="election-open" class="plot"></div></div>
+</div>
+<p id="election-policy-note" class="note" style=";color:#26332d"></p></div>
+<div class="panel"><h3>Strong hostility (Y ≥ 2)</h3><div id="election-hostility" class="plot"></div><p id="election-hostility-note" class="note" style=";color:#26332d"></p></div>
+</section>

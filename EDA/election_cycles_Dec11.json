@@ -1,0 +1,830 @@
+{
+  "posts": {
+    "cycles": [
+      {
+        "year": 2016,
+        "months": [
+          {
+            "month": "May",
+            "n": 85,
+            "nx": 77,
+            "ny": 85,
+            "restrictive": 12,
+            "open": 1,
+            "hostile": 10,
+            "restrictivePct": 15.584415584415584,
+            "openPct": 1.2987012987012987,
+            "hostilePct": 11.764705882352942
+          },
+          {
+            "month": "June",
+            "n": 62,
+            "nx": 48,
+            "ny": 62,
+            "restrictive": 10,
+            "open": 0,
+            "hostile": 7,
+            "restrictivePct": 20.833333333333332,
+            "openPct": 0.0,
+            "hostilePct": 11.290322580645162
+          },
+          {
+            "month": "July",
+            "n": 78,
+            "nx": 62,
+            "ny": 78,
+            "restrictive": 10,
+            "open": 0,
+            "hostile": 5,
+            "restrictivePct": 16.129032258064516,
+            "openPct": 0.0,
+            "hostilePct": 6.410256410256411
+          },
+          {
+            "month": "August",
+            "n": 94,
+            "nx": 63,
+            "ny": 94,
+            "restrictive": 7,
+            "open": 4,
+            "hostile": 8,
+            "restrictivePct": 11.11111111111111,
+            "openPct": 6.349206349206349,
+            "hostilePct": 8.51063829787234
+          },
+          {
+            "month": "September",
+            "n": 104,
+            "nx": 84,
+            "ny": 104,
+            "restrictive": 5,
+            "open": 3,
+            "hostile": 13,
+            "restrictivePct": 5.9523809523809526,
+            "openPct": 3.5714285714285716,
+            "hostilePct": 12.5
+          },
+          {
+            "month": "October",
+            "n": 57,
+            "nx": 40,
+            "ny": 56,
+            "restrictive": 4,
+            "open": 1,
+            "hostile": 2,
+            "restrictivePct": 10.0,
+            "openPct": 2.5,
+            "hostilePct": 3.5714285714285716
+          },
+          {
+            "month": "November",
+            "n": 178,
+            "nx": 144,
+            "ny": 177,
+            "restrictive": 23,
+            "open": 6,
+            "hostile": 8,
+            "restrictivePct": 15.972222222222221,
+            "openPct": 4.166666666666667,
+            "hostilePct": 4.519774011299435
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "months": [
+          {
+            "month": "May",
+            "n": 324,
+            "nx": 297,
+            "ny": 324,
+            "restrictive": 48,
+            "open": 14,
+            "hostile": 5,
+            "restrictivePct": 16.161616161616163,
+            "openPct": 4.713804713804714,
+            "hostilePct": 1.5432098765432098
+          },
+          {
+            "month": "June",
+            "n": 703,
+            "nx": 527,
+            "ny": 699,
+            "restrictive": 179,
+            "open": 12,
+            "hostile": 6,
+            "restrictivePct": 33.96584440227704,
+            "openPct": 2.2770398481973433,
+            "hostilePct": 0.8583690987124464
+          },
+          {
+            "month": "July",
+            "n": 190,
+            "nx": 152,
+            "ny": 189,
+            "restrictive": 11,
+            "open": 12,
+            "hostile": 3,
+            "restrictivePct": 7.2368421052631575,
+            "openPct": 7.894736842105263,
+            "hostilePct": 1.5873015873015872
+          },
+          {
+            "month": "August",
+            "n": 235,
+            "nx": 193,
+            "ny": 234,
+            "restrictive": 30,
+            "open": 12,
+            "hostile": 8,
+            "restrictivePct": 15.544041450777202,
+            "openPct": 6.217616580310881,
+            "hostilePct": 3.4188034188034186
+          },
+          {
+            "month": "September",
+            "n": 123,
+            "nx": 110,
+            "ny": 123,
+            "restrictive": 7,
+            "open": 1,
+            "hostile": 3,
+            "restrictivePct": 6.363636363636363,
+            "openPct": 0.9090909090909091,
+            "hostilePct": 2.4390243902439024
+          },
+          {
+            "month": "October",
+            "n": 392,
+            "nx": 330,
+            "ny": 391,
+            "restrictive": 54,
+            "open": 0,
+            "hostile": 13,
+            "restrictivePct": 16.363636363636363,
+            "openPct": 0.0,
+            "hostilePct": 3.3248081841432224
+          },
+          {
+            "month": "November",
+            "n": 106,
+            "nx": 101,
+            "ny": 106,
+            "restrictive": 3,
+            "open": 12,
+            "hostile": 2,
+            "restrictivePct": 2.9702970297029703,
+            "openPct": 11.881188118811881,
+            "hostilePct": 1.8867924528301887
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "months": [
+          {
+            "month": "May",
+            "n": 48,
+            "nx": 43,
+            "ny": 48,
+            "restrictive": 4,
+            "open": 0,
+            "hostile": 3,
+            "restrictivePct": 9.30232558139535,
+            "openPct": 0.0,
+            "hostilePct": 6.25
+          },
+          {
+            "month": "June",
+            "n": 65,
+            "nx": 60,
+            "ny": 65,
+            "restrictive": 1,
+            "open": 1,
+            "hostile": 0,
+            "restrictivePct": 1.6666666666666667,
+            "openPct": 1.6666666666666667,
+            "hostilePct": 0.0
+          },
+          {
+            "month": "July",
+            "n": 64,
+            "nx": 56,
+            "ny": 63,
+            "restrictive": 3,
+            "open": 2,
+            "hostile": 1,
+            "restrictivePct": 5.357142857142857,
+            "openPct": 3.5714285714285716,
+            "hostilePct": 1.5873015873015872
+          },
+          {
+            "month": "August",
+            "n": 80,
+            "nx": 72,
+            "ny": 80,
+            "restrictive": 5,
+            "open": 2,
+            "hostile": 3,
+            "restrictivePct": 6.944444444444445,
+            "openPct": 2.7777777777777777,
+            "hostilePct": 3.75
+          },
+          {
+            "month": "September",
+            "n": 48,
+            "nx": 26,
+            "ny": 46,
+            "restrictive": 0,
+            "open": 1,
+            "hostile": 1,
+            "restrictivePct": 0.0,
+            "openPct": 3.8461538461538463,
+            "hostilePct": 2.1739130434782608
+          },
+          {
+            "month": "October",
+            "n": 59,
+            "nx": 48,
+            "ny": 59,
+            "restrictive": 1,
+            "open": 0,
+            "hostile": 7,
+            "restrictivePct": 2.0833333333333335,
+            "openPct": 0.0,
+            "hostilePct": 11.864406779661017
+          },
+          {
+            "month": "November",
+            "n": 222,
+            "nx": 183,
+            "ny": 217,
+            "restrictive": 17,
+            "open": 9,
+            "hostile": 12,
+            "restrictivePct": 9.289617486338798,
+            "openPct": 4.918032786885246,
+            "hostilePct": 5.529953917050691
+          }
+        ]
+      }
+    ],
+    "takeaways": {
+      "volume": "From May to November, discussion volume increases in 2016 and 2024, and decreases in 2020. There is no consistent increase across all three cycles.",
+      "policy": "From May to November, the restrictive share increases in 2016, and decreases in 2020 and 2024. The direction of change differs across election cycles.",
+      "hostility": "From May to November, strong hostility increases in 2020, and decreases in 2016 and 2024. Hostility rises in some election years, but not consistently across all three."
+    }
+  },
+  "comments": {
+    "cycles": [
+      {
+        "year": 2016,
+        "months": [
+          {
+            "month": "May",
+            "n": 2979,
+            "nx": 2598,
+            "ny": 2971,
+            "restrictive": 531,
+            "open": 131,
+            "hostile": 483,
+            "restrictivePct": 20.438799076212472,
+            "openPct": 5.0423402617398,
+            "hostilePct": 16.257152473914505
+          },
+          {
+            "month": "June",
+            "n": 2417,
+            "nx": 2049,
+            "ny": 2411,
+            "restrictive": 478,
+            "open": 95,
+            "hostile": 511,
+            "restrictivePct": 23.32845290385554,
+            "openPct": 4.636408003904344,
+            "hostilePct": 21.194525093322273
+          },
+          {
+            "month": "July",
+            "n": 2504,
+            "nx": 2144,
+            "ny": 2492,
+            "restrictive": 499,
+            "open": 124,
+            "hostile": 458,
+            "restrictivePct": 23.274253731343283,
+            "openPct": 5.7835820895522385,
+            "hostilePct": 18.37881219903692
+          },
+          {
+            "month": "August",
+            "n": 2746,
+            "nx": 2330,
+            "ny": 2741,
+            "restrictive": 477,
+            "open": 133,
+            "hostile": 483,
+            "restrictivePct": 20.472103004291846,
+            "openPct": 5.708154506437769,
+            "hostilePct": 17.62130609266691
+          },
+          {
+            "month": "September",
+            "n": 2569,
+            "nx": 2171,
+            "ny": 2556,
+            "restrictive": 450,
+            "open": 103,
+            "hostile": 463,
+            "restrictivePct": 20.727775218793184,
+            "openPct": 4.744357438968217,
+            "hostilePct": 18.114241001564945
+          },
+          {
+            "month": "October",
+            "n": 1857,
+            "nx": 1547,
+            "ny": 1852,
+            "restrictive": 363,
+            "open": 82,
+            "hostile": 354,
+            "restrictivePct": 23.46477052359405,
+            "openPct": 5.300581771170006,
+            "hostilePct": 19.114470842332615
+          },
+          {
+            "month": "November",
+            "n": 5436,
+            "nx": 4816,
+            "ny": 5419,
+            "restrictive": 983,
+            "open": 291,
+            "hostile": 771,
+            "restrictivePct": 20.41112956810631,
+            "openPct": 6.042358803986711,
+            "hostilePct": 14.227717291013102
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "months": [
+          {
+            "month": "May",
+            "n": 2775,
+            "nx": 2261,
+            "ny": 2767,
+            "restrictive": 317,
+            "open": 126,
+            "hostile": 451,
+            "restrictivePct": 14.020344980097303,
+            "openPct": 5.572755417956657,
+            "hostilePct": 16.299241055294544
+          },
+          {
+            "month": "June",
+            "n": 4277,
+            "nx": 3633,
+            "ny": 4249,
+            "restrictive": 517,
+            "open": 185,
+            "hostile": 548,
+            "restrictivePct": 14.23066336361134,
+            "openPct": 5.092210294522434,
+            "hostilePct": 12.897152271122618
+          },
+          {
+            "month": "July",
+            "n": 3697,
+            "nx": 3077,
+            "ny": 3688,
+            "restrictive": 397,
+            "open": 147,
+            "hostile": 513,
+            "restrictivePct": 12.902177445563861,
+            "openPct": 4.7773805654858625,
+            "hostilePct": 13.90997830802603
+          },
+          {
+            "month": "August",
+            "n": 2713,
+            "nx": 2180,
+            "ny": 2705,
+            "restrictive": 323,
+            "open": 116,
+            "hostile": 462,
+            "restrictivePct": 14.81651376146789,
+            "openPct": 5.321100917431193,
+            "hostilePct": 17.079482439926064
+          },
+          {
+            "month": "September",
+            "n": 2105,
+            "nx": 1674,
+            "ny": 2100,
+            "restrictive": 221,
+            "open": 94,
+            "hostile": 374,
+            "restrictivePct": 13.201911589008363,
+            "openPct": 5.615292712066906,
+            "hostilePct": 17.80952380952381
+          },
+          {
+            "month": "October",
+            "n": 2677,
+            "nx": 2261,
+            "ny": 2668,
+            "restrictive": 360,
+            "open": 124,
+            "hostile": 399,
+            "restrictivePct": 15.922158337019019,
+            "openPct": 5.484298982750995,
+            "hostilePct": 14.955022488755622
+          },
+          {
+            "month": "November",
+            "n": 2175,
+            "nx": 1779,
+            "ny": 2160,
+            "restrictive": 264,
+            "open": 115,
+            "hostile": 374,
+            "restrictivePct": 14.839797639123104,
+            "openPct": 6.464305789769534,
+            "hostilePct": 17.314814814814813
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "months": [
+          {
+            "month": "May",
+            "n": 3523,
+            "nx": 2960,
+            "ny": 3512,
+            "restrictive": 362,
+            "open": 130,
+            "hostile": 447,
+            "restrictivePct": 12.22972972972973,
+            "openPct": 4.391891891891892,
+            "hostilePct": 12.727790432801822
+          },
+          {
+            "month": "June",
+            "n": 4131,
+            "nx": 3431,
+            "ny": 4117,
+            "restrictive": 414,
+            "open": 222,
+            "hostile": 539,
+            "restrictivePct": 12.066452929175167,
+            "openPct": 6.470416788108423,
+            "hostilePct": 13.09205732329366
+          },
+          {
+            "month": "July",
+            "n": 4437,
+            "nx": 3686,
+            "ny": 4417,
+            "restrictive": 518,
+            "open": 165,
+            "hostile": 720,
+            "restrictivePct": 14.053174172544765,
+            "openPct": 4.476397178513293,
+            "hostilePct": 16.30065655422232
+          },
+          {
+            "month": "August",
+            "n": 4812,
+            "nx": 3997,
+            "ny": 4795,
+            "restrictive": 557,
+            "open": 219,
+            "hostile": 728,
+            "restrictivePct": 13.93545158869152,
+            "openPct": 5.479109331998999,
+            "hostilePct": 15.182481751824817
+          },
+          {
+            "month": "September",
+            "n": 4166,
+            "nx": 3409,
+            "ny": 4155,
+            "restrictive": 469,
+            "open": 187,
+            "hostile": 724,
+            "restrictivePct": 13.757700205338809,
+            "openPct": 5.485479612789675,
+            "hostilePct": 17.42478941034898
+          },
+          {
+            "month": "October",
+            "n": 5739,
+            "nx": 4627,
+            "ny": 5717,
+            "restrictive": 707,
+            "open": 199,
+            "hostile": 1055,
+            "restrictivePct": 15.279878971255673,
+            "openPct": 4.300842878755133,
+            "hostilePct": 18.45373447612384
+          },
+          {
+            "month": "November",
+            "n": 14545,
+            "nx": 11534,
+            "ny": 14489,
+            "restrictive": 1854,
+            "open": 545,
+            "hostile": 2661,
+            "restrictivePct": 16.0742153632738,
+            "openPct": 4.725160395352869,
+            "hostilePct": 18.365656705086618
+          }
+        ]
+      }
+    ],
+    "takeaways": {
+      "volume": "From May to November, discussion volume increases in 2016 and 2024, and decreases in 2020. There is no consistent increase across all three cycles.",
+      "policy": "From May to November, the restrictive share increases in 2020 and 2024, and decreases in 2016. The direction of change differs across election cycles.",
+      "hostility": "From May to November, strong hostility increases in 2020 and 2024, and decreases in 2016. Hostility rises in some election years, but not consistently across all three."
+    }
+  },
+  "combined": {
+    "cycles": [
+      {
+        "year": 2016,
+        "months": [
+          {
+            "month": "May",
+            "n": 3064,
+            "nx": 2675,
+            "ny": 3056,
+            "restrictive": 543,
+            "open": 132,
+            "hostile": 493,
+            "restrictivePct": 20.299065420560748,
+            "openPct": 4.934579439252336,
+            "hostilePct": 16.13219895287958
+          },
+          {
+            "month": "June",
+            "n": 2479,
+            "nx": 2097,
+            "ny": 2473,
+            "restrictive": 488,
+            "open": 95,
+            "hostile": 518,
+            "restrictivePct": 23.271340009537436,
+            "openPct": 4.530281354315689,
+            "hostilePct": 20.94621916700364
+          },
+          {
+            "month": "July",
+            "n": 2582,
+            "nx": 2206,
+            "ny": 2570,
+            "restrictive": 509,
+            "open": 124,
+            "hostile": 463,
+            "restrictivePct": 23.073436083408886,
+            "openPct": 5.621033544877607,
+            "hostilePct": 18.01556420233463
+          },
+          {
+            "month": "August",
+            "n": 2840,
+            "nx": 2393,
+            "ny": 2835,
+            "restrictive": 484,
+            "open": 137,
+            "hostile": 491,
+            "restrictivePct": 20.225658169661514,
+            "openPct": 5.725031341412453,
+            "hostilePct": 17.319223985890652
+          },
+          {
+            "month": "September",
+            "n": 2673,
+            "nx": 2255,
+            "ny": 2660,
+            "restrictive": 455,
+            "open": 106,
+            "hostile": 476,
+            "restrictivePct": 20.177383592017737,
+            "openPct": 4.700665188470066,
+            "hostilePct": 17.894736842105264
+          },
+          {
+            "month": "October",
+            "n": 1914,
+            "nx": 1587,
+            "ny": 1908,
+            "restrictive": 367,
+            "open": 83,
+            "hostile": 356,
+            "restrictivePct": 23.125393824826716,
+            "openPct": 5.229993698802772,
+            "hostilePct": 18.658280922431867
+          },
+          {
+            "month": "November",
+            "n": 5614,
+            "nx": 4960,
+            "ny": 5596,
+            "restrictive": 1006,
+            "open": 297,
+            "hostile": 779,
+            "restrictivePct": 20.282258064516128,
+            "openPct": 5.987903225806452,
+            "hostilePct": 13.920657612580415
+          }
+        ]
+      },
+      {
+        "year": 2020,
+        "months": [
+          {
+            "month": "May",
+            "n": 3099,
+            "nx": 2558,
+            "ny": 3091,
+            "restrictive": 365,
+            "open": 140,
+            "hostile": 456,
+            "restrictivePct": 14.268960125097733,
+            "openPct": 5.473025801407349,
+            "hostilePct": 14.75250727919767
+          },
+          {
+            "month": "June",
+            "n": 4980,
+            "nx": 4160,
+            "ny": 4948,
+            "restrictive": 696,
+            "open": 197,
+            "hostile": 554,
+            "restrictivePct": 16.73076923076923,
+            "openPct": 4.735576923076923,
+            "hostilePct": 11.196443007275667
+          },
+          {
+            "month": "July",
+            "n": 3887,
+            "nx": 3229,
+            "ny": 3877,
+            "restrictive": 408,
+            "open": 159,
+            "hostile": 516,
+            "restrictivePct": 12.635490864044597,
+            "openPct": 4.924125116135026,
+            "hostilePct": 13.309259736909983
+          },
+          {
+            "month": "August",
+            "n": 2948,
+            "nx": 2373,
+            "ny": 2939,
+            "restrictive": 353,
+            "open": 128,
+            "hostile": 470,
+            "restrictivePct": 14.875684787189211,
+            "openPct": 5.39401601348504,
+            "hostilePct": 15.991833957128275
+          },
+          {
+            "month": "September",
+            "n": 2228,
+            "nx": 1784,
+            "ny": 2223,
+            "restrictive": 228,
+            "open": 95,
+            "hostile": 377,
+            "restrictivePct": 12.780269058295964,
+            "openPct": 5.325112107623318,
+            "hostilePct": 16.95906432748538
+          },
+          {
+            "month": "October",
+            "n": 3069,
+            "nx": 2591,
+            "ny": 3059,
+            "restrictive": 414,
+            "open": 124,
+            "hostile": 412,
+            "restrictivePct": 15.978386723272868,
+            "openPct": 4.785796989579313,
+            "hostilePct": 13.468453743053285
+          },
+          {
+            "month": "November",
+            "n": 2281,
+            "nx": 1880,
+            "ny": 2266,
+            "restrictive": 267,
+            "open": 127,
+            "hostile": 376,
+            "restrictivePct": 14.202127659574469,
+            "openPct": 6.75531914893617,
+            "hostilePct": 16.593115622241836
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "months": [
+          {
+            "month": "May",
+            "n": 3571,
+            "nx": 3003,
+            "ny": 3560,
+            "restrictive": 366,
+            "open": 130,
+            "hostile": 450,
+            "restrictivePct": 12.187812187812188,
+            "openPct": 4.329004329004329,
+            "hostilePct": 12.640449438202246
+          },
+          {
+            "month": "June",
+            "n": 4196,
+            "nx": 3491,
+            "ny": 4182,
+            "restrictive": 415,
+            "open": 223,
+            "hostile": 539,
+            "restrictivePct": 11.887711257519335,
+            "openPct": 6.387854482956173,
+            "hostilePct": 12.88857006217121
+          },
+          {
+            "month": "July",
+            "n": 4501,
+            "nx": 3742,
+            "ny": 4480,
+            "restrictive": 521,
+            "open": 167,
+            "hostile": 721,
+            "restrictivePct": 13.923035809727418,
+            "openPct": 4.462854088722608,
+            "hostilePct": 16.09375
+          },
+          {
+            "month": "August",
+            "n": 4892,
+            "nx": 4069,
+            "ny": 4875,
+            "restrictive": 562,
+            "open": 221,
+            "hostile": 731,
+            "restrictivePct": 13.811747358073237,
+            "openPct": 5.431309904153355,
+            "hostilePct": 14.994871794871795
+          },
+          {
+            "month": "September",
+            "n": 4214,
+            "nx": 3435,
+            "ny": 4201,
+            "restrictive": 469,
+            "open": 188,
+            "hostile": 725,
+            "restrictivePct": 13.653566229985444,
+            "openPct": 5.473071324599709,
+            "hostilePct": 17.25779576291359
+          },
+          {
+            "month": "October",
+            "n": 5798,
+            "nx": 4675,
+            "ny": 5776,
+            "restrictive": 708,
+            "open": 199,
+            "hostile": 1062,
+            "restrictivePct": 15.144385026737968,
+            "openPct": 4.25668449197861,
+            "hostilePct": 18.386426592797783
+          },
+          {
+            "month": "November",
+            "n": 14767,
+            "nx": 11717,
+            "ny": 14706,
+            "restrictive": 1871,
+            "open": 554,
+            "hostile": 2673,
+            "restrictivePct": 15.968251258854655,
+            "openPct": 4.7281727404625755,
+            "hostilePct": 18.176254589963282
+          }
+        ]
+      }
+    ],
+    "takeaways": {
+      "volume": "From May to November, discussion volume increases in 2016 and 2024, and decreases in 2020. There is no consistent increase across all three cycles.",
+      "policy": "From May to November, the restrictive share increases in 2024, and decreases in 2016 and 2020. The direction of change differs across election cycles.",
+      "hostility": "From May to November, strong hostility increases in 2020 and 2024, and decreases in 2016. Hostility rises in some election years, but not consistently across all three."
+    }
+  }
+}
