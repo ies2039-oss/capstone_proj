@@ -13,9 +13,15 @@ __pycache__/
 .csmap-key-*
 data/
 
-# Keep raw unpacked CSVs local; version pilot annotations and sampling records.
+# Keep research payloads local. Existing tracked files need a separate cleanup.
 *.csv
-!/labeling/**/*.csv
+*.csv.gz
+!/raw/international_labor_usa_keywords_*.csv.gz
+*.jsonl
+*.parquet
+*.tar
+*.tar.gz
+*.zip
 
 /prepared/
 
@@ -24,3 +30,8 @@ data/
 
 # Final analysis exports are shared outside Git.
 /labeling/FINAL/
+
+# Record-level case reviews stay local with the data.
+/labeling/development/qwen14b-development-v3/human_review.md
+/labeling/validation/qwen14b-validation-v6/review_summary.md
+/scoring/FINAL/target_tag_review.json

@@ -1,8 +1,11 @@
-# Foreign-labor discourse scoring codebook
+# Policy and expression scoring codebook
 
-Version: `scoring-v1-draft`  
+Version identifier: `scoring-v1-draft` (retained from the original run).
+
 Date: December 5, 2026  
-Status: Working codebook with reliable reference annotations for the scale.
+Status: Rubric used for the completed study. The legacy “draft” suffix is a
+version identifier, not the current execution status or a claim of validation.
+See [methods and validation limits](../docs/METHODS.md#validation-and-interpretation).
 
 ## Purpose and files
 
@@ -21,8 +24,8 @@ positive Y, not its opposite and not a separate coordinate.
 
 - Input: `dataset/labeling/FINAL/kept.parquet` or `kept.csv`.
 - Model instructions: [scoring_prompt.md](inference/scoring_prompt.md).
-- Reference examples and review fields:
-  [scoring_examples_review.csv](../dataset/labeling/FINAL/scoring_examples_review.csv).
+- Local reference examples and review fields:
+  `dataset/labeling/FINAL/scoring_examples_review.csv` (not a public data download).
 - The existing relevance guide and labels describe a different annotation task.
 
 ## 1. Unit, attribution, and context
@@ -200,8 +203,9 @@ the other score.
 These are **verbatim excerpts**, not necessarily the entire labeling unit.
 Scores refer to the full source record, including supplied context where useful.
 The CSV contains full text, context, short reasons, and review fields. Source
-IDs are retained for provenance. Treat these annotations as reliable reference
-anchors for scoring; keep them separate from any independent evaluation sample.
+IDs are retained for provenance. These examples illustrate the intended rubric;
+they are not an independently validated evaluation set. Keep reference examples
+separate from any independent evaluation sample.
 
 ### X examples
 

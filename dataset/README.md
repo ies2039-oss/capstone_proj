@@ -1,4 +1,10 @@
-# CSMaP team setup
+# Archive connection and local research data
+
+For data provenance, external access requirements, and the public-release review,
+read [Data availability](../docs/DATA_ACCESS.md) first. This directory contains
+connection utilities as well as historical research files. Archive access and
+permission to redistribute records must be confirmed with the provider; an NYU
+login or this repository alone does not establish either.
 
 For the scored analysis, use the
 [live dashboard](https://ies2039-oss.github.io/capstone_proj/) and
@@ -151,55 +157,25 @@ Do not disable TLS verification. Managed AI clients may restrict MCP servers.
 - [Cursor MCP project configuration](https://cursor.com/docs/mcp)
 - [mcp-remote bridge and transport options](https://github.com/punkpeye/mcp-remote)
 
-## Research dataset (October 17, 2026)
+## Local research data
 
-This directory contains the MCP setup; `raw/` contains the gzip-compressed CSV exports, manifests, and extraction notes.
-The preparation notebook in `../preparation/` will write derived records to `prepared/`:
+The original query and coverage notes are in
+[the extraction documentation](raw/international_labor_usa_search_notes_2026-10-17.md).
+Raw records, prepared corpora, inference inputs, and annotation files should be
+treated as separately governed research data, not as a freely reusable software
+asset. The [data-release inventory](../docs/DATA_ACCESS.md#public-repository-review-december-15-2026)
+identifies records already tracked publicly and the recommended cleanup.
 
-- [international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz](raw/international_labor_usa_posts_2000-01-01_2026-10-17.csv.gz): 109,833 posts.
-- [international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz](raw/international_labor_usa_comments_2000-01-01_2026-10-17.csv.gz): 1,550,118 comments (Git LFS).
-- [international_labor_usa_keywords_2026-10-17.csv.gz](raw/international_labor_usa_keywords_2026-10-17.csv.gz): all searched keywords and their roles.
-
-Requested dates: January 1, 2000 through October 17, 2026. Actual matching records
-span October 25, 2005 through August 31, 2026 UTC. These are US-context keyword
-matches, not verified author locations or complete Reddit threads. See
-[international_labor_usa_search_notes_2026-10-17.md](raw/international_labor_usa_search_notes_2026-10-17.md) for the exact query and
-limitations, and the extraction and compressed-file JSON manifests for counts,
-checksums, and validation details.
-
-Install Git LFS once from <https://git-lfs.com/>, then run from this `dataset/` directory:
-
-```bash
-git lfs install
-git pull
-git lfs pull
-```
-
-To unpack the downloaded CSVs while keeping the compressed copies:
-
-```bash
-python3 - <<'PYTHON'
-from pathlib import Path
-import gzip
-import shutil
-for archive in Path('raw').glob('international_labor_usa_*.csv.gz'):
-    csv_path = archive.with_suffix('')
-    if csv_path.exists():
-        print(f'Already exists: {csv_path}')
-        continue
-    with gzip.open(archive, 'rb') as source, csv_path.open('xb') as target:
-        shutil.copyfileobj(source, target)
-    print(f'Extracted {csv_path}')
-PYTHON
-```
-
-Raw CSVs and API keys stay local and are excluded from Git. You can also read
-`.csv.gz` files directly in tools that support gzip compression.
-
+The current branch no longer tracks the raw post/comment exports, pilot inputs,
+or record-level annotation outputs. Local research copies remain available in
+the original project environment. You do not need to download any corpus files
+to view or package the dashboard. Older commits and Git LFS storage can still
+contain historical data; this cleanup does not rewrite that history.
 
 ## Final analysis exports
 
-`labeling/FINAL/` contains CSV and Parquet versions of two datasets:
+In the original research environment, local `labeling/FINAL/` contains CSV and
+Parquet versions of two datasets (not supplied as public download links):
 
 - `kept`: 600,442 records for analysis.
 - `all_candidates`: 600,711 records initially marked keep or uncertain, with

@@ -47,8 +47,8 @@ Annotator names: `ivy`, `leo`, `howard`, and `minnie`.
 ## Sampling files
 
 - `sample.parquet`: selected prepared records, saved within each split.
-- [sample_membership.csv](../dataset/labeling/development/sample_membership.csv): split membership, post groups, and validation inclusion probabilities.
-- [assignments.csv](../dataset/labeling/development/assignments.csv): annotator assignments and shared-record flags.
+- sample_membership.csv (local-only research file: `dataset/labeling/development/sample_membership.csv`): split membership, post groups, and validation inclusion probabilities.
+- assignments.csv (local-only research file: `dataset/labeling/development/assignments.csv`): annotator assignments and shared-record flags.
 - [sampling_manifest.json](../dataset/labeling/development/sampling_manifest.json): sampling settings and source provenance.
 - Validation has equal numbers of posts and comments; weight combined estimates by prepared corpus counts.
 - The enriched development sample cannot estimate corpus relevance rates.
@@ -70,7 +70,7 @@ Annotator names: `ivy`, `leo`, `howard`, and `minnie`.
 - Use measured throughput and validation quality to decide whether to label the full corpus.
 - Full-corpus inputs come from prepared Parquet parts; save labels by `record_id` under `dataset/labeled/`.
 - The runner and Torch environment have been used successfully on one L40S.
-- Review corrections are saved in [V3 human review](../dataset/labeling/development/qwen14b-development-v3/human_review.md); original annotations are preserved.
+- Review corrections are saved in V3 human review (local-only research file: `dataset/labeling/development/qwen14b-development-v3/human_review.md`); original annotations are preserved.
 
 ## Current combined filter and review
 
@@ -78,6 +78,6 @@ Annotator names: `ivy`, `leo`, `howard`, and `minnie`.
 - Final keep requires topic relevant, geography US/mixed, and political content political.
 - Non-political records are excluded from the analysis, even when topic-relevant.
 - `relevance_decision` preserves topic/geography-only eligibility.
-- V6 review and group decisions: [review summary](../dataset/labeling/validation/qwen14b-validation-v6/review_summary.md).
+- V6 review and group decisions: review summary (local-only research file: `dataset/labeling/validation/qwen14b-validation-v6/review_summary.md`).
 - The working count is 32/400 errors (8%); 13 borderline cases remain unresolved.
 - The 400-record sample informed V6, so it is no longer an untouched test set.

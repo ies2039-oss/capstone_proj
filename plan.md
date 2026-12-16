@@ -1,5 +1,9 @@
 # Relevance filtering plan
 
+**Historical planning document.** For the completed pipeline and current status,
+see [Methods and project guide](docs/METHODS.md) and the
+[live dashboard](https://ies2039-oss.github.io/capstone_proj/).
+
 Use **one prompted LLM** for relevance filtering, check it against a small
 **human-labeled pilot**, then apply it to the prepared candidate corpus. Keep this
 a practical data-preparation step rather than a model-comparison project. This document plans future
@@ -245,7 +249,7 @@ hostility, and polarization analysis are later tasks.
 - V6 working review: 32/400 errors (8%), with 13 borderline cases unresolved and
   one acceptable either way. This is a reviewed-sample result, not an independent
   held-out estimate; the original validation sample informed V6 revisions.
-- Review decisions: [V6 summary](dataset/labeling/validation/qwen14b-validation-v6/review_summary.md).
+- Review decisions: V6 summary (local-only research file: `dataset/labeling/validation/qwen14b-validation-v6/review_summary.md`).
 - Full-corpus labeling, failure review, and final exports are complete.
 
 ## Next analysis steps

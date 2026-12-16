@@ -1,5 +1,10 @@
 # Qwen inference
 
+These are project execution notes, including historical NYU-specific commands.
+For a pipeline overview, start with [Methods](../../docs/METHODS.md). Outside NYU,
+obtain your own authorized data and adapt scheduler paths/accounts before running
+these examples. The public dashboard requires none of this setup.
+
 - `run_qwen.py` / `.slurm`: original sequential pilot runner.
 - `benchmark_qwen.py` / `.slurm`: batched validation benchmark.
 - `prepare_corpus_shards.py`: create the 64 corpus input shards.
@@ -7,6 +12,95 @@
 
 Run commands from the project root. Guides and the current prompt stay in
 `labeling/`; samples and results stay in `dataset/labeling/`.
+
+## Policy and expression scoring
+
+[scoring_prompt.md](scoring_prompt.md) implements the separate
+[scoring codebook](../scoring_codebook.md), version `scoring-v1-draft`.
+It scores policy position and respectful/hostile expression from -3 to +3,
+with target groups and one short reason per axis: five model-output fields.
+`run_scoring.py` runs the separate scoring task and validates its five fields.
+The version suffix is historical and remains unchanged in prompts so completed
+runs can be reproduced. The examples are illustrative anchors, not an independent
+human-validation set.
+
+The full-corpus fast prompt is [the frozen full-v2 prompt](../../dataset/scoring/full-v2/prompt.md),
+which returns only policy_score, expression_score, and target_groups. The earlier
+pilot prompt below requests reasons as well; these output schemas are different.
+See [methods and version history](../../docs/METHODS.md#validation-and-interpretation).
+
+## Run the 100-record scoring pilot
+
+The sample in `dataset/scoring/pilot-v1/` was drawn uniformly without replacement
+from all 600,442 kept records, with seed 20261205. There are no strata or content
+exclusions, including no deliberate exclusion of reference examples. The saved
+`sampling_manifest.json` records the seed, source checksum, row indices, and IDs.
+`sample.parquet` preserves the source rows. `llm_inputs.jsonl` contains the text
+and context for inference; old model labels and reasons are not sent to Qwen.
+
+The sample was created locally with:
+
+```bash
+.venv/bin/python labeling/inference/sample_scoring.py
+```
+
+The sampler refuses to overwrite an existing sample directory. To deliberately
+create another sample, specify a new `--output` directory and `--seed`.
+
+From the Mac project root, upload the scoring files and the sample:
+
+```bash
+rsync -av --relative labeling/inference/sample_scoring.py \
+  labeling/inference/run_scoring.py labeling/inference/run_scoring.slurm \
+  labeling/inference/scoring_prompt.md labeling/scoring_codebook.md \
+  dataset/scoring/pilot-v1/ \
+  mr5970@login.torch.hpc.nyu.edu:/scratch/mr5970/capstone/project/
+```
+
+On Torch, using the existing environment and downloaded model:
+
+```bash
+cd /scratch/mr5970/capstone/project
+sbatch labeling/inference/run_scoring.slurm
+squeue -u mr5970
+```
+
+The job requests one L40S, four CPUs, 64 GB system RAM, and one hour. It uses
+batch size 8, BF16, greedy generation, thinking disabled, and up to 1,024 output
+tokens per record. Batches are halved on GPU memory errors. Oversized inputs are
+logged without truncation. Invalid output remains an error, not a score of 0.
+
+Replace `JOB_ID` with the submitted job number to follow its log:
+
+```bash
+tail -f qwen-scoring-JOB_ID.log
+```
+
+Results are in
+`$SCRATCH/capstone/results/qwen14b-scoring-pilot-v1-JOB_ID/`:
+
+- `predictions.jsonl`: valid scores, targets, reasons, and input-attached IDs.
+- `review.csv`: all 100 inputs, supplied context, and the five scoring fields.
+  Failed outputs have empty scoring fields; valid null scores have explanations.
+- `errors.jsonl`: failed IDs, error messages, and raw invalid model responses.
+- `summary.json`: completion counts, timing, and peak GPU memory.
+- `run_manifest.json`, `prompt.md`, `codebook.md`: run provenance and snapshots.
+
+Each submission uses a new result directory. This pilot runner does not resume
+an interrupted run; successful predictions already written remain available.
+Completion requires `summary.json` to report 100 successes and zero failures.
+
+Download the result folder from your Mac, replacing `JOB_ID`:
+
+```bash
+rsync -av \
+  mr5970@login.torch.hpc.nyu.edu:/scratch/mr5970/capstone/results/qwen14b-scoring-pilot-v1-JOB_ID/ \
+  dataset/scoring/pilot-v1/qwen14b-scoring-JOB_ID/
+```
+
+Review `review.csv` against the codebook. This random sample is for initial model
+review, not guaranteed coverage of every score. If it informs prompt revisions,
+use a fresh sample for subsequent independent evaluation.
 
 ## Completed corpus run
 

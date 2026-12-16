@@ -3,7 +3,7 @@
 The current report is `Capstone_EDA_Dec11.html`. It embeds its charts, aggregate
 data, and research-question image, so it can be opened locally without a server.
 
-## Live site
+## 📊 Live dashboard
 
 [Open the live dashboard](https://ies2039-oss.github.io/capstone_proj/).
 
@@ -17,6 +17,15 @@ the large source datasets.
 The report covers 600,442 scored records: 27,988 posts and 572,454 comments.
 Record-type selectors update quarterly trends, counts, polarization metrics,
 and administration comparisons. The section rail provides navigation.
+
+## For readers outside the project
+
+Viewing the live site or opening the saved HTML requires no NYU account or source
+records. [Methods](../docs/METHODS.md) explains the pipeline; [Data availability](../docs/DATA_ACCESS.md)
+explains which reproduction steps require authorized data access. The public
+site packages aggregate results and the saved codebook; it does not provide the
+underlying corpus. Historical codebook version names are preserved in the saved
+report and do not imply that scoring is still awaiting execution.
 
 ## Updating the report
 
@@ -111,3 +120,7 @@ The navigation hides label spans on narrow screens rather than shrinking text.
 The Wasserstein publication exporter reads the same chart tokens and converts
 CSS pixels to print points. Historical dashboards and bundled Plotly source are
 preserved. Rebuild with `build_eda_dec11.py` to retain these styles after updates.
+
+The public data cleanup removes record-level files while retaining the saved
+HTML, aggregate metrics, rubrics, and `scoring/FINAL/reconciliation.json`.
+Pages packaging is verified from a staged checkout containing no raw corpus.
