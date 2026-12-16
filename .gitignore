@@ -17,3 +17,7 @@ __pycache__/
 
 # Local research-data backups are not publication artifacts.
 /.local-data-backups/
+
+# Local maintenance records.
+/docs/data_cleanup_manifest.json
+/docs/data_cleanup_verification.json

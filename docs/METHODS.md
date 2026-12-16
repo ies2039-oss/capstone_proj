@@ -56,11 +56,11 @@ to skew and zeros. Wasserstein distances compare normalized joint distributions
 under the stated ordinal-grid cost. See the dashboard for sample sizes and the
 underlying distributions.
 
-## Reproducing the work outside NYU
+## Reproduction environment
 
-Viewing the saved dashboard and inspecting aggregate results require no archive
-credentials. Regenerating analysis from records requires authorized local data;
-see [data access](DATA_ACCESS.md). Repository visibility is not an access grant.
+The Reddit data was consolidated by CSMaP; see [Data source](DATA_ACCESS.md).
+Full regeneration uses local records, while the saved HTML contains the
+aggregate results needed to display the dashboard.
 
 The original inference jobs used NYU Torch, cloud resources, and NYU Langone
 UltraViolet. The SLURM files contain project-specific paths, accounts, GPU
@@ -78,7 +78,7 @@ and distinguishes full regeneration from packaging the saved HTML.
 - `labeling/`: relevance/scoring definitions, preparation of inference inputs, and runners.
 - `preparation/`: notebooks for preparing the candidate corpus.
 - `dataset/`: archive-access utilities, provenance, and local research-data paths.
-- `docs/`: methods and data-sharing documentation for readers outside the project.
+- `docs/`: methods and source-data documentation.
 
 The original [research plan](../plan.md) records design decisions and historical
 workflow details. It is not the current execution status.
